@@ -1,11 +1,11 @@
 {
  "ch": "stable",
- "ver": "0.14.8",
- "code": 334,
- "size": 25690209,
- "sha256": "b16c846dacb0a6f052c920f04103e28633296c3f241c3b01046755b778d5659f",
+ "ver": "0.14.8.1",
+ "code": 336,
+ "size": 25721214,
+ "sha256": "46f6cb15942e2ceda11228b04093f8c41b2414b56fbe8c3e6aabda03e0cab573",
  "minLoader": 1,
- "sig": "nU/zILlZMpTKxxPIY01JUYX/q4VtnDfQZmoPLvw6QEsGpbbR599f3F/e3duqmwDAl8Mm9TCbnSNtkeoOwy8rkg==",
- "note": "0.14.8：十阶源能研究所、英雄突破第二批 14 位和艾琳进阶、结算存档加固等",
- "at": "2026-11-28 06:08 UTC"
+ "sig": "2Ij7fSOjclarPRn8u37D04AgaA4IVbkQNMKO9UxVjnqfpHUWnYQSrqxjXu9ImUuDOLqT8UMn/WETnPzWlYo/6g==",
+ "note": "0.14.8.1：安卓存档改存手机本机文件（修存档太大写不进去）；死国梦魇 / 无间按深渊算、通关算深渊通关；精英战报瘦身；亡灵混乱完整版；视野调整",
+ "at": "2026-11-28 14:40 UTC"
 }
