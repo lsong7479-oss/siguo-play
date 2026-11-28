@@ -1,11 +1,11 @@
 {
  "ch": "test",
- "ver": "0.14.8.2",
- "code": 339,
- "size": 25699467,
- "sha256": "948712dda2d5c42cb6e489e7bf471b388e48c963a3de9085afeb666664f6da21",
+ "ver": "0.14.8.3",
+ "code": 341,
+ "size": 25708718,
+ "sha256": "001a1f797fed7ddbb099996dbc4075eace61917f34b49c34cccc83932e91ba52",
  "minLoader": 1,
- "sig": "V98+JEDeNuV7RvQ/ZRaj7BxWjBn3m7vlnCQH5uPNYdNMxkgFL2tz1gH7y0ONqQuIgyn+e++7/6ehgJOO1ikczA==",
- "note": "0.14.8.2 测试版（同稳定版内容）",
- "at": "2026-11-28 17:22 UTC"
+ "sig": "K0MS8lnA6/rZQ2z/ndETW54vXcjnXW0r94ANtqTm7sKR7wPc70ixBd0B1mV0mdmMJVSwkDbYBeOPBnrtaZrX+w==",
+ "note": "0.14.8.3 测试版（同稳定版内容）",
+ "at": "2026-11-28 20:08 UTC"
 }
