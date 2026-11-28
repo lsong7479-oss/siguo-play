@@ -1,11 +1,11 @@
 {
  "ch": "stable",
- "ver": "0.14.8.1",
- "code": 336,
- "size": 25721214,
- "sha256": "46f6cb15942e2ceda11228b04093f8c41b2414b56fbe8c3e6aabda03e0cab573",
+ "ver": "0.14.8.2",
+ "code": 338,
+ "size": 25699467,
+ "sha256": "91e4d3720584a8d706d187e6e358da7aefd78b1a2a272965654b4aff181006a5",
  "minLoader": 1,
- "sig": "2Ij7fSOjclarPRn8u37D04AgaA4IVbkQNMKO9UxVjnqfpHUWnYQSrqxjXu9ImUuDOLqT8UMn/WETnPzWlYo/6g==",
- "note": "0.14.8.1：安卓存档改存手机本机文件（修存档太大写不进去）；死国梦魇 / 无间按深渊算、通关算深渊通关；精英战报瘦身；亡灵混乱完整版；视野调整",
- "at": "2026-11-28 14:40 UTC"
+ "sig": "1bCLOIe5xbwHsYYNhGuppDsu4vftj8adKzvdIXO5bpynBqm7tv1vI4FODYI35WPYf/LGsR1ZmBMlpAraiNqKYQ==",
+ "note": "0.14.8.2：开拓地全部改新地图（只有浅滩、没有深海和水坑）；宴会 / 套用开拓地 / 开拓地卡顿；赤曜帝城卡顿和浅滩；船不再被城门、造船厂卡住；自选皮肤碎片",
+ "at": "2026-11-28 17:15 UTC"
 }
