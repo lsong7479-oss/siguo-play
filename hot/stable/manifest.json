@@ -1,11 +1,11 @@
 {
  "ch": "stable",
- "ver": "0.14.8.3",
- "code": 340,
- "size": 25708718,
- "sha256": "3d451055ff2027df68557c9cf7b968523330150f67fd9bf032e1bd75f2f386c7",
+ "ver": "0.14.8.4",
+ "code": 342,
+ "size": 25716077,
+ "sha256": "91ddb4c11a35a49333f0f8e18e8117e2eed0fa797ed61bc9ae736d15a9588304",
  "minLoader": 1,
- "sig": "t8AW4+gVg3apU5J8t2uGmArI0a4bJ+3ayenibxgXWju5KNw8VMgk2NzX6Wfq+LaKZ3oPBKk1VS/KIApi/AW6gw==",
- "note": "0.14.8.3：存档导入 / 切存档位等 bug 修复；入侵战卡波次；强隐身侦测统一；死国地图机制按深渊；大后期特效和弹道减负、更流畅",
- "at": "2026-11-28 20:01 UTC"
+ "sig": "NiP9+HdS0pVRalXLumW9gX57sC7F25SmA7VWiG5f84erMURo8F4FT6JMe/rGlcFm4s36dMUIOsG6qK548zxhFA==",
+ "note": "0.14.8.4：防改系统时间（联网校准时间；改时间刷每日 / 开拓地会暂停收益）",
+ "at": "2026-11-28 21:02 UTC"
 }
