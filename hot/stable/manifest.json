@@ -1,11 +1,11 @@
 {
  "ch": "stable",
- "ver": "0.14.8.2",
- "code": 338,
- "size": 25699467,
- "sha256": "91e4d3720584a8d706d187e6e358da7aefd78b1a2a272965654b4aff181006a5",
+ "ver": "0.14.8.3",
+ "code": 340,
+ "size": 25708718,
+ "sha256": "3d451055ff2027df68557c9cf7b968523330150f67fd9bf032e1bd75f2f386c7",
  "minLoader": 1,
- "sig": "1bCLOIe5xbwHsYYNhGuppDsu4vftj8adKzvdIXO5bpynBqm7tv1vI4FODYI35WPYf/LGsR1ZmBMlpAraiNqKYQ==",
- "note": "0.14.8.2：开拓地全部改新地图（只有浅滩、没有深海和水坑）；宴会 / 套用开拓地 / 开拓地卡顿；赤曜帝城卡顿和浅滩；船不再被城门、造船厂卡住；自选皮肤碎片",
- "at": "2026-11-28 17:15 UTC"
+ "sig": "t8AW4+gVg3apU5J8t2uGmArI0a4bJ+3ayenibxgXWju5KNw8VMgk2NzX6Wfq+LaKZ3oPBKk1VS/KIApi/AW6gw==",
+ "note": "0.14.8.3：存档导入 / 切存档位等 bug 修复；入侵战卡波次；强隐身侦测统一；死国地图机制按深渊；大后期特效和弹道减负、更流畅",
+ "at": "2026-11-28 20:01 UTC"
 }
