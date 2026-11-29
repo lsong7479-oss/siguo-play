@@ -595,7 +595,10 @@ details.box>summary{cursor:pointer;list-style:none}details.box>summary h4{displa
 
 #stats{position:relative}#stats .statrow{padding-right:30px}
 .tlmin{position:absolute;top:5px;right:5px;width:26px;height:24px;padding:0;border:0;background:var(--plate-solid);box-shadow:0 0 0 1px var(--iron-hi),inset 0 0 0 1px var(--rivet);color:var(--bone);font:inherit;font-size:.9rem;line-height:24px;text-align:center;cursor:pointer;visibility:visible;pointer-events:auto}.tlmin:hover{color:var(--brass-hi)}   
-#stats.mini .hpbar,#stats.mini .wave,#stats.mini .wx{display:none}
+#stats.mini .hpbar,#stats.mini .wave,#stats.mini .wx,#stats.mini .u4row{display:none}
+
+#stats .u4row{display:flex;align-items:center;gap:4px;height:18px;margin-top:-2px}#stats .u4row[hidden]{display:none}#stats .u4row>button{margin:0;vertical-align:0}
+:root #stats .wave{white-space:nowrap;overflow:hidden;text-overflow:clip}#phaseTxt{font-variant-numeric:tabular-nums}#u4Pack b,#u4EPack b{display:inline-block;min-width:3ch;text-align:left}
 
 #stats{cursor:pointer;pointer-events:auto}#tlInfo{pointer-events:auto}#tlInfo.panel{background:var(--plate-solid)}body.u4tli #buildBar,body.u4tli #bpBar{visibility:hidden}   
 body.u4ai #combat,body.u4ai #joy,body.u4ai.joyF #joy.live{opacity:.5}body.u4ai.joyF #joy:not(.live){opacity:.28}   .tlhint{font-family:var(--f-ui,inherit);font-size:.7rem;color:var(--ash);margin-left:8px;letter-spacing:0}
@@ -819,6 +822,8 @@ body.u4ai #combat,body.u4ai #joy,body.u4ai.joyF #joy.live{opacity:.5}body.u4ai.j
 .tabs.sub button{font-size:.9rem;padding:4px 10px}
 .ttree{display:grid;gap:10px;overflow-x:auto;padding:4px 2px 8px;touch-action:pan-x pan-y}
 .tc{display:flex;align-items:flex-start;gap:6px}
+.mscroll>.ttabs{position:sticky;top:-12px;z-index:5;margin:-12px -14px 6px;padding:12px 14px 6px;background:rgba(16,13,22,.96);box-shadow:0 2px 0 var(--rivet)}   
+@media (max-height:460px){.mscroll>.ttabs{top:-8px;margin:-8px -10px 6px;padding:8px 10px 6px}}
 .ttree2{position:relative;overflow-x:auto;padding:4px 2px 8px;touch-action:pan-x pan-y}.ttree2 .ttsz{position:relative}.ttree2 .ttin{position:absolute;left:0;top:0;width:max-content;display:grid;grid-auto-columns:max-content;column-gap:30px;row-gap:5px;align-items:center;transform-origin:0 0}      
 .ttree2 .tlines{position:absolute;left:0;top:0;pointer-events:none;z-index:0}.ttree2 .tgrp{position:relative;z-index:1;display:flex;align-items:center;gap:8px;margin-top:8px;color:#c9a24a;font-size:.92em}.ttree2 .tgrp::after{content:'';flex:1;border-top:1px solid #5a5266}.ttree2 .tgrp:first-of-type{margin-top:0}.ttree2 .tn{position:relative;z-index:1}
 .ttree2 .tgrp .px.sm{font-size:.74rem;padding:2px 8px;max-width:calc(100vw - 140px);text-align:left}.h1tall .px.sm{margin-left:8px;font-size:.78rem}.tn .row2 .px.sm{padding:3px 7px}   
@@ -1394,7 +1399,8 @@ button.ftx-sc{cursor:pointer}button.ftx-sc:hover,button.ftx-sc:focus-visible{bac
     <div class="panel" id="stats">
       <div class="statrow"><span class="coin"></span><b id="gold" class="num">0</b><span class="lbl">铜币</span><button type="button" id="tlMin" class="tlmin" aria-label="收起 / 展开">▴</button></div>
       <div class="hpbar"><i id="baseFill"></i><span id="baseTxt">主堡</span></div>
-      <div class="wave"><span id="waveTxt">第 1 波</span><span id="phaseTxt"></span><span class="tlhint">详情▾</span></div>
+      <div class="wave"><span id="waveTxt">第 1 波</span><span id="phaseTxt"></span></div>
+      <div class="u4row" id="u4Row" hidden></div>
       <div class="wx" id="wxTxt"></div>
     </div>
     <div class="row">
@@ -1481,7 +1487,7 @@ button.ftx-sc{cursor:pointer}button.ftx-sc:hover,button.ftx-sc:focus-visible{bac
   <button class="px" id="rotGo" type="button">仍然继续</button>
 </div>
 <script>
-(function(){var l='zh';try{l=localStorage.getItem('wlwc_lang')||'zh'}catch(e){}function s(u,cb){var e=document.createElement('script');e.src=u;e.onload=function(){cb&&cb()};e.onerror=function(){var d=document.createElement('div');d.style.cssText='position:fixed;left:0;right:0;top:40%;text-align:center;color:#fff;font:16px sans-serif;z-index:99999';d.textContent='游戏文件没下载完整，请刷新页面重试';document.body.appendChild(d)};document.body.appendChild(e)}if(l!=='zh')s("en.f9a7c5d88e.js",function(){s("g.179fe433be.js")});else s("g.179fe433be.js")})();
+(function(){var l='zh';try{l=localStorage.getItem('wlwc_lang')||'zh'}catch(e){}function s(u,cb){var e=document.createElement('script');e.src=u;e.onload=function(){cb&&cb()};e.onerror=function(){var d=document.createElement('div');d.style.cssText='position:fixed;left:0;right:0;top:40%;text-align:center;color:#fff;font:16px sans-serif;z-index:99999';d.textContent='游戏文件没下载完整，请刷新页面重试';document.body.appendChild(d)};document.body.appendChild(e)}if(l!=='zh')s("en.82925a23c1.js",function(){s("g.8127cdf98e.js")});else s("g.8127cdf98e.js")})();
 </script>
 
 </body>

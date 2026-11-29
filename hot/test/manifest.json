@@ -1,11 +1,11 @@
 {
  "ch": "test",
- "ver": "0.14.9.1",
- "code": 347,
- "size": 26318556,
- "sha256": "3c7ca26736b024c0961e8627d8cb55422b75910214a7295f5a1b5ad7bc91eb5d",
+ "ver": "0.14.9.2",
+ "code": 351,
+ "size": 26330208,
+ "sha256": "0016e9909ca1d1a246e930c669fad9c11a0bb018213473fe66eaeb6a4c985f8e",
  "minLoader": 1,
- "sig": "umyBQ4ddGRC0SciQBu5oK2tqP051CDs0uXbq/9aJ2+SWkQ9SXuRJDRFdu34v79XlXj6nt03B2bJZ2ajdmJHBPQ==",
- "note": "0.14.9.1 测试版（GAME_TAG 测试版，versionCode 347）",
- "at": "2026-11-29 21:48 UTC"
+ "sig": "xjQufCBNuq6xRuV5y4eWJvOTBy9K5SATM41X2pfxuyxH0WNgFZBrF8LKeu1Dl1sDUYoaucpBIal7F3eWAw6r4Q==",
+ "note": "0.14.9.2 测试版（同稳定版内容）：开屏不再闪、升星 / 进阶弹窗、魂晶商店英魂金碑和精锻礼包、日常领 3 个换批、爆炸声、左上卡包固定、高难度每轮誓约、宝石盒每天三轮",
+ "at": "2026-11-29 23:34 UTC"
 }
