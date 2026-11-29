@@ -1,11 +1,11 @@
 {
  "ch": "stable",
- "ver": "0.14.9",
- "code": 344,
- "size": 26216260,
- "sha256": "5043e7f087e34c75b3e3c59c9590394243a26a853c6b2b4772d52f36ab53d2d2",
+ "ver": "0.14.9.1",
+ "code": 346,
+ "size": 26318556,
+ "sha256": "b9c3aa1b1fa02ed2e730964d29c4245468fab2963e281ca9282de21c548902ed",
  "minLoader": 1,
- "sig": "NPy25njdEL3GxLgfEfcvzKgMBzrwlbFwakq7fHkJwelF251cCVVFCFoYrRi076tFVhSeKcf6r5QRI6xP10ssxw==",
- "note": "0.14.9：联盟宝库（暂未开放）、建筑精铸、突破第三批和阿里巴巴 / 瑟菲斯进阶、新奖池和神秘商店、掉落调整和扫荡、功能分阶段解锁和变强手册、音效重做、战场预警统一、界面动效等",
- "at": "2026-11-29 16:25 UTC"
+ "sig": "NJOa/FvsnnsW6BcZthNnfBY2cnh+dmRFhzpc7+yDwLd4Teyjfzn4XKr+meNXiDUrZHtaSk6Mi/halLvy8P0wKA==",
+ "note": "0.14.9.1 稳定版（GAME_TAG 稳定版，versionCode 346）：「## 0」挪进 changelog_old、版本简史、版本号",
+ "at": "2026-11-29 21:40 UTC"
 }
