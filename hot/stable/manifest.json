@@ -1,11 +1,11 @@
 {
  "ch": "stable",
- "ver": "0.14.8.4",
- "code": 342,
- "size": 25716077,
- "sha256": "91ddb4c11a35a49333f0f8e18e8117e2eed0fa797ed61bc9ae736d15a9588304",
+ "ver": "0.14.9",
+ "code": 344,
+ "size": 26216260,
+ "sha256": "5043e7f087e34c75b3e3c59c9590394243a26a853c6b2b4772d52f36ab53d2d2",
  "minLoader": 1,
- "sig": "NiP9+HdS0pVRalXLumW9gX57sC7F25SmA7VWiG5f84erMURo8F4FT6JMe/rGlcFm4s36dMUIOsG6qK548zxhFA==",
- "note": "0.14.8.4：防改系统时间（联网校准时间；改时间刷每日 / 开拓地会暂停收益）",
- "at": "2026-11-28 21:02 UTC"
+ "sig": "NPy25njdEL3GxLgfEfcvzKgMBzrwlbFwakq7fHkJwelF251cCVVFCFoYrRi076tFVhSeKcf6r5QRI6xP10ssxw==",
+ "note": "0.14.9：联盟宝库（暂未开放）、建筑精铸、突破第三批和阿里巴巴 / 瑟菲斯进阶、新奖池和神秘商店、掉落调整和扫荡、功能分阶段解锁和变强手册、音效重做、战场预警统一、界面动效等",
+ "at": "2026-11-29 16:25 UTC"
 }

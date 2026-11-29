@@ -122,6 +122,7 @@ button:focus-visible{outline:2px solid var(--brass-hi);outline-offset:3px}
 .hst{width:calc(128px * var(--fk,1));display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center;padding:8px 6px;background:#1c1824;box-shadow:0 0 0 2px var(--rivet),inset 0 0 0 1px #2e2838;font-size:.78rem}
 .hst .gp{width:72px;height:96px;object-fit:contain;image-rendering:pixelated}.hst .gi{width:40px;height:40px;object-fit:contain;image-rendering:pixelated}
 .hst b{font-size:.85rem;line-height:1.2}.hst .meta{font-size:.72rem;line-height:1.35}.hst.lock{opacity:.5}.hst .px{min-height:30px;font-size:.8rem;padding:2px 10px;margin-top:auto}
+.jcodds{display:flex;flex-direction:column;gap:6px;margin-top:6px}.jcodds .jcoq>b{font-size:.82rem}.jcodds .jcol{display:flex;flex-wrap:wrap;gap:2px 12px;font-size:.74rem;line-height:1.45;padding:2px 0 0 8px}.jcodds .jcol i{opacity:.6;font-style:normal}.jcodds .jcol .ok{font-weight:bold}   
 .hst .pct{color:var(--brass-hi);font-size:.8rem}
 #combat .sk.ic{background-size:44px 44px;background-position:center 4px;background-repeat:no-repeat;image-rendering:pixelated;justify-content:flex-end;padding-bottom:5px}   
 #combat .sk.ic b{font-size:calc(.7rem * var(--fkc,1));line-height:1.05;text-shadow:0 1px 0 #000,1px 0 0 #000,-1px 0 0 #000,0 -1px 0 #000}
@@ -814,7 +815,7 @@ body.u4ai #combat,body.u4ai #joy,body.u4ai.joyF #joy.live{opacity:.5}body.u4ai.j
 .tabs.sub button{font-size:.9rem;padding:4px 10px}
 .ttree{display:grid;gap:10px;overflow-x:auto;padding:4px 2px 8px;touch-action:pan-x pan-y}
 .tc{display:flex;align-items:flex-start;gap:6px}
-.ttree2{position:relative;display:grid;grid-auto-columns:max-content;column-gap:30px;row-gap:5px;align-items:center;overflow-x:auto;padding:4px 2px 8px;touch-action:pan-x pan-y}   
+.ttree2{position:relative;overflow-x:auto;padding:4px 2px 8px;touch-action:pan-x pan-y}.ttree2 .ttsz{position:relative}.ttree2 .ttin{position:absolute;left:0;top:0;width:max-content;display:grid;grid-auto-columns:max-content;column-gap:30px;row-gap:5px;align-items:center;transform-origin:0 0}      
 .ttree2 .tlines{position:absolute;left:0;top:0;pointer-events:none;z-index:0}.ttree2 .tgrp{position:relative;z-index:1;display:flex;align-items:center;gap:8px;margin-top:8px;color:#c9a24a;font-size:.92em}.ttree2 .tgrp::after{content:'';flex:1;border-top:1px solid #5a5266}.ttree2 .tgrp:first-of-type{margin-top:0}.ttree2 .tn{position:relative;z-index:1}
 .ttree2 .tgrp .px.sm{font-size:.74rem;padding:2px 8px;max-width:calc(100vw - 140px);text-align:left}.h1tall .px.sm{margin-left:8px;font-size:.78rem}.tn .row2 .px.sm{padding:3px 7px}   
 .tkids{display:grid;gap:8px}
@@ -1150,7 +1151,7 @@ img.mici{width:32px;height:32px;image-rendering:pixelated;flex:none;vertical-ali
 .mclist{display:flex;flex-direction:column;gap:6px;margin:8px 0;max-height:calc(58 * var(--uh));overflow-y:auto}   
 #sheet[data-view=merchant]{display:flex;flex-direction:column;box-sizing:border-box}#sheet[data-view=merchant]>*{flex:none}#sheet[data-view=merchant] .mclist{flex:0 1 auto;min-height:calc(24 * var(--uh));max-height:none}   
 .dnlv{font-size:.78em;color:var(--brass-hi);font-weight:400}   
-.mcrow{display:flex;align-items:center;gap:10px;padding:6px 8px;background:var(--rivet);box-shadow:inset 0 0 0 1px var(--iron)}.mcrow>div{flex:1;min-width:0}.mcrow b{font-weight:400;color:var(--brass-hi)}.mcrow button{flex:none;min-width:84px}
+.mcrow{display:flex;align-items:center;gap:10px;padding:6px 8px;background:var(--rivet);box-shadow:inset 0 0 0 1px var(--iron)}.mcrow>div{flex:1;min-width:0}.mcrow b{font-weight:400;color:var(--brass-hi)}.mcrow button{flex:none;min-width:96px;min-height:42px}
 
 
 .wmbox{position:relative;flex:none;box-shadow:0 0 0 2px var(--rivet),inset 0 0 0 1px var(--iron)}
@@ -1476,7 +1477,7 @@ button.ftx-sc{cursor:pointer}button.ftx-sc:hover,button.ftx-sc:focus-visible{bac
   <button class="px" id="rotGo" type="button">仍然继续</button>
 </div>
 <script>
-(function(){var l='zh';try{l=localStorage.getItem('wlwc_lang')||'zh'}catch(e){}function s(u,cb){var e=document.createElement('script');e.src=u;e.onload=function(){cb&&cb()};e.onerror=function(){var d=document.createElement('div');d.style.cssText='position:fixed;left:0;right:0;top:40%;text-align:center;color:#fff;font:16px sans-serif;z-index:99999';d.textContent='游戏文件没下载完整，请刷新页面重试';document.body.appendChild(d)};document.body.appendChild(e)}if(l!=='zh')s("en.faa78d87a8.js",function(){s("g.ccea8eb4b2.js")});else s("g.ccea8eb4b2.js")})();
+(function(){var l='zh';try{l=localStorage.getItem('wlwc_lang')||'zh'}catch(e){}function s(u,cb){var e=document.createElement('script');e.src=u;e.onload=function(){cb&&cb()};e.onerror=function(){var d=document.createElement('div');d.style.cssText='position:fixed;left:0;right:0;top:40%;text-align:center;color:#fff;font:16px sans-serif;z-index:99999';d.textContent='游戏文件没下载完整，请刷新页面重试';document.body.appendChild(d)};document.body.appendChild(e)}if(l!=='zh')s("en.33d1154e94.js",function(){s("g.487994f8e8.js")});else s("g.487994f8e8.js")})();
 </script>
 
 </body>
