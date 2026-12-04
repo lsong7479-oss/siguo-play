@@ -1,11 +1,11 @@
 {
  "ch": "stable",
  "ver": "0.14.10.1",
- "code": 353,
- "size": 27248743,
- "sha256": "6671bf1c21328acfdc65d9ccb3ebc90e12db5ba3e2664e05604ebeb2d2cd4c01",
+ "code": 355,
+ "size": 27248470,
+ "sha256": "e718aa98df78e6c1eb3903e7570796339b69e2cb9e851ff6c32a083348ad5c1d",
  "minLoader": 1,
- "sig": "RNSiI8GemgPWlK9jJO46WI76OsJlh8aQ3XYIv0AETSvGMuQp1+61Ag0mtgJVrG/B+dIZkM/jFk18Nc542yszCA==",
- "note": "0.14.10.1：紫色英雄白金突破九位、八阶九阶地图机制改版、王都保卫战（难度、绝境、继续驻守）、家族贸易一键交易、西奥账本与家族装备界面、主堡一键升级",
- "at": "2026-12-04 16:50 UTC"
+ "sig": "52wCdrgIZDhK5IjpMv/9p3KRXqDax0bGYR2c3+73o19VuBDXDkalCzNkx8uvA1j/1mhJQxqNbJZiV/Cf6q/33A==",
+ "note": "0.14.10.1 热修：教皇·约恩十二主教的减伤上限只在王都保卫战降低（其它恢复 96%）；点建筑镜头不再移动；家族装备套装名",
+ "at": "2026-12-04 17:49 UTC"
 }
