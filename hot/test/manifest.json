@@ -1,11 +1,11 @@
 {
  "ch": "test",
- "ver": "0.14.10.1",
- "code": 354,
- "size": 27248743,
- "sha256": "fe8bc9ba4dfa7894a49e4b97b856b3f553cccbb21b332f448645799f9579cd64",
+ "ver": "0.14.10.1a",
+ "code": 356,
+ "size": 27276062,
+ "sha256": "6222bb5279c982b4d11394d2039c6f20dcc6dbfccb022dff8e5fd664baf3c72e",
  "minLoader": 1,
- "sig": "9SKW0d4BwxXI8GFeCCYKBuEPvLtvb0wp5UnQ+lh5imzzEqC3TWIabEqiJrjzDms5i2L/94neFMo3iIqvxmNF3Q==",
- "note": "0.14.10.1：紫色英雄白金突破九位、八阶九阶地图机制改版、王都保卫战（难度、绝境、继续驻守）、家族贸易一键交易、西奥账本与家族装备界面、主堡一键升级",
- "at": "2026-12-04 17:01 UTC"
+ "sig": "JhYG5nz3c1cefFCP25CcT1hx9sCHSLZJplRnGk6gnZh1MPbuetc6p7fw8IpxskM9XnEpObniI4skKBM5MrPz+w==",
+ "note": "0.14.10.1a：营地顶栏活动 / 商店 / 日常，科技、建筑页吸顶，日常拆签到和任务；主堡科技线重做、电磁能源线补全；装备弹窗、宝石镶嵌页、强化按钮修复",
+ "at": "2026-12-04 18:18 UTC"
 }
