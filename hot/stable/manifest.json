@@ -1,11 +1,11 @@
 {
  "ch": "stable",
- "ver": "0.14.9.2",
- "code": 350,
- "size": 26330208,
- "sha256": "d58de60f260c6969d9e09752161dceef6b7b6b0097c660fb9968900c7f65dc81",
+ "ver": "0.14.10.1",
+ "code": 353,
+ "size": 27248743,
+ "sha256": "6671bf1c21328acfdc65d9ccb3ebc90e12db5ba3e2664e05604ebeb2d2cd4c01",
  "minLoader": 1,
- "sig": "HevKCQWx0Va/y34If+854Ku840xCIkCyqP9eJaxUO9OBz9bDvwwE0dY3BivefIx6oidd2kXTkPWJLEOuYqlPfQ==",
- "note": "0.14.9.2：开屏不再闪过荒野、升星 / 进阶弹窗、魂晶商店英魂金碑和精锻礼包、日常领 3 个换批、爆炸声加回分量、左上卡包固定、高难度每轮誓约、宝石盒每天三轮",
- "at": "2026-11-29 23:27 UTC"
+ "sig": "RNSiI8GemgPWlK9jJO46WI76OsJlh8aQ3XYIv0AETSvGMuQp1+61Ag0mtgJVrG/B+dIZkM/jFk18Nc542yszCA==",
+ "note": "0.14.10.1：紫色英雄白金突破九位、八阶九阶地图机制改版、王都保卫战（难度、绝境、继续驻守）、家族贸易一键交易、西奥账本与家族装备界面、主堡一键升级",
+ "at": "2026-12-04 16:50 UTC"
 }
