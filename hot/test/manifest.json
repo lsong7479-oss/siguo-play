@@ -1,11 +1,11 @@
 {
  "ch": "test",
- "ver": "0.14.9.2",
- "code": 351,
- "size": 26330208,
- "sha256": "0016e9909ca1d1a246e930c669fad9c11a0bb018213473fe66eaeb6a4c985f8e",
+ "ver": "0.14.10",
+ "code": 352,
+ "size": 27029296,
+ "sha256": "d0d6ad9226a3611f8db7f31c59aa0cd30e3742c17cb7439d4ea95f6b22fcaf86",
  "minLoader": 1,
- "sig": "xjQufCBNuq6xRuV5y4eWJvOTBy9K5SATM41X2pfxuyxH0WNgFZBrF8LKeu1Dl1sDUYoaucpBIal7F3eWAw6r4Q==",
- "note": "0.14.9.2 测试版（同稳定版内容）：开屏不再闪、升星 / 进阶弹窗、魂晶商店英魂金碑和精锻礼包、日常领 3 个换批、爆炸声、左上卡包固定、高难度每轮誓约、宝石盒每天三轮",
- "at": "2026-11-29 23:34 UTC"
+ "sig": "n6ImdKYxpWvqhaZTgry/LvMrB+11x0N8JAyLFLcF5tYHFIMb0AkpGHMVRfuukA2MmX22q/BALC7xasI5IW0T5w==",
+ "note": "0.14.10：王都保卫战、防线模式、王牌塔楼、五位新英雄和进阶、家族装备、主堡装置、开拓地卡包、界面底座与五页签导航、悬赏每日刷新、特殊护甲改套装、装备套装独立乘区",
+ "at": "2026-12-04 09:16 UTC"
 }
