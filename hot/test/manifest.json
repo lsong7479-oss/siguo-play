@@ -1,11 +1,11 @@
 {
  "ch": "test",
- "ver": "0.14.10.1a",
- "code": 356,
- "size": 27276062,
- "sha256": "6222bb5279c982b4d11394d2039c6f20dcc6dbfccb022dff8e5fd664baf3c72e",
+ "ver": "0.14.10.1b",
+ "code": 357,
+ "size": 27288925,
+ "sha256": "680ead23aa4ad5bdbb32b3a6b8be7379c8e7667ffd0c9456357f578241f180c1",
  "minLoader": 1,
- "sig": "JhYG5nz3c1cefFCP25CcT1hx9sCHSLZJplRnGk6gnZh1MPbuetc6p7fw8IpxskM9XnEpObniI4skKBM5MrPz+w==",
- "note": "0.14.10.1a：营地顶栏活动 / 商店 / 日常，科技、建筑页吸顶，日常拆签到和任务；主堡科技线重做、电磁能源线补全；装备弹窗、宝石镶嵌页、强化按钮修复",
- "at": "2026-12-04 18:18 UTC"
+ "sig": "Wu0v27Cxyac7aglmA6M8sL9d2wqc8GAOs/LkjBiigBUVsJs8rCCoZNO/cwwHfzItgzN6UZgzc8UnEzvQaof92A==",
+ "note": "英雄技能面板（局内主堡里也能开）；选中建筑的面板固定在建造栏上方；仓库强化材料合页；科技 / 建筑页标题行整理；底部页签换回老顺序",
+ "at": "2026-12-04 21:58 UTC"
 }
