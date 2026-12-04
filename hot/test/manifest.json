@@ -1,11 +1,11 @@
 {
  "ch": "test",
- "ver": "0.14.10",
- "code": 352,
- "size": 27029296,
- "sha256": "d0d6ad9226a3611f8db7f31c59aa0cd30e3742c17cb7439d4ea95f6b22fcaf86",
+ "ver": "0.14.10.1",
+ "code": 354,
+ "size": 27248743,
+ "sha256": "fe8bc9ba4dfa7894a49e4b97b856b3f553cccbb21b332f448645799f9579cd64",
  "minLoader": 1,
- "sig": "n6ImdKYxpWvqhaZTgry/LvMrB+11x0N8JAyLFLcF5tYHFIMb0AkpGHMVRfuukA2MmX22q/BALC7xasI5IW0T5w==",
- "note": "0.14.10：王都保卫战、防线模式、王牌塔楼、五位新英雄和进阶、家族装备、主堡装置、开拓地卡包、界面底座与五页签导航、悬赏每日刷新、特殊护甲改套装、装备套装独立乘区",
- "at": "2026-12-04 09:16 UTC"
+ "sig": "9SKW0d4BwxXI8GFeCCYKBuEPvLtvb0wp5UnQ+lh5imzzEqC3TWIabEqiJrjzDms5i2L/94neFMo3iIqvxmNF3Q==",
+ "note": "0.14.10.1：紫色英雄白金突破九位、八阶九阶地图机制改版、王都保卫战（难度、绝境、继续驻守）、家族贸易一键交易、西奥账本与家族装备界面、主堡一键升级",
+ "at": "2026-12-04 17:01 UTC"
 }
