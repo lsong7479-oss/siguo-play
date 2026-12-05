@@ -1,11 +1,11 @@
 {
  "ch": "test",
- "ver": "0.14.11",
- "code": 360,
- "size": 27857118,
- "sha256": "9ba68b79e3610b9d488108d839b31a8421dddcf4b23464e5b6c3de252ad28117",
+ "ver": "0.14.11a",
+ "code": 362,
+ "size": 27856227,
+ "sha256": "fa269330ac461c20662d176100b79a48aa9b187ce3d4ea4063c1a50ebef4aeb4",
  "minLoader": 1,
- "sig": "hdhM8UdBC048tthAf14HI9GFDClJa0i2tdCt/UAn/tkFIJynG+DIsD6W/itMLE1LJgiz580tAPBZJH77IsUVsw==",
- "note": "0.14.11：五阶、六阶十位新英雄；UP 池 60 / 120 抽保底；地区阶解锁门槛；技能描述简略 / 详细两版；装备弹窗固定高度居中",
- "at": "2026-12-05 09:13 UTC"
+ "sig": "xEOaozTZbf9LOxtum5bzTjlnAlJSlsrDZIlH7T4sAtVpc0hC66rMRoXP1UOonni75k5dt4sPnBUljzGPz6xWrA==",
+ "note": "0.14.11a：英雄给的增伤 / 减伤统一进英雄池；线圈、篝火跨波保留；坚壁改成临时盾墙；炼狱、深渊亡灵卡可刷新；黄虎御敌之策射程在面板上显示",
+ "at": "2026-12-05 15:07 UTC"
 }
