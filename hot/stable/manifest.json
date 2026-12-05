@@ -1,11 +1,11 @@
 {
  "ch": "stable",
- "ver": "0.14.10.1",
- "code": 355,
- "size": 27248470,
- "sha256": "e718aa98df78e6c1eb3903e7570796339b69e2cb9e851ff6c32a083348ad5c1d",
+ "ver": "0.14.10.1c",
+ "code": 359,
+ "size": 27293171,
+ "sha256": "683e79ed70cbe8c6f3bc0787f76a5b4906178e6daa99abf03b0688909322609b",
  "minLoader": 1,
- "sig": "52wCdrgIZDhK5IjpMv/9p3KRXqDax0bGYR2c3+73o19VuBDXDkalCzNkx8uvA1j/1mhJQxqNbJZiV/Cf6q/33A==",
- "note": "0.14.10.1 热修：教皇·约恩十二主教的减伤上限只在王都保卫战降低（其它恢复 96%）；点建筑镜头不再移动；家族装备套装名",
- "at": "2026-12-04 17:49 UTC"
+ "sig": "+FpGqAsd0MnbG39CszY37+0q2SBHzyuvj1UHe0swwcsE9Of0Kl+ucwIGmmboNhEFGYMrs/3uIMHXeqC7SFeN3g==",
+ "note": "0.14.10.1c：英雄技能面板（局内主堡里也能开）；选中建筑面板固定在建造栏上方；局内画面性能优化；盐铁税、战利品、算缗告缗随地区阶数增长并吃赚钱能手；仓库强化材料合页、主堡页整理、底部页签换回老顺序",
+ "at": "2026-12-05 00:42 UTC"
 }
