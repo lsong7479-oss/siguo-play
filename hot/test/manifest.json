@@ -1,11 +1,11 @@
 {
  "ch": "test",
- "ver": "0.14.10.1b",
- "code": 357,
- "size": 27288925,
- "sha256": "680ead23aa4ad5bdbb32b3a6b8be7379c8e7667ffd0c9456357f578241f180c1",
+ "ver": "0.14.10.1c",
+ "code": 358,
+ "size": 27293171,
+ "sha256": "b0a2279426f26d8e3d3c411eaecdbe5e643bd5ddbc487c67d3f1d2698ef6deb4",
  "minLoader": 1,
- "sig": "Wu0v27Cxyac7aglmA6M8sL9d2wqc8GAOs/LkjBiigBUVsJs8rCCoZNO/cwwHfzItgzN6UZgzc8UnEzvQaof92A==",
- "note": "英雄技能面板（局内主堡里也能开）；选中建筑的面板固定在建造栏上方；仓库强化材料合页；科技 / 建筑页标题行整理；底部页签换回老顺序",
- "at": "2026-12-04 21:58 UTC"
+ "sig": "GHUAUyGWGg8g5nk1VwE2rfJK9UiTk7Peqwuw2X18nvBaBE57VkVUdr5GJJi/F5eccwqF80Awd9ChEbPgf4DS0A==",
+ "note": "局内画面性能优化；点建筑时面板不再先在中间闪一下；盐铁税、战利品、算缗告缗随地区阶数增长（九阶 2.6 倍）并吃赚钱能手；建筑详情抽屉不被标题行挡住",
+ "at": "2026-12-05 00:27 UTC"
 }
