@@ -1,11 +1,11 @@
 {
  "ch": "test",
- "ver": "0.14.11a",
- "code": 362,
- "size": 27856227,
- "sha256": "fa269330ac461c20662d176100b79a48aa9b187ce3d4ea4063c1a50ebef4aeb4",
+ "ver": "0.14.11b",
+ "code": 363,
+ "size": 27857019,
+ "sha256": "7e24cee73c4cc4dfb62010709e6bbffcea3e7c6569f116349e9fe581daf57f1a",
  "minLoader": 1,
- "sig": "xEOaozTZbf9LOxtum5bzTjlnAlJSlsrDZIlH7T4sAtVpc0hC66rMRoXP1UOonni75k5dt4sPnBUljzGPz6xWrA==",
- "note": "0.14.11a：英雄给的增伤 / 减伤统一进英雄池；线圈、篝火跨波保留；坚壁改成临时盾墙；炼狱、深渊亡灵卡可刷新；黄虎御敌之策射程在面板上显示",
- "at": "2026-12-05 15:07 UTC"
+ "sig": "Wlar+XwuFO8+SMWVnE2Kn97qGClRklh3p8mXpcDhv3+MiAkcWz3W9fEXOWAKe4SqFbZBeiiQscyXbPUaZ69r5w==",
+ "note": "0.14.11b：西奥金融操纵削弱（涨跌幅越大越少见、做多做空失败率提高）；埃里希攻守之势改和卡牌加成相加；找路性能优化；线圈物防不再被清零",
+ "at": "2026-12-05 16:43 UTC"
 }
