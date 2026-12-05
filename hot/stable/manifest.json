@@ -1,11 +1,11 @@
 {
  "ch": "stable",
- "ver": "0.14.10.1c",
- "code": 359,
- "size": 27293171,
- "sha256": "683e79ed70cbe8c6f3bc0787f76a5b4906178e6daa99abf03b0688909322609b",
+ "ver": "0.14.11",
+ "code": 361,
+ "size": 27857118,
+ "sha256": "928df67906657964cf1ac413ce1cafbccc711234a08262ec4d6fa2689b969d9f",
  "minLoader": 1,
- "sig": "+FpGqAsd0MnbG39CszY37+0q2SBHzyuvj1UHe0swwcsE9Of0Kl+ucwIGmmboNhEFGYMrs/3uIMHXeqC7SFeN3g==",
- "note": "0.14.10.1c：英雄技能面板（局内主堡里也能开）；选中建筑面板固定在建造栏上方；局内画面性能优化；盐铁税、战利品、算缗告缗随地区阶数增长并吃赚钱能手；仓库强化材料合页、主堡页整理、底部页签换回老顺序",
- "at": "2026-12-05 00:42 UTC"
+ "sig": "8J+jMQBcnrMm5OdjsEf0TvLu+n3THVNULf07P5s0fM3BcEZuzh+4734RXjRJAwjm8FQkDPlbCN5YddVwMU9Klg==",
+ "note": "0.14.11：五阶、六阶十位新英雄；UP 池 60 / 120 抽保底；地区阶解锁门槛；技能描述简略 / 详细两版；装备弹窗固定高度居中",
+ "at": "2026-12-05 09:29 UTC"
 }
