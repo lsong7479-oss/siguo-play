@@ -1,11 +1,11 @@
 {
  "ch": "test",
- "ver": "0.14.10.1c",
- "code": 358,
- "size": 27293171,
- "sha256": "b0a2279426f26d8e3d3c411eaecdbe5e643bd5ddbc487c67d3f1d2698ef6deb4",
+ "ver": "0.14.11",
+ "code": 360,
+ "size": 27857118,
+ "sha256": "9ba68b79e3610b9d488108d839b31a8421dddcf4b23464e5b6c3de252ad28117",
  "minLoader": 1,
- "sig": "GHUAUyGWGg8g5nk1VwE2rfJK9UiTk7Peqwuw2X18nvBaBE57VkVUdr5GJJi/F5eccwqF80Awd9ChEbPgf4DS0A==",
- "note": "局内画面性能优化；点建筑时面板不再先在中间闪一下；盐铁税、战利品、算缗告缗随地区阶数增长（九阶 2.6 倍）并吃赚钱能手；建筑详情抽屉不被标题行挡住",
- "at": "2026-12-05 00:27 UTC"
+ "sig": "hdhM8UdBC048tthAf14HI9GFDClJa0i2tdCt/UAn/tkFIJynG+DIsD6W/itMLE1LJgiz580tAPBZJH77IsUVsw==",
+ "note": "0.14.11：五阶、六阶十位新英雄；UP 池 60 / 120 抽保底；地区阶解锁门槛；技能描述简略 / 详细两版；装备弹窗固定高度居中",
+ "at": "2026-12-05 09:13 UTC"
 }
