@@ -1012,6 +1012,9 @@ h4.sh .meta{font-family:var(--f-body);letter-spacing:0;margin-left:6px}
 .hdh{display:grid;grid-template-columns:48px minmax(0,1fr) auto;gap:10px;align-items:center;padding:6px 8px;background:#16131b;box-shadow:inset 0 0 0 1px var(--iron-hi)}
 .hdh img{width:48px;height:48px;object-fit:contain;image-rendering:pixelated}
 .hdh>div:not(.subtabs){display:grid;gap:2px;min-width:0}.hdh b{font-family:var(--f-display);font-weight:400;font-size:1.35rem;color:var(--brass-hi)}
+.hdh .hdn{display:flex;align-items:baseline;gap:6px;min-width:0;flex-wrap:nowrap}.hdh .hdn b{white-space:nowrap}.hdh .hdt{font-size:.78rem;white-space:nowrap;flex:none}
+:where(html[data-bp=port]) .hdh{grid-template-columns:36px minmax(0,1fr)}:where(html[data-bp=port]) .hdh img{width:36px;height:36px}:where(html[data-bp=port]) .hdh>.subtabs{grid-column:1/-1}   
+.hdh .hstb{flex:none;border:0;background:none;color:var(--ink-dim,#8a8494);font-size:1.25rem;line-height:1;padding:0 4px;cursor:pointer}.hdh .hstb.on{color:#f0c060;text-shadow:0 0 6px rgba(240,192,96,.6)}
 .subtabs{display:flex;gap:6px}.subtabs .px{font-size:.9rem;padding:5px 12px}
 .hdb{flex:1 1 auto;min-height:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;touch-action:pan-y;padding:2px 4px 6px 2px;display:flex;flex-direction:column;gap:10px}
 .hdb>*{flex:none}
@@ -1487,7 +1490,7 @@ button.ftx-sc{cursor:pointer}button.ftx-sc:hover,button.ftx-sc:focus-visible{bac
   <button class="px" id="rotGo" type="button">仍然继续</button>
 </div>
 <script>
-(function(){var l='zh';try{l=localStorage.getItem('wlwc_lang')||'zh'}catch(e){}function s(u,cb){var e=document.createElement('script');e.src=u;e.onload=function(){cb&&cb()};e.onerror=function(){var d=document.createElement('div');d.style.cssText='position:fixed;left:0;right:0;top:40%;text-align:center;color:#fff;font:16px sans-serif;z-index:99999';d.textContent='游戏文件没下载完整，请刷新页面重试';document.body.appendChild(d)};document.body.appendChild(e)}if(l!=='zh')s("en.af0bc49753.js",function(){s("g.18f074c2d7.js")});else s("g.18f074c2d7.js")})();
+(function(){var l='zh';try{l=localStorage.getItem('wlwc_lang')||'zh'}catch(e){}function s(u,cb){var e=document.createElement('script');e.src=u;e.onload=function(){cb&&cb()};e.onerror=function(){var d=document.createElement('div');d.style.cssText='position:fixed;left:0;right:0;top:40%;text-align:center;color:#fff;font:16px sans-serif;z-index:99999';d.textContent='游戏文件没下载完整，请刷新页面重试';document.body.appendChild(d)};document.body.appendChild(e)}if(l!=='zh')s("en.af0bc49753.js",function(){s("g.da46f632cd.js")});else s("g.da46f632cd.js")})();
 </script>
 
 </body>
