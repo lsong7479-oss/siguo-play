@@ -1,11 +1,11 @@
 {
  "ch": "test",
- "ver": "0.14.11b",
- "code": 363,
- "size": 27857019,
- "sha256": "7e24cee73c4cc4dfb62010709e6bbffcea3e7c6569f116349e9fe581daf57f1a",
+ "ver": "0.14.11.1",
+ "code": 364,
+ "size": 28278188,
+ "sha256": "9a187cbc61946a11151b76bd9d041bf89b55afcbaddf57fdf8d4934b63121ea7",
  "minLoader": 1,
- "sig": "Wlar+XwuFO8+SMWVnE2Kn97qGClRklh3p8mXpcDhv3+MiAkcWz3W9fEXOWAKe4SqFbZBeiiQscyXbPUaZ69r5w==",
- "note": "0.14.11b：西奥金融操纵削弱（涨跌幅越大越少见、做多做空失败率提高）；埃里希攻守之势改和卡牌加成相加；找路性能优化；线圈物防不再被清零",
- "at": "2026-12-05 16:43 UTC"
+ "sig": "ndi2ac8awVT0vDKZkISCU+MQE4gwxeo+spC5g9i/jk4pd6PQJSE9S2voDl9K9n8TtINnNYYld7fsI6Syi/s/tg==",
+ "note": "新英雄：王牌飞行员·安托万、拆弹专家·诺贝尔，七阶台风船长·圣迭戈、船舶匠师·西门、雪橇驭手·阿蒙森、战斗法师·希尔薇、风魔导师·泰利、玄钢大匠·伯恩、土象驭者·赤木弘毅；天气统一；本命王牌科技；英雄托管按冷却分三档；杰克全域打击调整；西奥股市：内在价值与回归；开拓地一键拆除；地图解锁提示收进问号",
+ "at": "2026-12-06 04:10 UTC"
 }
