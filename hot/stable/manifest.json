@@ -1,11 +1,11 @@
 {
  "ch": "stable",
- "ver": "0.14.11",
- "code": 361,
- "size": 27857118,
- "sha256": "928df67906657964cf1ac413ce1cafbccc711234a08262ec4d6fa2689b969d9f",
+ "ver": "0.14.11.2a",
+ "code": 366,
+ "size": 32655157,
+ "sha256": "6d502486c3e323ea40ff63f85f7ee2f1ec99aba946ae009fa86bc1cc535244d8",
  "minLoader": 1,
- "sig": "8J+jMQBcnrMm5OdjsEf0TvLu+n3THVNULf07P5s0fM3BcEZuzh+4734RXjRJAwjm8FQkDPlbCN5YddVwMU9Klg==",
- "note": "0.14.11：五阶、六阶十位新英雄；UP 池 60 / 120 抽保底；地区阶解锁门槛；技能描述简略 / 详细两版；装备弹窗固定高度居中",
- "at": "2026-12-05 09:29 UTC"
+ "sig": "N6dIz8L4KiYS+hbms6eEuR/4n5C8oRDqMwIOiL2m4lGkErYKFuuFlzPBDUJJlkubPb+UC0Br1LfTLMGze90aKg==",
+ "note": "开拓地重做：民居分阶层、按户需求与满意度、道路拥堵、仓库马车与水运、产业链、人头税与消费税；山、高原、河湖与桥；第二卷开拓地扩大；新的道路贴图和「交」页签，建筑可镜像、中民居可转向，进开拓地更快；生产科技 25 级五段、兵营整体进阶；剧情波次不再重复（每 10 波首领）、八阶剧情 25 章；载具英雄小人重画；审判骑士改名杰斯特；血脉重塑 / 提纯改用魂晶；商店告罄图标；0.14.11.2 维护礼包 800 魂晶。老存档的开拓地会自动迁移。",
+ "at": "2026-12-07 09:05 UTC"
 }
