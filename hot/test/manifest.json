@@ -1,11 +1,11 @@
 {
  "ch": "test",
- "ver": "0.14.11.2c",
- "code": 369,
- "size": 30907673,
- "sha256": "55870d243f0e7420fca965d91ae4764d455b921927eaa91f20494d6052702fd8",
+ "ver": "0.14.11.2d",
+ "code": 371,
+ "size": 30910580,
+ "sha256": "4db05c818abd9dc82f051ea6c8ffebc8bf9bc089d7ec8c4c7cd8c96d93e65486",
  "minLoader": 1,
- "sig": "vi+F4sxxB83qGi1Oxk1sFKwOhznRwHs8xzsFUM5PUU+dVV0Sc6VBrjlNAqLZ8Kt9qbbOoMmbjiY5UtWrXiAAYA==",
- "note": "开拓地改为全景地图：点建筑查看产出、升级、突破，空地基可建造；入口改为「查看开拓地」「经营模式」两个按钮；林顿的被动改为让周围友军远程物理单位射程增加；雷尔手机操作改为技能按钮为主，点空地发射钩索，新增收钩按钮。",
- "at": "2026-12-07 20:45 UTC"
+ "sig": "WULDvXhkm40aLDLsGhrWWEe6LCHQN+QmkTuZBhRiSo15pruBxwiyEBTOPdfOKYgoU5Qos3cCfsYyWRS1ManJSw==",
+ "note": "开拓地新增全景地图与槽位模式：建筑升级、突破暴击、一键升级与领取，码头沿河建造；原经营模式可按地区或在设置里整体关闭；商队改为弹窗、左右切换；新英雄：斩龙勇士·雷尔、梦魇巫女·安琪拉、打更人·林顿；存档导出导入改为加密并只认本机，换机请联系作者；大图按需读取，启动更快；修复两处真机卡死。",
+ "at": "2026-12-07 21:46 UTC"
 }
