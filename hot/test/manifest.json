@@ -1,11 +1,11 @@
 {
  "ch": "test",
- "ver": "0.14.11.2b",
- "code": 368,
- "size": 29189658,
- "sha256": "9e402f112786ade9c8491121e4ea410419177e0009bef4b0fdbd7a56e120f981",
+ "ver": "0.14.11.2c",
+ "code": 369,
+ "size": 30907673,
+ "sha256": "55870d243f0e7420fca965d91ae4764d455b921927eaa91f20494d6052702fd8",
  "minLoader": 1,
- "sig": "qhGzrS657Qt7ykwnt2qnx4LNb4Pp+cLu3qQBB0oA+jzzdBb5JF1USZwIil6e9rvfw519uVJfL5jFLFG8eh5yaA==",
- "note": "开拓地新增槽位模式（建筑升级、突破暴击、一键升级与领取），原经营模式改为每块地可开关；新英雄：斩龙勇士·雷尔、梦魇巫女·安琪拉、打更人·林顿；存档导出导入改为加密并只认本机，换机请联系作者；大图改为按需读取，启动更快；修复两处真机卡死。",
- "at": "2026-12-07 19:49 UTC"
+ "sig": "vi+F4sxxB83qGi1Oxk1sFKwOhznRwHs8xzsFUM5PUU+dVV0Sc6VBrjlNAqLZ8Kt9qbbOoMmbjiY5UtWrXiAAYA==",
+ "note": "开拓地改为全景地图：点建筑查看产出、升级、突破，空地基可建造；入口改为「查看开拓地」「经营模式」两个按钮；林顿的被动改为让周围友军远程物理单位射程增加；雷尔手机操作改为技能按钮为主，点空地发射钩索，新增收钩按钮。",
+ "at": "2026-12-07 20:45 UTC"
 }
