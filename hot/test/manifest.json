@@ -1,11 +1,11 @@
 {
  "ch": "test",
- "ver": "0.14.11.2d",
- "code": 371,
- "size": 30910580,
- "sha256": "4db05c818abd9dc82f051ea6c8ffebc8bf9bc089d7ec8c4c7cd8c96d93e65486",
+ "ver": "0.14.11.2e",
+ "code": 373,
+ "size": 29245787,
+ "sha256": "0aae3456eae3df169c1a231fd9053eb77872591f64f908dc7fb37a772d863357",
  "minLoader": 1,
- "sig": "WULDvXhkm40aLDLsGhrWWEe6LCHQN+QmkTuZBhRiSo15pruBxwiyEBTOPdfOKYgoU5Qos3cCfsYyWRS1ManJSw==",
- "note": "开拓地新增全景地图与槽位模式：建筑升级、突破暴击、一键升级与领取，码头沿河建造；原经营模式可按地区或在设置里整体关闭；商队改为弹窗、左右切换；新英雄：斩龙勇士·雷尔、梦魇巫女·安琪拉、打更人·林顿；存档导出导入改为加密并只认本机，换机请联系作者；大图按需读取，启动更快；修复两处真机卡死。",
- "at": "2026-12-07 21:46 UTC"
+ "sig": "Mcekr55AVktQHDxI6o5aGnY3viTE7+bD4gRb1r0QubUxzFX+P8hWuqCDyQGD3g/IVlyPt7/lENEyMAC3Fb8PEg==",
+ "note": "开拓地全景地图改为与游戏统一的 2.5D 画面：每种建筑有各自的造型，可缩放、拖动；建筑详情可一键升级到最高，产出显示小数；建造列表写明作用、产出和花费；升级花费改为线性增长、突破后翻倍，建材为主要瓶颈；入侵战暂时停用；商队改为弹窗、左右切换；设置 → 其它新增经营模式总开关。",
+ "at": "2026-12-07 23:58 UTC"
 }
