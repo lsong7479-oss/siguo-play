@@ -1022,8 +1022,9 @@ h4.sh .meta{font-family:var(--f-body);letter-spacing:0;margin-left:6px}
 .hdh img{width:48px;height:48px;object-fit:contain;image-rendering:pixelated}
 .hdh>div:not(.subtabs){display:grid;gap:2px;min-width:0}.hdh b{font-family:var(--f-display);font-weight:400;font-size:1.35rem;color:var(--brass-hi)}
 .hdh .hdn{display:flex;align-items:baseline;gap:6px;min-width:0;flex-wrap:nowrap}.hdh .hdn b{white-space:nowrap}.hdh .hdt{font-size:.78rem;white-space:nowrap;flex:none}
-:where(html[data-bp=port]) .hdh{grid-template-columns:36px minmax(0,1fr)}:where(html[data-bp=port]) .hdh img{width:36px;height:36px}:where(html[data-bp=port]) .hdh>.subtabs{grid-column:1/-1}   
+:where(html[data-bp=port]) .hdh{grid-template-columns:36px minmax(0,1fr) auto}:where(html[data-bp=port]) .hdh img{width:36px;height:36px}:where(html[data-bp=port]) .hdh>.subtabs{grid-column:auto}   
 .hdh .hstb{flex:none;border:0;background:none;color:var(--ink-dim,#8a8494);font-size:1.25rem;line-height:1;padding:0 4px;cursor:pointer}.hdh .hstb.on{color:#f0c060;text-shadow:0 0 6px rgba(240,192,96,.6)}
+.hdh{position:relative}.hdh>.subtabs{align-self:end;padding-top:22px}.hdh>.hdq{position:absolute;top:4px;right:6px}.hdh .hdlv{flex:none;white-space:nowrap;color:var(--ink-dim,#a9a0b3);font-size:.85rem}.hr .hnl{display:flex;align-items:baseline;gap:4px;min-width:0;overflow-x:auto;white-space:nowrap;scrollbar-width:none}.hr .hnl::-webkit-scrollbar{display:none}.hr .hnl b{overflow:visible;text-overflow:clip;flex:none}.hr .hlv{flex:none;color:var(--ink-dim,#a9a0b3);font-size:.78rem}
 .subtabs{display:flex;gap:6px}.subtabs .px{font-size:.9rem;padding:5px 12px}
 .hdb{flex:1 1 auto;min-height:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;touch-action:pan-y;padding:2px 4px 6px 2px;display:flex;flex-direction:column;gap:10px}
 .hdb>*{flex:none}
@@ -1037,7 +1038,7 @@ html.fkUp .statg{grid-template-columns:repeat(auto-fill,minmax(6.4em,1fr))}
 html.fkUp #stats{grid-template-columns:minmax(0,max-content)}html.fkUp #stats .wave{white-space:normal}   
 html.fkBig:where([data-bp=land]) #sel .top{grid-template-columns:minmax(0,1fr)}   
 html.fkUp .hr .hn b{white-space:normal;overflow-wrap:anywhere}   
-html.fkUp:where([data-bp=port]) .hdh{grid-template-columns:36px minmax(0,1fr)}html.fkUp:where([data-bp=port]) .hdh>.subtabs{grid-column:1/-1}   
+html.fkUp:where([data-bp=port]) .hdh{grid-template-columns:36px minmax(0,1fr) auto}html.fkUp:where([data-bp=port]) .hdh>.subtabs{grid-column:auto}   
 .hdb .actions{margin-top:2px}
 .skl.big{gap:10px;font-size:.85rem}.skl.big>div{padding:8px 10px;background:#16131b;box-shadow:inset 0 0 0 1px var(--iron)}.skl.big>div.no{opacity:.6}.skl.big>div.psv{box-shadow:inset 0 0 0 1px var(--brass)}
 .eqbox{margin:0}.eqwrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
@@ -1658,7 +1659,7 @@ button.ftx-sc{cursor:pointer}button.ftx-sc:hover,button.ftx-sc:focus-visible{bac
 <script type="text/x-img" id="i:wm:icons">img/5bd2d53e6a.png</script>
 <script type="text/x-img" id="i:ware">img/c1cd7e4e16.png</script>
 <script>
-(function(){var l='zh';try{l=localStorage.getItem('wlwc_lang')||'zh'}catch(e){}function s(u,cb){var e=document.createElement('script');e.src=u;e.onload=function(){cb&&cb()};e.onerror=function(){var d=document.createElement('div');d.style.cssText='position:fixed;left:0;right:0;top:40%;text-align:center;color:#fff;font:16px sans-serif;z-index:99999';d.textContent='游戏文件没下载完整，请刷新页面重试';document.body.appendChild(d)};document.body.appendChild(e)}if(l!=='zh')s("en.1d24db8752.js",function(){s("g.ee1172487d.js")});else s("g.ee1172487d.js")})();
+(function(){var l='zh';try{l=localStorage.getItem('wlwc_lang')||'zh'}catch(e){}function s(u,cb){var e=document.createElement('script');e.src=u;e.onload=function(){cb&&cb()};e.onerror=function(){var d=document.createElement('div');d.style.cssText='position:fixed;left:0;right:0;top:40%;text-align:center;color:#fff;font:16px sans-serif;z-index:99999';d.textContent='游戏文件没下载完整，请刷新页面重试';document.body.appendChild(d)};document.body.appendChild(e)}if(l!=='zh')s("en.1d24db8752.js",function(){s("g.9acfef16f9.js")});else s("g.9acfef16f9.js")})();
 </script>
 
 
