@@ -4,6 +4,7 @@
 "name": "箭塔",
 "cat": "tower",
 "catN": "塔楼",
+"nw": true,
 "img": "media/towers/arrowTower.webp",
 "adv": "联合箭塔",
 "advImg": "media/towers/arrowTower_adv.webp"
@@ -13,6 +14,7 @@
 "name": "弩炮塔",
 "cat": "tower",
 "catN": "塔楼",
+"nw": true,
 "img": "media/towers/ballista.webp",
 "adv": "铁血弩炮",
 "advImg": "media/towers/ballista_adv.webp"
@@ -22,6 +24,7 @@
 "name": "投石塔",
 "cat": "tower",
 "catN": "塔楼",
+"nw": true,
 "img": "media/towers/catapult.webp",
 "adv": "机簧投石",
 "advImg": "media/towers/catapult_adv.webp"
@@ -31,6 +34,7 @@
 "name": "火炮塔",
 "cat": "tower",
 "catN": "塔楼",
+"nw": true,
 "img": "media/towers/cannon.webp",
 "adv": "要塞火炮",
 "advImg": "media/towers/cannon_adv.webp"
@@ -40,6 +44,7 @@
 "name": "瞭望塔",
 "cat": "tower",
 "catN": "塔楼",
+"nw": true,
 "img": "media/towers/watchtower.webp",
 "adv": null,
 "advImg": null
@@ -49,6 +54,7 @@
 "name": "冰球塔",
 "cat": "magic",
 "catN": "魔法",
+"nw": true,
 "img": "media/towers/iceTower.webp",
 "adv": "冰域塔",
 "advImg": "media/towers/iceTower_adv.webp"
@@ -58,6 +64,7 @@
 "name": "火球塔",
 "cat": "magic",
 "catN": "魔法",
+"nw": true,
 "img": "media/towers/fireTower.webp",
 "adv": "熔火塔",
 "advImg": "media/towers/fireTower_adv.webp"
@@ -67,6 +74,7 @@
 "name": "土刺塔",
 "cat": "magic",
 "catN": "魔法",
+"nw": true,
 "img": "media/towers/earthTower.webp",
 "adv": "大地塔",
 "advImg": "media/towers/earthTower_adv.webp"
@@ -76,6 +84,7 @@
 "name": "旋风塔",
 "cat": "magic",
 "catN": "魔法",
+"nw": true,
 "img": "media/towers/windTower.webp",
 "adv": "裂风塔",
 "advImg": "media/towers/windTower_adv.webp"
@@ -85,6 +94,7 @@
 "name": "喷火塔",
 "cat": "tower",
 "catN": "塔楼",
+"nw": true,
 "img": "media/towers/flameTower.webp",
 "adv": "蒸汽火塔",
 "advImg": "media/towers/flameTower_adv.webp"
@@ -94,6 +104,7 @@
 "name": "雷电塔",
 "cat": "magic",
 "catN": "魔法",
+"nw": true,
 "img": "media/towers/lightningTower.webp",
 "adv": "圣光雷塔",
 "advImg": "media/towers/lightningTower_adv.webp"
@@ -103,6 +114,7 @@
 "name": "激光塔",
 "cat": "magic",
 "catN": "魔法",
+"nw": true,
 "img": "media/towers/laserTower.webp",
 "adv": "灼炎光塔",
 "advImg": "media/towers/laserTower_adv.webp"
@@ -112,6 +124,7 @@
 "name": "战鼓楼",
 "cat": "util",
 "catN": "功能",
+"nw": true,
 "img": "media/towers/warDrum.webp",
 "adv": null,
 "advImg": null
@@ -121,6 +134,7 @@
 "name": "矿山",
 "cat": "util",
 "catN": "功能",
+"nw": true,
 "img": "media/towers/goldMine.webp",
 "adv": null,
 "advImg": null
@@ -130,6 +144,7 @@
 "name": "维修塔",
 "cat": "util",
 "catN": "功能",
+"nw": true,
 "img": "media/towers/repairTower.webp",
 "adv": null,
 "advImg": null
@@ -139,6 +154,7 @@
 "name": "捕兽夹",
 "cat": "trap",
 "catN": "陷阱",
+"nw": true,
 "img": "media/towers/bearTrap.webp",
 "adv": null,
 "advImg": null
@@ -148,6 +164,7 @@
 "name": "地雷",
 "cat": "trap",
 "catN": "陷阱",
+"nw": true,
 "img": "media/towers/mine.webp",
 "adv": null,
 "advImg": null
@@ -157,6 +174,7 @@
 "name": "燃烧地雷",
 "cat": "trap",
 "catN": "陷阱",
+"nw": true,
 "img": "media/towers/fireMine.webp",
 "adv": null,
 "advImg": null
@@ -166,6 +184,7 @@
 "name": "尖刺",
 "cat": "trap",
 "catN": "陷阱",
+"nw": true,
 "img": "media/towers/spikes.webp",
 "adv": null,
 "advImg": null
@@ -175,6 +194,7 @@
 "name": "城墙",
 "cat": "wall",
 "catN": "城墙",
+"nw": true,
 "img": "media/towers/wall.webp",
 "adv": null,
 "advImg": null
@@ -184,6 +204,7 @@
 "name": "城门",
 "cat": "wall",
 "catN": "城墙",
+"nw": true,
 "img": "media/towers/gate.webp",
 "adv": null,
 "advImg": null
@@ -193,6 +214,7 @@
 "name": "荆棘墙",
 "cat": "wall",
 "catN": "城墙",
+"nw": true,
 "img": "media/towers/thornWall.webp",
 "adv": null,
 "advImg": null
@@ -202,6 +224,7 @@
 "name": "荆棘城门",
 "cat": "wall",
 "catN": "城墙",
+"nw": true,
 "img": "media/towers/thornGate.webp",
 "adv": null,
 "advImg": null
@@ -211,6 +234,7 @@
 "name": "神圣墙",
 "cat": "wall",
 "catN": "城墙",
+"nw": true,
 "img": "media/towers/holyWall.webp",
 "adv": "圣佑墙",
 "advImg": null
@@ -220,6 +244,7 @@
 "name": "神圣城门",
 "cat": "wall",
 "catN": "城墙",
+"nw": true,
 "img": "media/towers/holyGate.webp",
 "adv": null,
 "advImg": null
@@ -229,6 +254,7 @@
 "name": "寒冰墙",
 "cat": "wall",
 "catN": "城墙",
+"nw": true,
 "img": "media/towers/iceWall.webp",
 "adv": null,
 "advImg": null
@@ -238,6 +264,7 @@
 "name": "寒冰城门",
 "cat": "wall",
 "catN": "城墙",
+"nw": true,
 "img": "media/towers/iceGate.webp",
 "adv": null,
 "advImg": null
@@ -247,6 +274,7 @@
 "name": "魔法电墙",
 "cat": "wall",
 "catN": "城墙",
+"nw": true,
 "img": "media/towers/shockWall.webp",
 "adv": null,
 "advImg": null
@@ -256,6 +284,7 @@
 "name": "魔法电门",
 "cat": "wall",
 "catN": "城墙",
+"nw": true,
 "img": "media/towers/shockGate.webp",
 "adv": null,
 "advImg": null
@@ -265,6 +294,7 @@
 "name": "铁血城墙",
 "cat": "wall",
 "catN": "城墙",
+"nw": true,
 "img": "media/towers/ironWall.webp",
 "adv": "赤血城墙",
 "advImg": null
@@ -274,6 +304,7 @@
 "name": "铁血城门",
 "cat": "wall",
 "catN": "城墙",
+"nw": true,
 "img": "media/towers/ironGate.webp",
 "adv": null,
 "advImg": null
@@ -283,6 +314,7 @@
 "name": "符墙",
 "cat": "wall",
 "catN": "城墙",
+"nw": true,
 "img": "media/towers/taoWall.webp",
 "adv": "御箓墙",
 "advImg": null
@@ -292,6 +324,7 @@
 "name": "符门",
 "cat": "wall",
 "catN": "城墙",
+"nw": true,
 "img": "media/towers/taoGate.webp",
 "adv": null,
 "advImg": null
@@ -301,6 +334,7 @@
 "name": "玄钢城墙",
 "cat": "wall",
 "catN": "城墙",
+"nw": true,
 "img": "media/towers/xgWall.webp",
 "adv": null,
 "advImg": null
@@ -310,6 +344,7 @@
 "name": "玄钢城门",
 "cat": "wall",
 "catN": "城墙",
+"nw": true,
 "img": "media/towers/xgGate.webp",
 "adv": null,
 "advImg": null
@@ -319,6 +354,7 @@
 "name": "黑曜城墙",
 "cat": "wall",
 "catN": "城墙",
+"nw": true,
 "img": "media/towers/obWall.webp",
 "adv": null,
 "advImg": null
@@ -328,6 +364,7 @@
 "name": "黑曜城门",
 "cat": "wall",
 "catN": "城墙",
+"nw": true,
 "img": "media/towers/obGate.webp",
 "adv": null,
 "advImg": null
@@ -337,6 +374,7 @@
 "name": "不朽城墙",
 "cat": "wall",
 "catN": "城墙",
+"nw": true,
 "img": "media/towers/immortalWall.webp",
 "adv": null,
 "advImg": null
@@ -346,6 +384,7 @@
 "name": "不朽城门",
 "cat": "wall",
 "catN": "城墙",
+"nw": true,
 "img": "media/towers/immortalGate.webp",
 "adv": null,
 "advImg": null
@@ -355,6 +394,7 @@
 "name": "长城城墙",
 "cat": "wall",
 "catN": "城墙",
+"nw": true,
 "img": "media/towers/gwWall.webp",
 "adv": null,
 "advImg": null
@@ -364,6 +404,7 @@
 "name": "长城城门",
 "cat": "wall",
 "catN": "城墙",
+"nw": true,
 "img": "media/towers/gwGate.webp",
 "adv": null,
 "advImg": null
@@ -373,6 +414,7 @@
 "name": "火枪塔",
 "cat": "tower",
 "catN": "塔楼",
+"nw": true,
 "img": "media/towers/musketTower.webp",
 "adv": "联发火枪",
 "advImg": "media/towers/musketTower_adv.webp"
@@ -382,6 +424,7 @@
 "name": "供暖塔",
 "cat": "util",
 "catN": "功能",
+"nw": true,
 "img": "media/towers/bcHeater.webp",
 "adv": null,
 "advImg": null
@@ -391,6 +434,7 @@
 "name": "长明灯",
 "cat": "util",
 "catN": "功能",
+"nw": true,
 "img": "media/towers/vcLamp.webp",
 "adv": null,
 "advImg": null
@@ -400,6 +444,7 @@
 "name": "电磁脉冲塔",
 "cat": "util",
 "catN": "功能",
+"nw": true,
 "img": "media/towers/yjPulse.webp",
 "adv": null,
 "advImg": null
@@ -409,6 +454,7 @@
 "name": "速射炮塔",
 "cat": "tower",
 "catN": "塔楼",
+"nw": true,
 "img": "media/towers/rapidTower.webp",
 "adv": "转轮炮塔",
 "advImg": "media/towers/rapidTower_adv.webp"
@@ -418,6 +464,7 @@
 "name": "魔法黏胶",
 "cat": "trap",
 "catN": "陷阱",
+"nw": true,
 "img": "media/towers/glueTrap.webp",
 "adv": null,
 "advImg": null
@@ -427,6 +474,7 @@
 "name": "钉刺塔",
 "cat": "tower",
 "catN": "塔楼",
+"nw": true,
 "img": "media/towers/nailTower.webp",
 "adv": "合金刺塔",
 "advImg": "media/towers/nailTower_adv.webp"
@@ -436,6 +484,7 @@
 "name": "速射箭塔",
 "cat": "tower",
 "catN": "塔楼",
+"nw": true,
 "img": "media/towers/rapidArrow.webp",
 "adv": "转轮箭塔",
 "advImg": "media/towers/rapidArrow_adv.webp"
@@ -445,6 +494,7 @@
 "name": "重弩炮塔",
 "cat": "tower",
 "catN": "塔楼",
+"nw": true,
 "img": "media/towers/heavyBallista.webp",
 "adv": "蒸汽弩炮",
 "advImg": "media/towers/heavyBallista_adv.webp"
@@ -454,6 +504,7 @@
 "name": "重型投石",
 "cat": "tower",
 "catN": "塔楼",
+"nw": true,
 "img": "media/towers/heavyCatapult.webp",
 "adv": "蒸汽投石",
 "advImg": "media/towers/heavyCatapult_adv.webp"
@@ -463,6 +514,7 @@
 "name": "烈火阵塔",
 "cat": "magic",
 "catN": "魔法",
+"nw": true,
 "img": "media/towers/fireCircle.webp",
 "adv": null,
 "advImg": null
@@ -472,6 +524,7 @@
 "name": "寒冰阵塔",
 "cat": "magic",
 "catN": "魔法",
+"nw": true,
 "img": "media/towers/iceCircle.webp",
 "adv": null,
 "advImg": null
@@ -481,6 +534,7 @@
 "name": "雷电阵塔",
 "cat": "magic",
 "catN": "魔法",
+"nw": true,
 "img": "media/towers/thunderCircle.webp",
 "adv": null,
 "advImg": null
@@ -490,6 +544,7 @@
 "name": "光明阵塔",
 "cat": "magic",
 "catN": "魔法",
+"nw": true,
 "img": "media/towers/holyCircle.webp",
 "adv": null,
 "advImg": null
@@ -499,6 +554,7 @@
 "name": "钻地地雷",
 "cat": "trap",
 "catN": "陷阱",
+"nw": true,
 "img": "media/towers/drillMine.webp",
 "adv": null,
 "advImg": null
@@ -508,6 +564,7 @@
 "name": "魔导阵塔",
 "cat": "magic",
 "catN": "魔法",
+"nw": true,
 "img": "media/towers/arcMissile.webp",
 "adv": "毁灭阵塔",
 "advImg": "media/towers/arcMissile_adv.webp"
@@ -517,6 +574,7 @@
 "name": "聚魔法阵",
 "cat": "util",
 "catN": "功能",
+"nw": true,
 "img": "media/towers/magCircle.webp",
 "adv": null,
 "advImg": null
@@ -526,6 +584,7 @@
 "name": "炼毒塔",
 "cat": "tower",
 "catN": "塔楼",
+"nw": true,
 "img": "media/towers/toxTower.webp",
 "adv": null,
 "advImg": null
@@ -535,6 +594,7 @@
 "name": "陷阱工厂",
 "cat": "tower",
 "catN": "塔楼",
+"nw": true,
 "img": "media/towers/trapFac.webp",
 "adv": null,
 "advImg": null
@@ -544,6 +604,7 @@
 "name": "熔岩阵塔",
 "cat": "magic",
 "catN": "魔法",
+"nw": true,
 "img": "media/towers/lavaTower.webp",
 "adv": null,
 "advImg": null
@@ -553,6 +614,7 @@
 "name": "冰刺阵塔",
 "cat": "magic",
 "catN": "魔法",
+"nw": true,
 "img": "media/towers/iceSpikeTower.webp",
 "adv": null,
 "advImg": null
@@ -562,6 +624,7 @@
 "name": "血池",
 "cat": "tower",
 "catN": "塔楼",
+"nw": true,
 "img": "media/towers/bloodPool.webp",
 "adv": null,
 "advImg": null
@@ -571,6 +634,7 @@
 "name": "圣焰塔",
 "cat": "tower",
 "catN": "塔楼",
+"nw": true,
 "img": "media/towers/holyFlameTower.webp",
 "adv": null,
 "advImg": null
@@ -580,6 +644,7 @@
 "name": "维修中心",
 "cat": "util",
 "catN": "功能",
+"nw": true,
 "img": "media/towers/repairCenter.webp",
 "adv": null,
 "advImg": null
@@ -589,6 +654,7 @@
 "name": "电能塔",
 "cat": "tower",
 "catN": "塔楼",
+"nw": true,
 "img": "media/towers/ynTesla.webp",
 "adv": null,
 "advImg": null
@@ -598,6 +664,7 @@
 "name": "源能装置",
 "cat": "util",
 "catN": "功能",
+"nw": true,
 "img": "media/towers/ynDevice.webp",
 "adv": null,
 "advImg": null
@@ -607,6 +674,7 @@
 "name": "道祖神祠",
 "cat": "util",
 "catN": "功能",
+"nw": true,
 "img": "media/towers/m8xShrine.webp",
 "adv": null,
 "advImg": null
@@ -616,6 +684,7 @@
 "name": "雷达基地",
 "cat": "util",
 "catN": "功能",
+"nw": true,
 "img": "media/towers/radarBase.webp",
 "adv": null,
 "advImg": null
@@ -625,6 +694,7 @@
 "name": "炼毒炮塔",
 "cat": "tower",
 "catN": "塔楼",
+"nw": true,
 "img": "media/towers/toxCannon.webp",
 "adv": null,
 "advImg": null
@@ -634,6 +704,7 @@
 "name": "魔光阵塔",
 "cat": "magic",
 "catN": "魔法",
+"nw": true,
 "img": "media/towers/mgTower.webp",
 "adv": null,
 "advImg": null
@@ -643,6 +714,7 @@
 "name": "防空火炮",
 "cat": "tower",
 "catN": "塔楼",
+"nw": true,
 "img": "media/towers/aaGun.webp",
 "adv": "防空重炮",
 "advImg": "media/towers/aaGun_adv.webp"
@@ -652,6 +724,7 @@
 "name": "鱼叉炮塔",
 "cat": "tower",
 "catN": "塔楼",
+"nw": true,
 "img": "media/towers/harpoonTower.webp",
 "adv": "海神炮台",
 "advImg": "media/towers/harpoonTower_adv.webp"
@@ -661,15 +734,17 @@
 "name": "火箭炮台",
 "cat": "tower",
 "catN": "塔楼",
+"nw": true,
 "img": "media/towers/rocketBattery.webp",
 "adv": "火箭阵地",
-"advImg": "media/towers/rocketBattery_adv.webp"
+"advImg": null
 },
 {
 "id": "sunCircle",
 "name": "圣光阵塔",
 "cat": "magic",
 "catN": "魔法",
+"nw": true,
 "img": "media/towers/sunCircle.webp",
 "adv": null,
 "advImg": null
@@ -679,6 +754,7 @@
 "name": "飓风阵塔",
 "cat": "magic",
 "catN": "魔法",
+"nw": true,
 "img": "media/towers/stormCircle.webp",
 "adv": null,
 "advImg": null
@@ -688,6 +764,7 @@
 "name": "水雷陷阱",
 "cat": "trap",
 "catN": "陷阱",
+"nw": true,
 "img": "media/towers/waterMine.webp",
 "adv": null,
 "advImg": null
@@ -697,6 +774,7 @@
 "name": "浮空陷阱",
 "cat": "trap",
 "catN": "陷阱",
+"nw": true,
 "img": "media/towers/floatTrap.webp",
 "adv": null,
 "advImg": null
@@ -706,6 +784,7 @@
 "name": "流沙陷阱",
 "cat": "trap",
 "catN": "陷阱",
+"nw": true,
 "img": "media/towers/quicksand.webp",
 "adv": null,
 "advImg": null
@@ -715,6 +794,7 @@
 "name": "圣火祭坛",
 "cat": "util",
 "catN": "功能",
+"nw": true,
 "img": "media/towers/sfShrine.webp",
 "adv": null,
 "advImg": null
@@ -724,6 +804,7 @@
 "name": "护佑佛像",
 "cat": "util",
 "catN": "功能",
+"nw": true,
 "img": "media/towers/buddhaStat.webp",
 "adv": null,
 "advImg": null
@@ -733,6 +814,7 @@
 "name": "熔火岩浆",
 "cat": "trap",
 "catN": "陷阱",
+"nw": false,
 "img": "media/towers/lavaTerr.webp",
 "adv": null,
 "advImg": null
@@ -742,6 +824,7 @@
 "name": "人工浅滩",
 "cat": "trap",
 "catN": "陷阱",
+"nw": false,
 "img": "media/towers/shoalTerr.webp",
 "adv": null,
 "advImg": null
@@ -751,6 +834,7 @@
 "name": "玄钢地刺",
 "cat": "trap",
 "catN": "陷阱",
+"nw": true,
 "img": "media/towers/xgSpike.webp",
 "adv": null,
 "advImg": null
@@ -760,6 +844,7 @@
 "name": "木龙荆棘",
 "cat": "trap",
 "catN": "陷阱",
+"nw": true,
 "img": "media/towers/wdThorn.webp",
 "adv": null,
 "advImg": null
@@ -769,6 +854,7 @@
 "name": "夺命水雷",
 "cat": "trap",
 "catN": "陷阱",
+"nw": true,
 "img": "media/towers/drkMine.webp",
 "adv": null,
 "advImg": null
@@ -778,6 +864,7 @@
 "name": "反骑拒马",
 "cat": "trap",
 "catN": "陷阱",
+"nw": true,
 "img": "media/towers/ycjMa.webp",
 "adv": null,
 "advImg": null

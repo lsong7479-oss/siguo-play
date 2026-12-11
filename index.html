@@ -4,20 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>死国开拓者官网 · 免费像素塔防</title>
-<meta name="description" content="死国开拓者官网：免费的像素风塔防 + 英雄 + 家族传承 + 肉鸽卡牌游戏。51 张地图、140 余位英雄、140 余种建筑、250 张卡牌，招精英、立家族、经营开拓地，打回亡灵之国的故土。网页直接玩，也有电脑版和安卓版，无内购。">
+<meta name="description" content="死国开拓者官网：免费的像素风塔防 + 英雄 + 家族传承 + 肉鸽卡牌游戏。51 张地图、140 余位英雄、140 余种建筑、250 张卡牌，招精英、立家族、经营开拓地，打回亡灵之国的故土。网页直接玩，也有电脑版和安卓版，免费游玩。">
 <meta name="keywords" content="死国开拓者,死国开拓者官网,像素塔防,塔防游戏,免费游戏,肉鸽卡牌,家族养成">
 <link rel="canonical" href="https://lsong7479-oss.github.io/siguo-play/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="死国开拓者">
 <meta property="og:title" content="死国开拓者官网 · 免费像素塔防">
-<meta property="og:description" content="免费的像素风塔防 + 英雄 + 家族传承 + 肉鸽卡牌游戏。51 张地图、140 余位英雄。网页直接玩，也有电脑版和安卓版，无内购。">
+<meta property="og:description" content="免费的像素风塔防 + 英雄 + 家族传承 + 肉鸽卡牌游戏。51 张地图、140 余位英雄。网页直接玩，也有电脑版和安卓版，免费游玩。">
 <meta property="og:url" content="https://lsong7479-oss.github.io/siguo-play/">
 <meta property="og:image" content="https://lsong7479-oss.github.io/siguo-play/media/keyart.webp">
 <meta property="og:locale" content="zh_CN">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
  {"@type":"WebSite","name":"死国开拓者官网","alternateName":["死国开拓者","Siguo Kaituozhe"],"url":"https://lsong7479-oss.github.io/siguo-play/","inLanguage":"zh-CN"},
- {"@type":"VideoGame","name":"死国开拓者","alternateName":"Siguo Kaituozhe","url":"https://lsong7479-oss.github.io/siguo-play/","image":"https://lsong7479-oss.github.io/siguo-play/media/keyart.webp","description":"免费的像素风塔防 + 英雄 + 家族传承 + 肉鸽卡牌游戏。51 张地图、140 余位英雄、140 余种建筑，无内购。","genre":["塔防","策略","肉鸽"],"gamePlatform":["网页","Windows","Android"],"inLanguage":"zh-CN","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY"}}
+ {"@type":"VideoGame","name":"死国开拓者","alternateName":"Siguo Kaituozhe","url":"https://lsong7479-oss.github.io/siguo-play/","image":"https://lsong7479-oss.github.io/siguo-play/media/keyart.webp","description":"免费的像素风塔防 + 英雄 + 家族传承 + 肉鸽卡牌游戏。51 张地图、140 余位英雄、140 余种建筑，免费游玩。","genre":["塔防","策略","肉鸽"],"gamePlatform":["网页","Windows","Android"],"inLanguage":"zh-CN","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY"}}
 ]}
 </script>
 <link rel="icon" href="media/favicon.png">
@@ -86,6 +86,32 @@ video{width:100%;display:block;background:#000;box-shadow:0 0 0 2px var(--line),
 @media (hover:none){.arr{display:none}}
 @media (min-width:1200px){.arr.l{left:-52px}.arr.r{right:-52px}}
 @media (max-width:460px){.hc{flex-basis:140px}}
+.hc,.bc{cursor:pointer;transition:transform .12s}
+.hc:hover,.bc:hover,.hc:focus-visible,.bc:focus-visible{transform:translateY(-3px);outline:none;box-shadow:inset 0 0 0 1px var(--gold2),inset 0 -3px 0 var(--qc,var(--gold2))}
+.dlg{position:fixed;inset:0;z-index:50;display:none;align-items:center;justify-content:center;padding:16px;background:rgba(8,5,10,.78)}
+.dlg.on{display:flex}
+.dlg-box{position:relative;width:min(720px,100%);max-height:calc(100vh - 32px);overflow:auto;background:#1b141e;box-shadow:inset 0 0 0 1px var(--line),0 20px 60px rgba(0,0,0,.7);padding:18px 18px 22px;overscroll-behavior:contain}
+.dlg-x{position:sticky;top:0;float:right;width:36px;height:36px;margin:-6px -6px 0 8px;border:0;font-size:22px;color:var(--bone);background:var(--panel);box-shadow:inset 0 0 0 1px var(--line);cursor:pointer;z-index:2}
+.dlg-hd{display:flex;gap:14px;align-items:flex-end;margin-bottom:10px}
+.dlg-hd img{height:120px;width:auto;image-rendering:auto}
+.dlg-hd .px{image-rendering:pixelated;height:auto;max-height:120px}
+.dlg-hd b{display:block;font-family:"Noto Serif SC",serif;font-size:24px;color:var(--qc,var(--gold))}
+.dlg-hd small{display:block;color:var(--ash);font-size:13px}
+.dlg-bar{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0 12px}
+.dlg-bar button{font:inherit;font-size:13px;padding:4px 11px;color:var(--ash);background:var(--panel);border:0;box-shadow:inset 0 0 0 1px var(--line);cursor:pointer}
+.dlg-bar button.on{color:#24160a;background:var(--gold);box-shadow:none;font-weight:700}
+.dlg-bar .sp{flex:1}
+.dlg h4{margin:16px 0 6px;font-size:15px;color:var(--gold2);letter-spacing:.04em}
+.sk{padding:10px 12px;margin:0 0 8px;background:var(--panel);box-shadow:inset 0 0 0 1px #2e2430}
+.sk-h{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;margin-bottom:4px}
+.sk-h b{color:var(--bone);font-size:15px}.sk-h span{font-size:12px;color:var(--ash)}.sk-h em{font-style:normal;font-size:12px;color:#e0533f}
+.sk-t{font-size:14px;line-height:1.65;color:var(--bone);opacity:.92}
+.kad{color:#e8a25a}.kap{color:#7ab0ff}
+.dlg .u2c{display:inline-block;margin:0 14px 4px 0;font-size:13px;color:var(--ash)}.dlg .u2c b{color:var(--bone)}
+.dlg table{border-collapse:collapse;margin:8px 0;font-size:13px;width:100%;max-width:460px}
+.dlg th,.dlg td{padding:3px 8px;text-align:left;border-bottom:1px solid #2e2430}.dlg th{color:var(--ash);font-weight:400}
+.ev{margin:0 0 6px;font-size:14px;line-height:1.6}.ev b{color:var(--bone)}
+.ev-t{font-size:13px;color:var(--ash);margin:10px 0 4px}
 footer{padding:36px 0 48px;border-top:1px solid #2a2028;color:var(--ash);font-size:14px}
 footer p{margin:4px 0}
 .free{color:var(--bone);font-weight:700}
@@ -107,7 +133,7 @@ footer p{margin:4px 0}
     <a class="btn" href="download/siguo-kaituozhe-test-pc.zip">电脑测试版<small>Windows · v0.14.12.2 · 约 22MB · 和正式版共用存档，建议先导出备份</small></a>
     <a class="btn" href="download/siguo-kaituozhe-test.apk">安卓测试版<small>APK · v0.14.12.2 · 约 26MB · 会覆盖正式版，建议先导出存档</small></a>
   </div>
-  <ul class="facts"><li><b>51</b>张地图</li><li><b>140+</b>位英雄</li><li><b>140+</b>种建筑</li><li><b>250</b>张卡牌</li><li><b>免费</b>无内购</li></ul>
+  <ul class="facts"><li><b>51</b>张地图</li><li><b>140+</b>位英雄</li><li><b>140+</b>种建筑</li><li><b>250</b>张卡牌</li><li><b>免费</b>游玩</li></ul>
 </div></header>
 
 <section><div class="wrap">
@@ -121,143 +147,143 @@ footer p{margin:4px 0}
 <!-- gallery:heroes -->
 <div class="tabs" role="tablist"><button class="on" data-q="">全部 137</button><button data-q="ancient">上古 4</button><button data-q="red">红 14</button><button data-q="gold">金 37</button><button data-q="purple">紫 38</button><button data-q="blue">蓝 31</button><button data-q="green">绿 9</button><button data-q="white">白 4</button></div>
 <div class="rail-wrap"><button class="arr l" aria-label="向左">‹</button><div class="rail">
-<figure class="hc q-ancient" data-q="ancient"><img src="media/heroes/xina.webp" alt="希娜" loading="lazy" width="288" height="384"><figcaption><b>希娜</b><i>自然龙神</i><span>上古 · 辅助 · 龙神遗迹</span></figcaption></figure>
-<figure class="hc q-ancient" data-q="ancient"><img src="media/heroes/zhugexian.webp" alt="诸葛闲" loading="lazy" width="288" height="384"><figcaption><b>诸葛闲</b><i>闲云军师</i><span>上古 · 统御 · 朱雀王城</span></figcaption></figure>
-<figure class="hc q-ancient" data-q="ancient"><img src="media/heroes/chyao.webp" alt="赤曜" loading="lazy" width="288" height="384"><figcaption><b>赤曜</b><i>赤色皇帝</i><span>上古 · 统御 · 赤曜帝城</span></figcaption></figure>
-<figure class="hc q-ancient" data-q="ancient"><img src="media/heroes/lightPope.webp" alt="约恩" loading="lazy" width="288" height="384"><figcaption><b>约恩</b><i>神光教皇</i><span>上古 · 辅助 · 教廷神国</span></figcaption></figure>
-<figure class="hc q-red" data-q="red"><img src="media/heroes/weidemann.webp" alt="魏德曼" loading="lazy" width="288" height="384"><figcaption><b>魏德曼</b><i>赤血元帅</i><span>红 · 统御 · 赤血关隘</span></figcaption></figure>
-<figure class="hc q-red" data-q="red"><img src="media/heroes/commodore.webp" alt="联盟司令" loading="lazy" width="288" height="384"><figcaption><b>联盟司令</b><i>海军元帅</i><span>红 · 统御 · 迷海遗迹</span></figcaption></figure>
-<figure class="hc q-red" data-q="red"><img src="media/heroes/lola.webp" alt="斗神·萝拉" loading="lazy" width="288" height="384"><figcaption><b>斗神·萝拉</b><i>精灵斗神</i><span>红 · 战士 · 斗神大殿</span></figcaption></figure>
-<figure class="hc q-red" data-q="red"><img src="media/heroes/scribe.webp" alt="克劳德" loading="lazy" width="288" height="384"><figcaption><b>克劳德</b><i>执笔人</i><span>红 · 辅助 · 回声墓城</span></figcaption></figure>
-<figure class="hc q-red" data-q="red"><img src="media/heroes/caroline.webp" alt="卡罗琳" loading="lazy" width="288" height="384"><figcaption><b>卡罗琳</b><i>圣莺公主</i><span>红 · 统御 · 玄钢山城</span></figcaption></figure>
-<figure class="hc q-red" data-q="red"><img src="media/heroes/xuanzang.webp" alt="玄奘" loading="lazy" width="288" height="384"><figcaption><b>玄奘</b><i>万法唯识</i><span>红 · 辅助 · 废弃佛窟</span></figcaption></figure>
-<figure class="hc q-red" data-q="red"><img src="media/heroes/tamamo.webp" alt="玉藻前" loading="lazy" width="288" height="384"><figcaption><b>玉藻前</b><i>九尾白狐</i><span>红 · 法师 · 雪夜神社</span></figcaption></figure>
-<figure class="hc q-red" data-q="red"><img src="media/heroes/marshall.webp" alt="马歇尔" loading="lazy" width="288" height="384"><figcaption><b>马歇尔</b><i>黄衣宰相</i><span>红 · 辅助 · 教廷王宫</span></figcaption></figure>
-<figure class="hc q-red" data-q="red"><img src="media/heroes/doran.webp" alt="多伦" loading="lazy" width="288" height="384"><figcaption><b>多伦</b><i>十二勇士</i><span>红 · 战士 · 第八阶</span></figcaption></figure>
-<figure class="hc q-red" data-q="red"><img src="media/heroes/ais.webp" alt="艾斯" loading="lazy" width="288" height="384"><figcaption><b>艾斯</b><i>议会元老</i><span>红 · 统御 · 源能王城</span></figcaption></figure>
-<figure class="hc q-red" data-q="red"><img src="media/heroes/zhaoci.webp" alt="赵慈" loading="lazy" width="288" height="384"><figcaption><b>赵慈</b><i>白袍龙将</i><span>红 · 战士 · 朱雀王城</span></figcaption></figure>
-<figure class="hc q-red" data-q="red"><img src="media/heroes/kate.webp" alt="卡特" loading="lazy" width="288" height="384"><figcaption><b>卡特</b><i>魔剑王者</i><span>红 · 战士 · 教廷神国</span></figcaption></figure>
-<figure class="hc q-red" data-q="red"><img src="media/heroes/chronoMage.webp" alt="法比恩" loading="lazy" width="288" height="384"><figcaption><b>法比恩</b><i>时光术士</i><span>红 · 辅助 · 不老之泉</span></figcaption></figure>
-<figure class="hc q-red" data-q="red"><img src="media/heroes/redMarshal.webp" alt="约克" loading="lazy" width="288" height="384"><figcaption><b>约克</b><i>赤曜元帅</i><span>红 · 统御 · 赤曜帝城</span></figcaption></figure>
-<figure class="hc q-gold" data-q="gold"><img src="media/heroes/omajin.webp" alt="奥马金" loading="lazy" width="288" height="384"><figcaption><b>奥马金</b><i>王室之盾</i><span>金 · 坦克 · 第一阶</span></figcaption></figure>
-<figure class="hc q-gold" data-q="gold"><img src="media/heroes/kelue.webp" alt="克略" loading="lazy" width="288" height="384"><figcaption><b>克略</b><i>王室之矛</i><span>金 · 统御 · 第一阶</span></figcaption></figure>
-<figure class="hc q-gold" data-q="gold"><img src="media/heroes/dragonLord.webp" alt="德拉贡" loading="lazy" width="288" height="384"><figcaption><b>德拉贡</b><i>火焰领主</i><span>金 · 法师 · 熔岩之地</span></figcaption></figure>
-<figure class="hc q-gold" data-q="gold"><img src="media/heroes/dreadKnight.webp" alt="佛伯亚" loading="lazy" width="288" height="384"><figcaption><b>佛伯亚</b><i>恐惧骑士</i><span>金 · 战士 · 堕落圣堂</span></figcaption></figure>
-<figure class="hc q-gold" data-q="gold"><img src="media/heroes/apocKnight.webp" alt="安东尼奥" loading="lazy" width="288" height="384"><figcaption><b>安东尼奥</b><i>天启骑士</i><span>金 · 法师 · 堕落圣堂</span></figcaption></figure>
-<figure class="hc q-gold" data-q="gold"><img src="media/heroes/conqKnight.webp" alt="梅尔" loading="lazy" width="288" height="384"><figcaption><b>梅尔</b><i>征服骑士</i><span>金 · 统御 · 堕落圣堂</span></figcaption></figure>
-<figure class="hc q-gold" data-q="gold"><img src="media/heroes/vanessa.webp" alt="温妮莎" loading="lazy" width="288" height="384"><figcaption><b>温妮莎</b><i>瘟疫医师</i><span>金 · 辅助 · 灰褐沼泽</span></figcaption></figure>
-<figure class="hc q-gold" data-q="gold"><img src="media/heroes/liko.webp" alt="莉可" loading="lazy" width="288" height="384"><figcaption><b>莉可</b><i>炸弹熊娃</i><span>金 · 射手 · 绝壁峭崖</span></figcaption></figure>
-<figure class="hc q-gold" data-q="gold"><img src="media/heroes/faris2.webp" alt="法里斯" loading="lazy" width="288" height="384"><figcaption><b>法里斯</b><i>沙海王者</i><span>金 · 第六阶</span></figcaption></figure>
-<figure class="hc q-gold" data-q="gold"><img src="media/heroes/huangxi.webp" alt="黄羲" loading="lazy" width="288" height="384"><figcaption><b>黄羲</b><i>八卦天师</i><span>金 · 法师 · 第六阶</span></figcaption></figure>
-<figure class="hc q-gold" data-q="gold"><img src="media/heroes/arthur3.webp" alt="亚瑟" loading="lazy" width="288" height="384"><figcaption><b>亚瑟</b><i>联盟共主</i><span>金 · 进阶 · 战士 · 第六阶</span></figcaption></figure>
-<figure class="hc q-gold" data-q="gold"><img src="media/heroes/merlin3.webp" alt="梅林" loading="lazy" width="288" height="384"><figcaption><b>梅林</b><i>大贤者</i><span>金 · 进阶 · 法师 · 第六阶</span></figcaption></figure>
-<figure class="hc q-gold" data-q="gold"><img src="media/heroes/napoleon2.webp" alt="拿破仑" loading="lazy" width="288" height="384"><figcaption><b>拿破仑</b><i>火炮元帅</i><span>金 · 进阶 · 统御 · 机械工厂</span></figcaption></figure>
-<figure class="hc q-gold" data-q="gold"><img src="media/heroes/ironMarshal2.webp" alt="霍恩" loading="lazy" width="288" height="384"><figcaption><b>霍恩</b><i>铁血统帅</i><span>金 · 进阶 · 统御 · 铁血要塞</span></figcaption></figure>
-<figure class="hc q-gold" data-q="gold"><img src="media/heroes/saintKnight2.webp" alt="奥薇尔" loading="lazy" width="288" height="384"><figcaption><b>奥薇尔</b><i>圣骑国君</i><span>金 · 进阶 · 统御 · 腐化圣堂</span></figcaption></figure>
-<figure class="hc q-gold" data-q="gold"><img src="media/heroes/robin3.webp" alt="罗宾汉" loading="lazy" width="288" height="384"><figcaption><b>罗宾汉</b><i>万弓之主</i><span>金 · 进阶 · 射手 · 第六阶</span></figcaption></figure>
-<figure class="hc q-gold" data-q="gold"><img src="media/heroes/ashna.webp" alt="阿什娜" loading="lazy" width="288" height="384"><figcaption><b>阿什娜</b><i>银辉骑士</i><span>金 · 射手 · 回声墓城</span></figcaption></figure>
-<figure class="hc q-gold" data-q="gold"><img src="media/heroes/jack.webp" alt="杰克" loading="lazy" width="288" height="384"><figcaption><b>杰克</b><i>幽灵船长</i><span>金 · 射手 · 黑幽灵船</span></figcaption></figure>
-<figure class="hc q-gold" data-q="gold"><img src="media/heroes/akagiJiro.webp" alt="赤木二郎" loading="lazy" width="288" height="384"><figcaption><b>赤木二郎</b><i>赤焰行者</i><span>金 · 战士 · 熔岩深渊</span></figcaption></figure>
-<figure class="hc q-gold" data-q="gold"><img src="media/heroes/kazamiYuki.webp" alt="风见雪姬" loading="lazy" width="288" height="384"><figcaption><b>风见雪姬</b><i>冰雪巫女</i><span>金 · 法师 · 冰刺之地</span></figcaption></figure>
-<figure class="hc q-gold" data-q="gold"><img src="media/heroes/windMagus.webp" alt="泰利" loading="lazy" width="288" height="384"><figcaption><b>泰利</b><i>风魔导师</i><span>金 · 法师 · 浮空之城</span></figcaption></figure>
-<figure class="hc q-gold" data-q="gold"><img src="media/heroes/dracula.webp" alt="德古拉" loading="lazy" width="288" height="384"><figcaption><b>德古拉</b><i>吸血鬼伯爵</i><span>金 · 战士 · 血族城堡</span></figcaption></figure>
-<figure class="hc q-gold" data-q="gold"><img src="media/heroes/sunPrince.webp" alt="永" loading="lazy" width="288" height="384"><figcaption><b>永</b><i>日轮王子</i><span>金 · 战士 · 黑曜要塞</span></figcaption></figure>
-<figure class="hc q-gold" data-q="gold"><img src="media/heroes/nightPrincess.webp" alt="堇" loading="lazy" width="288" height="384"><figcaption><b>堇</b><i>冥夜公主</i><span>金 · 辅助 · 黑曜要塞</span></figcaption></figure>
-<figure class="hc q-gold" data-q="gold"><img src="media/heroes/huHan.webp" alt="胡寒" loading="lazy" width="288" height="384"><figcaption><b>胡寒</b><i>北境守将</i><span>金 · 坦克 · 守望长城</span></figcaption></figure>
-<figure class="hc q-gold" data-q="gold"><img src="media/heroes/blindMonk.webp" alt="无名" loading="lazy" width="288" height="384"><figcaption><b>无名</b><i>扫地盲僧</i><span>金 · 战士 · 废弃佛窟</span></figcaption></figure>
-<figure class="hc q-gold" data-q="gold"><img src="media/heroes/mechZero.webp" alt="零式" loading="lazy" width="288" height="384"><figcaption><b>零式</b><i>苍茫机甲</i><span>金 · 射手 · 源能王城</span></figcaption></figure>
-<figure class="hc q-gold" data-q="gold"><img src="media/heroes/purpleChancellor.webp" alt="琼" loading="lazy" width="288" height="384"><figcaption><b>琼</b><i>紫衣宰辅</i><span>金 · 辅助 · 教廷王宫</span></figcaption></figure>
-<figure class="hc q-gold" data-q="gold"><img src="media/heroes/sniper2.webp" alt="威廉·退尔" loading="lazy" width="288" height="384"><figcaption><b>威廉·退尔</b><i>死神狙击</i><span>金 · 进阶 · 射手 · 第八阶</span></figcaption></figure>
-<figure class="hc q-gold" data-q="gold"><img src="media/heroes/judgeKnight2.webp" alt="杰斯特" loading="lazy" width="288" height="384"><figcaption><b>杰斯特</b><i>惩戒神光</i><span>金 · 进阶 · 坦克 · 腐化圣堂</span></figcaption></figure>
-<figure class="hc q-gold" data-q="gold"><img src="media/heroes/airMarshal.webp" alt="帕恩" loading="lazy" width="288" height="384"><figcaption><b>帕恩</b><i>航空司令</i><span>金 · 统御 · 天灾海域</span></figcaption></figure>
-<figure class="hc q-gold" data-q="gold"><img src="media/heroes/mysius.webp" alt="米修斯" loading="lazy" width="288" height="384"><figcaption><b>米修斯</b><i>妖火贤师</i><span>金 · 法师 · 雾隐沼泽</span></figcaption></figure>
-<figure class="hc q-gold" data-q="gold"><img src="media/heroes/kelie.webp" alt="克烈" loading="lazy" width="288" height="384"><figcaption><b>克烈</b><i>王庭骑将</i><span>金 · 统御 · 北原王庭</span></figcaption></figure>
-<figure class="hc q-gold" data-q="gold"><img src="media/heroes/farina.webp" alt="法琳娜" loading="lazy" width="288" height="384"><figcaption><b>法琳娜</b><i>圣火祭司</i><span>金 · 辅助 · 圣火祭坛</span></figcaption></figure>
-<figure class="hc q-gold" data-q="gold"><img src="media/heroes/scourgeLord.webp" alt="帕西非" loading="lazy" width="288" height="384"><figcaption><b>帕西非</b><i>天灾领主</i><span>金 · 法师 · 天灾海域</span></figcaption></figure>
-<figure class="hc q-gold" data-q="gold"><img src="media/heroes/flameSword.webp" alt="哈尔德" loading="lazy" width="288" height="384"><figcaption><b>哈尔德</b><i>圣主之剑</i><span>金 · 战士 · 圣火祭坛</span></figcaption></figure>
-<figure class="hc q-gold" data-q="gold"><img src="media/heroes/starSage.webp" alt="李清" loading="lazy" width="288" height="384"><figcaption><b>李清</b><i>观星天师</i><span>金 · 辅助 · 朱雀王城</span></figcaption></figure>
-<figure class="hc q-purple" data-q="purple"><img src="media/heroes/holi.webp" alt="霍利" loading="lazy" width="288" height="384"><figcaption><b>霍利</b><i>圣教爵士</i><span>紫 · 辅助 · 第一阶</span></figcaption></figure>
-<figure class="hc q-purple" data-q="purple"><img src="media/heroes/theo.webp" alt="西奥" loading="lazy" width="288" height="384"><figcaption><b>西奥</b><i>金玉公爵</i><span>紫 · 辅助 · 第一阶</span></figcaption></figure>
-<figure class="hc q-purple" data-q="purple"><img src="media/heroes/saintKnight.webp" alt="奥薇尔" loading="lazy" width="288" height="384"><figcaption><b>奥薇尔</b><i>圣女骑士</i><span>紫 · 统御 · 腐化圣堂</span></figcaption></figure>
-<figure class="hc q-purple" data-q="purple"><img src="media/heroes/judgeKnight.webp" alt="杰斯特" loading="lazy" width="288" height="384"><figcaption><b>杰斯特</b><i>惩戒骑士</i><span>紫 · 坦克 · 腐化圣堂</span></figcaption></figure>
-<figure class="hc q-purple" data-q="purple"><img src="media/heroes/archDruid.webp" alt="艾伦尼塔" loading="lazy" width="288" height="384"><figcaption><b>艾伦尼塔</b><i>大德鲁伊</i><span>紫 · 法师 · 元素森林</span></figcaption></figure>
-<figure class="hc q-purple" data-q="purple"><img src="media/heroes/andrew2.webp" alt="安德鲁" loading="lazy" width="288" height="384"><figcaption><b>安德鲁</b><i>精锻神匠</i><span>紫 · 进阶 · 坦克 · 第四阶</span></figcaption></figure>
-<figure class="hc q-purple" data-q="purple"><img src="media/heroes/taoMaster.webp" alt="张道成" loading="lazy" width="288" height="384"><figcaption><b>张道成</b><i>五神观主</i><span>紫 · 法师 · 道观废墟</span></figcaption></figure>
-<figure class="hc q-purple" data-q="purple"><img src="media/heroes/dilong.webp" alt="狄龙" loading="lazy" width="288" height="384"><figcaption><b>狄龙</b><i>锦衣统领</i><span>紫 · 战士 · 第五阶</span></figcaption></figure>
-<figure class="hc q-purple" data-q="purple"><img src="media/heroes/liyan.webp" alt="李偃" loading="lazy" width="288" height="384"><figcaption><b>李偃</b><i>傀儡师</i><span>紫 · 辅助 · 第五阶</span></figcaption></figure>
-<figure class="hc q-purple" data-q="purple"><img src="media/heroes/assassin2.webp" alt="夜鸦" loading="lazy" width="288" height="384"><figcaption><b>夜鸦</b><i>刺客</i><span>紫 · 进阶 · 战士 · 荒野</span></figcaption></figure>
-<figure class="hc q-purple" data-q="purple"><img src="media/heroes/poisoner2.webp" alt="帕拉塞尔苏斯" loading="lazy" width="288" height="384"><figcaption><b>帕拉塞尔苏斯</b><i>绝命毒师</i><span>紫 · 进阶 · 法师 · 腐化之地</span></figcaption></figure>
-<figure class="hc q-purple" data-q="purple"><img src="media/heroes/hunter2.webp" alt="范海辛" loading="lazy" width="288" height="384"><figcaption><b>范海辛</b><i>狩魔领主</i><span>紫 · 进阶 · 射手 · 冰原</span></figcaption></figure>
-<figure class="hc q-purple" data-q="purple"><img src="media/heroes/gunslinger2.webp" alt="霍青" loading="lazy" width="288" height="384"><figcaption><b>霍青</b><i>荒漠镖师</i><span>紫 · 进阶 · 射手 · 荒漠</span></figcaption></figure>
-<figure class="hc q-purple" data-q="purple"><img src="media/heroes/jaguar2.webp" alt="奥塞洛特" loading="lazy" width="288" height="384"><figcaption><b>奥塞洛特</b><i>猎豹冠军</i><span>紫 · 进阶 · 战士 · 丛林</span></figcaption></figure>
-<figure class="hc q-purple" data-q="purple"><img src="media/heroes/paladin2.webp" alt="罗兰" loading="lazy" width="288" height="384"><figcaption><b>罗兰</b><i>圣盾守护</i><span>紫 · 进阶 · 坦克 · 圣堂墓园</span></figcaption></figure>
-<figure class="hc q-purple" data-q="purple"><img src="media/heroes/priest2.webp" alt="希尔德加德" loading="lazy" width="288" height="384"><figcaption><b>希尔德加德</b><i>神恩祭司</i><span>紫 · 进阶 · 辅助 · 圣堂墓园</span></figcaption></figure>
-<figure class="hc q-purple" data-q="purple"><img src="media/heroes/versatile2.webp" alt="鲁滨逊" loading="lazy" width="288" height="384"><figcaption><b>鲁滨逊</b><i>武器宗师</i><span>紫 · 进阶 · 战士 · 寒冰极地</span></figcaption></figure>
-<figure class="hc q-purple" data-q="purple"><img src="media/heroes/merchant2.webp" alt="马可·波罗" loading="lazy" width="288" height="384"><figcaption><b>马可·波罗</b><i>商人</i><span>紫 · 进阶 · 辅助 · 第五阶</span></figcaption></figure>
-<figure class="hc q-purple" data-q="purple"><img src="media/heroes/kan.webp" alt="坎" loading="lazy" width="288" height="384"><figcaption><b>坎</b><i>炮舰统领</i><span>紫 · 射手 · 蒸汽重工</span></figcaption></figure>
-<figure class="hc q-purple" data-q="purple"><img src="media/heroes/watt.webp" alt="瓦特" loading="lazy" width="288" height="384"><figcaption><b>瓦特</b><i>重工总督</i><span>紫 · 统御 · 蒸汽重工</span></figcaption></figure>
-<figure class="hc q-purple" data-q="purple"><img src="media/heroes/wolfSon.webp" alt="雪狼之子" loading="lazy" width="288" height="384"><figcaption><b>雪狼之子</b><i>狼神后裔</i><span>紫 · 战士 · 北极苔原</span></figcaption></figure>
-<figure class="hc q-purple" data-q="purple"><img src="media/heroes/anyang.webp" alt="安洋" loading="lazy" width="288" height="384"><figcaption><b>安洋</b><i>虎鲸骑士</i><span>紫 · 坦克 · 绝望孤岛</span></figcaption></figure>
-<figure class="hc q-purple" data-q="purple"><img src="media/heroes/lethe.webp" alt="蕾忒" loading="lazy" width="288" height="384"><figcaption><b>蕾忒</b><i>渡魂人</i><span>紫 · 法师 · 第六阶</span></figcaption></figure>
-<figure class="hc q-purple" data-q="purple"><img src="media/heroes/gwen.webp" alt="格文" loading="lazy" width="288" height="384"><figcaption><b>格文</b><i>风羽统领</i><span>紫 · 射手 · 第六阶</span></figcaption></figure>
-<figure class="hc q-purple" data-q="purple"><img src="media/heroes/lensMaster.webp" alt="撒迦利亚" loading="lazy" width="288" height="384"><figcaption><b>撒迦利亚</b><i>透镜大师</i><span>紫 · 辅助 · 无尽沙漠</span></figcaption></figure>
-<figure class="hc q-purple" data-q="purple"><img src="media/heroes/acePilot.webp" alt="安托万" loading="lazy" width="288" height="384"><figcaption><b>安托万</b><i>王牌飞行员</i><span>紫 · 射手 · 绝望孤岛</span></figcaption></figure>
-<figure class="hc q-purple" data-q="purple"><img src="media/heroes/wayne.webp" alt="韦恩" loading="lazy" width="288" height="384"><figcaption><b>韦恩</b><i>气球船长</i><span>紫 · 射手 · 浮空之城</span></figcaption></figure>
-<figure class="hc q-purple" data-q="purple"><img src="media/heroes/akagiKoki.webp" alt="赤木弘毅" loading="lazy" width="288" height="384"><figcaption><b>赤木弘毅</b><i>土象驭者</i><span>紫 · 法师 · 熔岩深渊</span></figcaption></figure>
-<figure class="hc q-purple" data-q="purple"><img src="media/heroes/graveRaider2.webp" alt="格拉" loading="lazy" width="288" height="384"><figcaption><b>格拉</b><i>幽影豪杰</i><span>紫 · 进阶 · 战士 · 幽影高原</span></figcaption></figure>
-<figure class="hc q-purple" data-q="purple"><img src="media/heroes/elemArcher2.webp" alt="艾琳" loading="lazy" width="288" height="384"><figcaption><b>艾琳</b><i>元素领主</i><span>紫 · 进阶 · 射手 · 元素森林</span></figcaption></figure>
-<figure class="hc q-purple" data-q="purple"><img src="media/heroes/desertHermit2.webp" alt="瑟菲斯" loading="lazy" width="288" height="384"><figcaption><b>瑟菲斯</b><i>沙影宗师</i><span>紫 · 进阶 · 战士 · 绝影沙漠</span></figcaption></figure>
-<figure class="hc q-purple" data-q="purple"><img src="media/heroes/dreamWitch.webp" alt="安琪拉" loading="lazy" width="288" height="384"><figcaption><b>安琪拉</b><i>梦魇巫女</i><span>紫 · 法师 · 血族城堡</span></figcaption></figure>
-<figure class="hc q-purple" data-q="purple"><img src="media/heroes/dragonSlayer.webp" alt="雷尔" loading="lazy" width="288" height="384"><figcaption><b>雷尔</b><i>斩龙勇士</i><span>紫 · 战士 · 龙神遗迹</span></figcaption></figure>
-<figure class="hc q-purple" data-q="purple"><img src="media/heroes/obsVanguard.webp" alt="道斯" loading="lazy" width="288" height="384"><figcaption><b>道斯</b><i>黑曜先锋</i><span>紫 · 坦克 · 黑曜要塞</span></figcaption></figure>
-<figure class="hc q-purple" data-q="purple"><img src="media/heroes/alibaba2.webp" alt="阿里巴巴" loading="lazy" width="288" height="384"><figcaption><b>阿里巴巴</b><i>沙海巨贾</i><span>紫 · 进阶 · 辅助 · 无尽沙漠</span></figcaption></figure>
-<figure class="hc q-purple" data-q="purple"><img src="media/heroes/wuhao.webp" alt="兀昊" loading="lazy" width="288" height="384"><figcaption><b>兀昊</b><i>北原神射</i><span>紫 · 射手 · 北原王庭</span></figcaption></figure>
-<figure class="hc q-purple" data-q="purple"><img src="media/heroes/sule.webp" alt="速勒" loading="lazy" width="288" height="384"><figcaption><b>速勒</b><i>火枪骑将</i><span>紫 · 射手 · 北原王庭</span></figcaption></figure>
-<figure class="hc q-purple" data-q="purple"><img src="media/heroes/swampWarlock.webp" alt="皮伊森" loading="lazy" width="288" height="384"><figcaption><b>皮伊森</b><i>沼毒术士</i><span>紫 · 法师 · 雾隐沼泽</span></figcaption></figure>
-<figure class="hc q-blue" data-q="blue"><img src="media/heroes/arthur2.webp" alt="亚瑟" loading="lazy" width="288" height="384"><figcaption><b>亚瑟</b><i>骑士</i><span>蓝 · 进阶 · 战士 · 第一阶</span></figcaption></figure>
-<figure class="hc q-blue" data-q="blue"><img src="media/heroes/robin2.webp" alt="罗宾汉" loading="lazy" width="288" height="384"><figcaption><b>罗宾汉</b><i>弓箭手</i><span>蓝 · 进阶 · 射手 · 第一阶</span></figcaption></figure>
-<figure class="hc q-blue" data-q="blue"><img src="media/heroes/merlin2.webp" alt="梅林" loading="lazy" width="288" height="384"><figcaption><b>梅林</b><i>法师</i><span>蓝 · 进阶 · 法师 · 第一阶</span></figcaption></figure>
-<figure class="hc q-blue" data-q="blue"><img src="media/heroes/paladin.webp" alt="罗兰" loading="lazy" width="288" height="384"><figcaption><b>罗兰</b><i>圣骑士</i><span>蓝 · 坦克 · 圣堂墓园</span></figcaption></figure>
-<figure class="hc q-blue" data-q="blue"><img src="media/heroes/priest.webp" alt="希尔德加德" loading="lazy" width="288" height="384"><figcaption><b>希尔德加德</b><i>牧师</i><span>蓝 · 辅助 · 圣堂墓园</span></figcaption></figure>
-<figure class="hc q-blue" data-q="blue"><img src="media/heroes/camelKnight.webp" alt="法里斯" loading="lazy" width="288" height="384"><figcaption><b>法里斯</b><i>骆驼骑士</i><span>蓝 · 战士 · 沙漠神殿</span></figcaption></figure>
-<figure class="hc q-blue" data-q="blue"><img src="media/heroes/versatile.webp" alt="鲁滨逊" loading="lazy" width="288" height="384"><figcaption><b>鲁滨逊</b><i>多面手</i><span>蓝 · 战士 · 寒冰极地</span></figcaption></figure>
-<figure class="hc q-blue" data-q="blue"><img src="media/heroes/napoleon.webp" alt="拿破仑" loading="lazy" width="288" height="384"><figcaption><b>拿破仑</b><i>炮兵统帅</i><span>蓝 · 统御 · 机械工厂</span></figcaption></figure>
-<figure class="hc q-blue" data-q="blue"><img src="media/heroes/engineer2.webp" alt="达·芬奇" loading="lazy" width="288" height="384"><figcaption><b>达·芬奇</b><i>工程师</i><span>蓝 · 进阶 · 辅助 · 第三阶</span></figcaption></figure>
-<figure class="hc q-blue" data-q="blue"><img src="media/heroes/sniper.webp" alt="威廉·退尔" loading="lazy" width="288" height="384"><figcaption><b>威廉·退尔</b><i>狙击手</i><span>蓝 · 射手 · 第四阶</span></figcaption></figure>
-<figure class="hc q-blue" data-q="blue"><img src="media/heroes/elemArcher.webp" alt="艾琳" loading="lazy" width="288" height="384"><figcaption><b>艾琳</b><i>元素射手</i><span>蓝 · 射手 · 元素森林</span></figcaption></figure>
-<figure class="hc q-blue" data-q="blue"><img src="media/heroes/desertHermit.webp" alt="瑟菲斯" loading="lazy" width="288" height="384"><figcaption><b>瑟菲斯</b><i>荒漠隐者</i><span>蓝 · 战士 · 绝影沙漠</span></figcaption></figure>
-<figure class="hc q-blue" data-q="blue"><img src="media/heroes/ironMarshal.webp" alt="霍恩" loading="lazy" width="288" height="384"><figcaption><b>霍恩</b><i>铁血统帅</i><span>蓝 · 统御 · 铁血要塞</span></figcaption></figure>
-<figure class="hc q-blue" data-q="blue"><img src="media/heroes/andrew.webp" alt="安德鲁" loading="lazy" width="288" height="384"><figcaption><b>安德鲁</b><i>锻造神匠</i><span>蓝 · 坦克 · 第四阶</span></figcaption></figure>
-<figure class="hc q-blue" data-q="blue"><img src="media/heroes/fane.webp" alt="凡恩" loading="lazy" width="288" height="384"><figcaption><b>凡恩</b><i>魔法傀儡</i><span>蓝 · 法师 · 秘法工厂</span></figcaption></figure>
-<figure class="hc q-blue" data-q="blue"><img src="media/heroes/graveRaider.webp" alt="格拉" loading="lazy" width="288" height="384"><figcaption><b>格拉</b><i>盗墓豪侠</i><span>蓝 · 战士 · 幽影高原</span></figcaption></figure>
-<figure class="hc q-blue" data-q="blue"><img src="media/heroes/coilEngineer.webp" alt="伊莉娜" loading="lazy" width="288" height="384"><figcaption><b>伊莉娜</b><i>线圈工程师</i><span>蓝 · 法师 · 秘法工厂</span></figcaption></figure>
-<figure class="hc q-blue" data-q="blue"><img src="media/heroes/andreiDragon.webp" alt="安德烈" loading="lazy" width="288" height="384"><figcaption><b>安德烈</b><i>熔炉铁匠</i><span>蓝 · 辅助 · 熔岩之地</span></figcaption></figure>
-<figure class="hc q-blue" data-q="blue"><img src="media/heroes/drakeCaptain.webp" alt="德雷克" loading="lazy" width="288" height="384"><figcaption><b>德雷克</b><i>掠夺之风</i><span>蓝 · 射手 · 黄沙海岸</span></figcaption></figure>
-<figure class="hc q-blue" data-q="blue"><img src="media/heroes/alibaba.webp" alt="阿里巴巴" loading="lazy" width="288" height="384"><figcaption><b>阿里巴巴</b><i>骆驼商人</i><span>蓝 · 辅助 · 无尽沙漠</span></figcaption></figure>
-<figure class="hc q-blue" data-q="blue"><img src="media/heroes/redGeneral.webp" alt="埃里希" loading="lazy" width="288" height="384"><figcaption><b>埃里希</b><i>赤血将官</i><span>蓝 · 统御 · 赤血关隘</span></figcaption></figure>
-<figure class="hc q-blue" data-q="blue"><img src="media/heroes/mammothKnight.webp" alt="汉尼拔" loading="lazy" width="288" height="384"><figcaption><b>汉尼拔</b><i>猛犸骑士</i><span>蓝 · 坦克 · 北极苔原</span></figcaption></figure>
-<figure class="hc q-blue" data-q="blue"><img src="media/heroes/plagueDoctor.webp" alt="斯诺" loading="lazy" width="288" height="384"><figcaption><b>斯诺</b><i>瘟疫医官</i><span>蓝 · 辅助 · 灰褐沼泽</span></figcaption></figure>
-<figure class="hc q-blue" data-q="blue"><img src="media/heroes/defuser.webp" alt="诺贝尔" loading="lazy" width="288" height="384"><figcaption><b>诺贝尔</b><i>拆弹专家</i><span>蓝 · 辅助 · 绝壁峭崖</span></figcaption></figure>
-<figure class="hc q-blue" data-q="blue"><img src="media/heroes/typhoonCaptain.webp" alt="圣迭戈" loading="lazy" width="288" height="384"><figcaption><b>圣迭戈</b><i>台风船长</i><span>蓝 · 射手 · 迷海遗迹</span></figcaption></figure>
-<figure class="hc q-blue" data-q="blue"><img src="media/heroes/shipwright.webp" alt="西门" loading="lazy" width="288" height="384"><figcaption><b>西门</b><i>船舶匠师</i><span>蓝 · 辅助 · 黑幽灵船</span></figcaption></figure>
-<figure class="hc q-blue" data-q="blue"><img src="media/heroes/sledRider.webp" alt="阿蒙森" loading="lazy" width="288" height="384"><figcaption><b>阿蒙森</b><i>雪橇驭手</i><span>蓝 · 战士 · 冰刺之地</span></figcaption></figure>
-<figure class="hc q-blue" data-q="blue"><img src="media/heroes/spellBlade.webp" alt="希尔薇·萝拉" loading="lazy" width="288" height="384"><figcaption><b>希尔薇·萝拉</b><i>战斗法师</i><span>蓝 · 战士 · 斗神大殿</span></figcaption></figure>
-<figure class="hc q-blue" data-q="blue"><img src="media/heroes/steelMaster.webp" alt="伯恩" loading="lazy" width="288" height="384"><figcaption><b>伯恩</b><i>玄钢大匠</i><span>蓝 · 坦克 · 玄钢山城</span></figcaption></figure>
-<figure class="hc q-blue" data-q="blue"><img src="media/heroes/nightWatchman.webp" alt="林顿" loading="lazy" width="288" height="384"><figcaption><b>林顿</b><i>打更人</i><span>蓝 · 辅助 · 雪夜神社</span></figcaption></figure>
-<figure class="hc q-blue" data-q="blue"><img src="media/heroes/wallGuard.webp" alt="余机" loading="lazy" width="288" height="384"><figcaption><b>余机</b><i>长城守卫</i><span>蓝 · 统御 · 守望长城</span></figcaption></figure>
-<figure class="hc q-green" data-q="green"><img src="media/heroes/assassin.webp" alt="夜鸦" loading="lazy" width="288" height="384"><figcaption><b>夜鸦</b><i>刺客</i><span>绿 · 战士 · 荒野</span></figcaption></figure>
-<figure class="hc q-green" data-q="green"><img src="media/heroes/poisoner.webp" alt="帕拉塞尔苏斯" loading="lazy" width="288" height="384"><figcaption><b>帕拉塞尔苏斯</b><i>绝命毒师</i><span>绿 · 法师 · 腐化之地</span></figcaption></figure>
-<figure class="hc q-green" data-q="green"><img src="media/heroes/merchant.webp" alt="马可·波罗" loading="lazy" width="288" height="384"><figcaption><b>马可·波罗</b><i>商人</i><span>绿 · 辅助 · 第一阶</span></figcaption></figure>
-<figure class="hc q-green" data-q="green"><img src="media/heroes/hunter.webp" alt="范海辛" loading="lazy" width="288" height="384"><figcaption><b>范海辛</b><i>猎魔人</i><span>绿 · 射手 · 冰原</span></figcaption></figure>
-<figure class="hc q-green" data-q="green"><img src="media/heroes/gunslinger.webp" alt="霍青" loading="lazy" width="288" height="384"><figcaption><b>霍青</b><i>火枪镖客</i><span>绿 · 射手 · 荒漠</span></figcaption></figure>
-<figure class="hc q-green" data-q="green"><img src="media/heroes/jaguar.webp" alt="奥塞洛特" loading="lazy" width="288" height="384"><figcaption><b>奥塞洛特</b><i>猎豹勇士</i><span>绿 · 战士 · 丛林</span></figcaption></figure>
-<figure class="hc q-green" data-q="green"><img src="media/heroes/crowMage.webp" alt="麦肯" loading="lazy" width="288" height="384"><figcaption><b>麦肯</b><i>乌鸦法师</i><span>绿 · 法师 · 幽影高原</span></figcaption></figure>
-<figure class="hc q-green" data-q="green"><img src="media/heroes/airshipHunter.webp" alt="詹姆斯" loading="lazy" width="288" height="384"><figcaption><b>詹姆斯</b><i>飞艇猎人</i><span>绿 · 射手 · 蒸汽重工</span></figcaption></figure>
-<figure class="hc q-green" data-q="green"><img src="media/heroes/hearthKeeper.webp" alt="赫斯缇娅" loading="lazy" width="288" height="384"><figcaption><b>赫斯缇娅</b><i>守夜之火</i><span>绿 · 辅助 · 北极苔原</span></figcaption></figure>
-<figure class="hc q-white" data-q="white"><img src="media/heroes/arthur.webp" alt="亚瑟" loading="lazy" width="288" height="384"><figcaption><b>亚瑟</b><i>骑士</i><span>白 · 战士 · 第一阶</span></figcaption></figure>
-<figure class="hc q-white" data-q="white"><img src="media/heroes/robin.webp" alt="罗宾汉" loading="lazy" width="288" height="384"><figcaption><b>罗宾汉</b><i>弓箭手</i><span>白 · 射手 · 第一阶</span></figcaption></figure>
-<figure class="hc q-white" data-q="white"><img src="media/heroes/merlin.webp" alt="梅林" loading="lazy" width="288" height="384"><figcaption><b>梅林</b><i>法师</i><span>白 · 法师 · 第一阶</span></figcaption></figure>
-<figure class="hc q-white" data-q="white"><img src="media/heroes/engineer.webp" alt="达·芬奇" loading="lazy" width="288" height="384"><figcaption><b>达·芬奇</b><i>工程师</i><span>白 · 辅助 · 第一阶</span></figcaption></figure>
+<figure class="hc q-ancient" data-q="ancient" data-h="xina" tabindex="0" role="button"><img src="media/heroes/xina.webp" alt="希娜" loading="lazy" width="288" height="384"><figcaption><b>希娜</b><i>自然龙神</i><span>上古 · 辅助 · 龙神遗迹</span></figcaption></figure>
+<figure class="hc q-ancient" data-q="ancient" data-h="zhugexian" tabindex="0" role="button"><img src="media/heroes/zhugexian.webp" alt="诸葛闲" loading="lazy" width="288" height="384"><figcaption><b>诸葛闲</b><i>闲云军师</i><span>上古 · 统御 · 朱雀王城</span></figcaption></figure>
+<figure class="hc q-ancient" data-q="ancient" data-h="chyao" tabindex="0" role="button"><img src="media/heroes/chyao.webp" alt="赤曜" loading="lazy" width="288" height="384"><figcaption><b>赤曜</b><i>赤色皇帝</i><span>上古 · 统御 · 赤曜帝城</span></figcaption></figure>
+<figure class="hc q-ancient" data-q="ancient" data-h="lightPope" tabindex="0" role="button"><img src="media/heroes/lightPope.webp" alt="约恩" loading="lazy" width="288" height="384"><figcaption><b>约恩</b><i>神光教皇</i><span>上古 · 辅助 · 教廷神国</span></figcaption></figure>
+<figure class="hc q-red" data-q="red" data-h="weidemann" tabindex="0" role="button"><img src="media/heroes/weidemann.webp" alt="魏德曼" loading="lazy" width="288" height="384"><figcaption><b>魏德曼</b><i>赤血元帅</i><span>红 · 统御 · 赤血关隘</span></figcaption></figure>
+<figure class="hc q-red" data-q="red" data-h="commodore" tabindex="0" role="button"><img src="media/heroes/commodore.webp" alt="联盟司令" loading="lazy" width="288" height="384"><figcaption><b>联盟司令</b><i>海军元帅</i><span>红 · 统御 · 迷海遗迹</span></figcaption></figure>
+<figure class="hc q-red" data-q="red" data-h="lola" tabindex="0" role="button"><img src="media/heroes/lola.webp" alt="斗神·萝拉" loading="lazy" width="288" height="384"><figcaption><b>斗神·萝拉</b><i>精灵斗神</i><span>红 · 战士 · 斗神大殿</span></figcaption></figure>
+<figure class="hc q-red" data-q="red" data-h="scribe" tabindex="0" role="button"><img src="media/heroes/scribe.webp" alt="克劳德" loading="lazy" width="288" height="384"><figcaption><b>克劳德</b><i>执笔人</i><span>红 · 辅助 · 回声墓城</span></figcaption></figure>
+<figure class="hc q-red" data-q="red" data-h="caroline" tabindex="0" role="button"><img src="media/heroes/caroline.webp" alt="卡罗琳" loading="lazy" width="288" height="384"><figcaption><b>卡罗琳</b><i>圣莺公主</i><span>红 · 统御 · 玄钢山城</span></figcaption></figure>
+<figure class="hc q-red" data-q="red" data-h="xuanzang" tabindex="0" role="button"><img src="media/heroes/xuanzang.webp" alt="玄奘" loading="lazy" width="288" height="384"><figcaption><b>玄奘</b><i>万法唯识</i><span>红 · 辅助 · 废弃佛窟</span></figcaption></figure>
+<figure class="hc q-red" data-q="red" data-h="tamamo" tabindex="0" role="button"><img src="media/heroes/tamamo.webp" alt="玉藻前" loading="lazy" width="288" height="384"><figcaption><b>玉藻前</b><i>九尾白狐</i><span>红 · 法师 · 雪夜神社</span></figcaption></figure>
+<figure class="hc q-red" data-q="red" data-h="marshall" tabindex="0" role="button"><img src="media/heroes/marshall.webp" alt="马歇尔" loading="lazy" width="288" height="384"><figcaption><b>马歇尔</b><i>黄衣宰相</i><span>红 · 辅助 · 教廷王宫</span></figcaption></figure>
+<figure class="hc q-red" data-q="red" data-h="doran" tabindex="0" role="button"><img src="media/heroes/doran.webp" alt="多伦" loading="lazy" width="288" height="384"><figcaption><b>多伦</b><i>十二勇士</i><span>红 · 战士 · 第八阶</span></figcaption></figure>
+<figure class="hc q-red" data-q="red" data-h="ais" tabindex="0" role="button"><img src="media/heroes/ais.webp" alt="艾斯" loading="lazy" width="288" height="384"><figcaption><b>艾斯</b><i>议会元老</i><span>红 · 统御 · 源能王城</span></figcaption></figure>
+<figure class="hc q-red" data-q="red" data-h="zhaoci" tabindex="0" role="button"><img src="media/heroes/zhaoci.webp" alt="赵慈" loading="lazy" width="288" height="384"><figcaption><b>赵慈</b><i>白袍龙将</i><span>红 · 战士 · 朱雀王城</span></figcaption></figure>
+<figure class="hc q-red" data-q="red" data-h="kate" tabindex="0" role="button"><img src="media/heroes/kate.webp" alt="卡特" loading="lazy" width="288" height="384"><figcaption><b>卡特</b><i>魔剑王者</i><span>红 · 战士 · 教廷神国</span></figcaption></figure>
+<figure class="hc q-red" data-q="red" data-h="chronoMage" tabindex="0" role="button"><img src="media/heroes/chronoMage.webp" alt="法比恩" loading="lazy" width="288" height="384"><figcaption><b>法比恩</b><i>时光术士</i><span>红 · 辅助 · 不老之泉</span></figcaption></figure>
+<figure class="hc q-red" data-q="red" data-h="redMarshal" tabindex="0" role="button"><img src="media/heroes/redMarshal.webp" alt="约克" loading="lazy" width="288" height="384"><figcaption><b>约克</b><i>赤曜元帅</i><span>红 · 统御 · 赤曜帝城</span></figcaption></figure>
+<figure class="hc q-gold" data-q="gold" data-h="omajin" tabindex="0" role="button"><img src="media/heroes/omajin.webp" alt="奥马金" loading="lazy" width="288" height="384"><figcaption><b>奥马金</b><i>王室之盾</i><span>金 · 坦克 · 第一阶</span></figcaption></figure>
+<figure class="hc q-gold" data-q="gold" data-h="kelue" tabindex="0" role="button"><img src="media/heroes/kelue.webp" alt="克略" loading="lazy" width="288" height="384"><figcaption><b>克略</b><i>王室之矛</i><span>金 · 统御 · 第一阶</span></figcaption></figure>
+<figure class="hc q-gold" data-q="gold" data-h="dragonLord" tabindex="0" role="button"><img src="media/heroes/dragonLord.webp" alt="德拉贡" loading="lazy" width="288" height="384"><figcaption><b>德拉贡</b><i>火焰领主</i><span>金 · 法师 · 熔岩之地</span></figcaption></figure>
+<figure class="hc q-gold" data-q="gold" data-h="dreadKnight" tabindex="0" role="button"><img src="media/heroes/dreadKnight.webp" alt="佛伯亚" loading="lazy" width="288" height="384"><figcaption><b>佛伯亚</b><i>恐惧骑士</i><span>金 · 战士 · 堕落圣堂</span></figcaption></figure>
+<figure class="hc q-gold" data-q="gold" data-h="apocKnight" tabindex="0" role="button"><img src="media/heroes/apocKnight.webp" alt="安东尼奥" loading="lazy" width="288" height="384"><figcaption><b>安东尼奥</b><i>天启骑士</i><span>金 · 法师 · 堕落圣堂</span></figcaption></figure>
+<figure class="hc q-gold" data-q="gold" data-h="conqKnight" tabindex="0" role="button"><img src="media/heroes/conqKnight.webp" alt="梅尔" loading="lazy" width="288" height="384"><figcaption><b>梅尔</b><i>征服骑士</i><span>金 · 统御 · 堕落圣堂</span></figcaption></figure>
+<figure class="hc q-gold" data-q="gold" data-h="vanessa" tabindex="0" role="button"><img src="media/heroes/vanessa.webp" alt="温妮莎" loading="lazy" width="288" height="384"><figcaption><b>温妮莎</b><i>瘟疫医师</i><span>金 · 辅助 · 灰褐沼泽</span></figcaption></figure>
+<figure class="hc q-gold" data-q="gold" data-h="liko" tabindex="0" role="button"><img src="media/heroes/liko.webp" alt="莉可" loading="lazy" width="288" height="384"><figcaption><b>莉可</b><i>炸弹熊娃</i><span>金 · 射手 · 绝壁峭崖</span></figcaption></figure>
+<figure class="hc q-gold" data-q="gold" data-h="faris2" tabindex="0" role="button"><img src="media/heroes/faris2.webp" alt="法里斯" loading="lazy" width="288" height="384"><figcaption><b>法里斯</b><i>沙海王者</i><span>金 · 第六阶</span></figcaption></figure>
+<figure class="hc q-gold" data-q="gold" data-h="huangxi" tabindex="0" role="button"><img src="media/heroes/huangxi.webp" alt="黄羲" loading="lazy" width="288" height="384"><figcaption><b>黄羲</b><i>八卦天师</i><span>金 · 法师 · 第六阶</span></figcaption></figure>
+<figure class="hc q-gold" data-q="gold" data-h="arthur3" tabindex="0" role="button"><img src="media/heroes/arthur3.webp" alt="亚瑟" loading="lazy" width="288" height="384"><figcaption><b>亚瑟</b><i>联盟共主</i><span>金 · 进阶 · 战士 · 第六阶</span></figcaption></figure>
+<figure class="hc q-gold" data-q="gold" data-h="merlin3" tabindex="0" role="button"><img src="media/heroes/merlin3.webp" alt="梅林" loading="lazy" width="288" height="384"><figcaption><b>梅林</b><i>大贤者</i><span>金 · 进阶 · 法师 · 第六阶</span></figcaption></figure>
+<figure class="hc q-gold" data-q="gold" data-h="napoleon2" tabindex="0" role="button"><img src="media/heroes/napoleon2.webp" alt="拿破仑" loading="lazy" width="288" height="384"><figcaption><b>拿破仑</b><i>火炮元帅</i><span>金 · 进阶 · 统御 · 机械工厂</span></figcaption></figure>
+<figure class="hc q-gold" data-q="gold" data-h="ironMarshal2" tabindex="0" role="button"><img src="media/heroes/ironMarshal2.webp" alt="霍恩" loading="lazy" width="288" height="384"><figcaption><b>霍恩</b><i>铁血统帅</i><span>金 · 进阶 · 统御 · 铁血要塞</span></figcaption></figure>
+<figure class="hc q-gold" data-q="gold" data-h="saintKnight2" tabindex="0" role="button"><img src="media/heroes/saintKnight2.webp" alt="奥薇尔" loading="lazy" width="288" height="384"><figcaption><b>奥薇尔</b><i>圣骑国君</i><span>金 · 进阶 · 统御 · 腐化圣堂</span></figcaption></figure>
+<figure class="hc q-gold" data-q="gold" data-h="robin3" tabindex="0" role="button"><img src="media/heroes/robin3.webp" alt="罗宾汉" loading="lazy" width="288" height="384"><figcaption><b>罗宾汉</b><i>万弓之主</i><span>金 · 进阶 · 射手 · 第六阶</span></figcaption></figure>
+<figure class="hc q-gold" data-q="gold" data-h="ashna" tabindex="0" role="button"><img src="media/heroes/ashna.webp" alt="阿什娜" loading="lazy" width="288" height="384"><figcaption><b>阿什娜</b><i>银辉骑士</i><span>金 · 射手 · 回声墓城</span></figcaption></figure>
+<figure class="hc q-gold" data-q="gold" data-h="jack" tabindex="0" role="button"><img src="media/heroes/jack.webp" alt="杰克" loading="lazy" width="288" height="384"><figcaption><b>杰克</b><i>幽灵船长</i><span>金 · 射手 · 黑幽灵船</span></figcaption></figure>
+<figure class="hc q-gold" data-q="gold" data-h="akagiJiro" tabindex="0" role="button"><img src="media/heroes/akagiJiro.webp" alt="赤木二郎" loading="lazy" width="288" height="384"><figcaption><b>赤木二郎</b><i>赤焰行者</i><span>金 · 战士 · 熔岩深渊</span></figcaption></figure>
+<figure class="hc q-gold" data-q="gold" data-h="kazamiYuki" tabindex="0" role="button"><img src="media/heroes/kazamiYuki.webp" alt="风见雪姬" loading="lazy" width="288" height="384"><figcaption><b>风见雪姬</b><i>冰雪巫女</i><span>金 · 法师 · 冰刺之地</span></figcaption></figure>
+<figure class="hc q-gold" data-q="gold" data-h="windMagus" tabindex="0" role="button"><img src="media/heroes/windMagus.webp" alt="泰利" loading="lazy" width="288" height="384"><figcaption><b>泰利</b><i>风魔导师</i><span>金 · 法师 · 浮空之城</span></figcaption></figure>
+<figure class="hc q-gold" data-q="gold" data-h="dracula" tabindex="0" role="button"><img src="media/heroes/dracula.webp" alt="德古拉" loading="lazy" width="288" height="384"><figcaption><b>德古拉</b><i>吸血鬼伯爵</i><span>金 · 战士 · 血族城堡</span></figcaption></figure>
+<figure class="hc q-gold" data-q="gold" data-h="sunPrince" tabindex="0" role="button"><img src="media/heroes/sunPrince.webp" alt="永" loading="lazy" width="288" height="384"><figcaption><b>永</b><i>日轮王子</i><span>金 · 战士 · 黑曜要塞</span></figcaption></figure>
+<figure class="hc q-gold" data-q="gold" data-h="nightPrincess" tabindex="0" role="button"><img src="media/heroes/nightPrincess.webp" alt="堇" loading="lazy" width="288" height="384"><figcaption><b>堇</b><i>冥夜公主</i><span>金 · 辅助 · 黑曜要塞</span></figcaption></figure>
+<figure class="hc q-gold" data-q="gold" data-h="huHan" tabindex="0" role="button"><img src="media/heroes/huHan.webp" alt="胡寒" loading="lazy" width="288" height="384"><figcaption><b>胡寒</b><i>北境守将</i><span>金 · 坦克 · 守望长城</span></figcaption></figure>
+<figure class="hc q-gold" data-q="gold" data-h="blindMonk" tabindex="0" role="button"><img src="media/heroes/blindMonk.webp" alt="无名" loading="lazy" width="288" height="384"><figcaption><b>无名</b><i>扫地盲僧</i><span>金 · 战士 · 废弃佛窟</span></figcaption></figure>
+<figure class="hc q-gold" data-q="gold" data-h="mechZero" tabindex="0" role="button"><img src="media/heroes/mechZero.webp" alt="零式" loading="lazy" width="288" height="384"><figcaption><b>零式</b><i>苍茫机甲</i><span>金 · 射手 · 源能王城</span></figcaption></figure>
+<figure class="hc q-gold" data-q="gold" data-h="purpleChancellor" tabindex="0" role="button"><img src="media/heroes/purpleChancellor.webp" alt="琼" loading="lazy" width="288" height="384"><figcaption><b>琼</b><i>紫衣宰辅</i><span>金 · 辅助 · 教廷王宫</span></figcaption></figure>
+<figure class="hc q-gold" data-q="gold" data-h="sniper2" tabindex="0" role="button"><img src="media/heroes/sniper2.webp" alt="威廉·退尔" loading="lazy" width="288" height="384"><figcaption><b>威廉·退尔</b><i>死神狙击</i><span>金 · 进阶 · 射手 · 第八阶</span></figcaption></figure>
+<figure class="hc q-gold" data-q="gold" data-h="judgeKnight2" tabindex="0" role="button"><img src="media/heroes/judgeKnight2.webp" alt="杰斯特" loading="lazy" width="288" height="384"><figcaption><b>杰斯特</b><i>惩戒神光</i><span>金 · 进阶 · 坦克 · 腐化圣堂</span></figcaption></figure>
+<figure class="hc q-gold" data-q="gold" data-h="airMarshal" tabindex="0" role="button"><img src="media/heroes/airMarshal.webp" alt="帕恩" loading="lazy" width="288" height="384"><figcaption><b>帕恩</b><i>航空司令</i><span>金 · 统御 · 天灾海域</span></figcaption></figure>
+<figure class="hc q-gold" data-q="gold" data-h="mysius" tabindex="0" role="button"><img src="media/heroes/mysius.webp" alt="米修斯" loading="lazy" width="288" height="384"><figcaption><b>米修斯</b><i>妖火贤师</i><span>金 · 法师 · 雾隐沼泽</span></figcaption></figure>
+<figure class="hc q-gold" data-q="gold" data-h="kelie" tabindex="0" role="button"><img src="media/heroes/kelie.webp" alt="克烈" loading="lazy" width="288" height="384"><figcaption><b>克烈</b><i>王庭骑将</i><span>金 · 统御 · 北原王庭</span></figcaption></figure>
+<figure class="hc q-gold" data-q="gold" data-h="farina" tabindex="0" role="button"><img src="media/heroes/farina.webp" alt="法琳娜" loading="lazy" width="288" height="384"><figcaption><b>法琳娜</b><i>圣火祭司</i><span>金 · 辅助 · 圣火祭坛</span></figcaption></figure>
+<figure class="hc q-gold" data-q="gold" data-h="scourgeLord" tabindex="0" role="button"><img src="media/heroes/scourgeLord.webp" alt="帕西非" loading="lazy" width="288" height="384"><figcaption><b>帕西非</b><i>天灾领主</i><span>金 · 法师 · 天灾海域</span></figcaption></figure>
+<figure class="hc q-gold" data-q="gold" data-h="flameSword" tabindex="0" role="button"><img src="media/heroes/flameSword.webp" alt="哈尔德" loading="lazy" width="288" height="384"><figcaption><b>哈尔德</b><i>圣主之剑</i><span>金 · 战士 · 圣火祭坛</span></figcaption></figure>
+<figure class="hc q-gold" data-q="gold" data-h="starSage" tabindex="0" role="button"><img src="media/heroes/starSage.webp" alt="李清" loading="lazy" width="288" height="384"><figcaption><b>李清</b><i>观星天师</i><span>金 · 辅助 · 朱雀王城</span></figcaption></figure>
+<figure class="hc q-purple" data-q="purple" data-h="holi" tabindex="0" role="button"><img src="media/heroes/holi.webp" alt="霍利" loading="lazy" width="288" height="384"><figcaption><b>霍利</b><i>圣教爵士</i><span>紫 · 辅助 · 第一阶</span></figcaption></figure>
+<figure class="hc q-purple" data-q="purple" data-h="theo" tabindex="0" role="button"><img src="media/heroes/theo.webp" alt="西奥" loading="lazy" width="288" height="384"><figcaption><b>西奥</b><i>金玉公爵</i><span>紫 · 辅助 · 第一阶</span></figcaption></figure>
+<figure class="hc q-purple" data-q="purple" data-h="saintKnight" tabindex="0" role="button"><img src="media/heroes/saintKnight.webp" alt="奥薇尔" loading="lazy" width="288" height="384"><figcaption><b>奥薇尔</b><i>圣女骑士</i><span>紫 · 统御 · 腐化圣堂</span></figcaption></figure>
+<figure class="hc q-purple" data-q="purple" data-h="judgeKnight" tabindex="0" role="button"><img src="media/heroes/judgeKnight.webp" alt="杰斯特" loading="lazy" width="288" height="384"><figcaption><b>杰斯特</b><i>惩戒骑士</i><span>紫 · 坦克 · 腐化圣堂</span></figcaption></figure>
+<figure class="hc q-purple" data-q="purple" data-h="archDruid" tabindex="0" role="button"><img src="media/heroes/archDruid.webp" alt="艾伦尼塔" loading="lazy" width="288" height="384"><figcaption><b>艾伦尼塔</b><i>大德鲁伊</i><span>紫 · 法师 · 元素森林</span></figcaption></figure>
+<figure class="hc q-purple" data-q="purple" data-h="andrew2" tabindex="0" role="button"><img src="media/heroes/andrew2.webp" alt="安德鲁" loading="lazy" width="288" height="384"><figcaption><b>安德鲁</b><i>精锻神匠</i><span>紫 · 进阶 · 坦克 · 第四阶</span></figcaption></figure>
+<figure class="hc q-purple" data-q="purple" data-h="taoMaster" tabindex="0" role="button"><img src="media/heroes/taoMaster.webp" alt="张道成" loading="lazy" width="288" height="384"><figcaption><b>张道成</b><i>五神观主</i><span>紫 · 法师 · 道观废墟</span></figcaption></figure>
+<figure class="hc q-purple" data-q="purple" data-h="dilong" tabindex="0" role="button"><img src="media/heroes/dilong.webp" alt="狄龙" loading="lazy" width="288" height="384"><figcaption><b>狄龙</b><i>锦衣统领</i><span>紫 · 战士 · 第五阶</span></figcaption></figure>
+<figure class="hc q-purple" data-q="purple" data-h="liyan" tabindex="0" role="button"><img src="media/heroes/liyan.webp" alt="李偃" loading="lazy" width="288" height="384"><figcaption><b>李偃</b><i>傀儡师</i><span>紫 · 辅助 · 第五阶</span></figcaption></figure>
+<figure class="hc q-purple" data-q="purple" data-h="assassin2" tabindex="0" role="button"><img src="media/heroes/assassin2.webp" alt="夜鸦" loading="lazy" width="288" height="384"><figcaption><b>夜鸦</b><i>刺客</i><span>紫 · 进阶 · 战士 · 荒野</span></figcaption></figure>
+<figure class="hc q-purple" data-q="purple" data-h="poisoner2" tabindex="0" role="button"><img src="media/heroes/poisoner2.webp" alt="帕拉塞尔苏斯" loading="lazy" width="288" height="384"><figcaption><b>帕拉塞尔苏斯</b><i>绝命毒师</i><span>紫 · 进阶 · 法师 · 腐化之地</span></figcaption></figure>
+<figure class="hc q-purple" data-q="purple" data-h="hunter2" tabindex="0" role="button"><img src="media/heroes/hunter2.webp" alt="范海辛" loading="lazy" width="288" height="384"><figcaption><b>范海辛</b><i>狩魔领主</i><span>紫 · 进阶 · 射手 · 冰原</span></figcaption></figure>
+<figure class="hc q-purple" data-q="purple" data-h="gunslinger2" tabindex="0" role="button"><img src="media/heroes/gunslinger2.webp" alt="霍青" loading="lazy" width="288" height="384"><figcaption><b>霍青</b><i>荒漠镖师</i><span>紫 · 进阶 · 射手 · 荒漠</span></figcaption></figure>
+<figure class="hc q-purple" data-q="purple" data-h="jaguar2" tabindex="0" role="button"><img src="media/heroes/jaguar2.webp" alt="奥塞洛特" loading="lazy" width="288" height="384"><figcaption><b>奥塞洛特</b><i>猎豹冠军</i><span>紫 · 进阶 · 战士 · 丛林</span></figcaption></figure>
+<figure class="hc q-purple" data-q="purple" data-h="paladin2" tabindex="0" role="button"><img src="media/heroes/paladin2.webp" alt="罗兰" loading="lazy" width="288" height="384"><figcaption><b>罗兰</b><i>圣盾守护</i><span>紫 · 进阶 · 坦克 · 圣堂墓园</span></figcaption></figure>
+<figure class="hc q-purple" data-q="purple" data-h="priest2" tabindex="0" role="button"><img src="media/heroes/priest2.webp" alt="希尔德加德" loading="lazy" width="288" height="384"><figcaption><b>希尔德加德</b><i>神恩祭司</i><span>紫 · 进阶 · 辅助 · 圣堂墓园</span></figcaption></figure>
+<figure class="hc q-purple" data-q="purple" data-h="versatile2" tabindex="0" role="button"><img src="media/heroes/versatile2.webp" alt="鲁滨逊" loading="lazy" width="288" height="384"><figcaption><b>鲁滨逊</b><i>武器宗师</i><span>紫 · 进阶 · 战士 · 寒冰极地</span></figcaption></figure>
+<figure class="hc q-purple" data-q="purple" data-h="merchant2" tabindex="0" role="button"><img src="media/heroes/merchant2.webp" alt="马可·波罗" loading="lazy" width="288" height="384"><figcaption><b>马可·波罗</b><i>商人</i><span>紫 · 进阶 · 辅助 · 第五阶</span></figcaption></figure>
+<figure class="hc q-purple" data-q="purple" data-h="kan" tabindex="0" role="button"><img src="media/heroes/kan.webp" alt="坎" loading="lazy" width="288" height="384"><figcaption><b>坎</b><i>炮舰统领</i><span>紫 · 射手 · 蒸汽重工</span></figcaption></figure>
+<figure class="hc q-purple" data-q="purple" data-h="watt" tabindex="0" role="button"><img src="media/heroes/watt.webp" alt="瓦特" loading="lazy" width="288" height="384"><figcaption><b>瓦特</b><i>重工总督</i><span>紫 · 统御 · 蒸汽重工</span></figcaption></figure>
+<figure class="hc q-purple" data-q="purple" data-h="wolfSon" tabindex="0" role="button"><img src="media/heroes/wolfSon.webp" alt="雪狼之子" loading="lazy" width="288" height="384"><figcaption><b>雪狼之子</b><i>狼神后裔</i><span>紫 · 战士 · 北极苔原</span></figcaption></figure>
+<figure class="hc q-purple" data-q="purple" data-h="anyang" tabindex="0" role="button"><img src="media/heroes/anyang.webp" alt="安洋" loading="lazy" width="288" height="384"><figcaption><b>安洋</b><i>虎鲸骑士</i><span>紫 · 坦克 · 绝望孤岛</span></figcaption></figure>
+<figure class="hc q-purple" data-q="purple" data-h="lethe" tabindex="0" role="button"><img src="media/heroes/lethe.webp" alt="蕾忒" loading="lazy" width="288" height="384"><figcaption><b>蕾忒</b><i>渡魂人</i><span>紫 · 法师 · 第六阶</span></figcaption></figure>
+<figure class="hc q-purple" data-q="purple" data-h="gwen" tabindex="0" role="button"><img src="media/heroes/gwen.webp" alt="格文" loading="lazy" width="288" height="384"><figcaption><b>格文</b><i>风羽统领</i><span>紫 · 射手 · 第六阶</span></figcaption></figure>
+<figure class="hc q-purple" data-q="purple" data-h="lensMaster" tabindex="0" role="button"><img src="media/heroes/lensMaster.webp" alt="撒迦利亚" loading="lazy" width="288" height="384"><figcaption><b>撒迦利亚</b><i>透镜大师</i><span>紫 · 辅助 · 无尽沙漠</span></figcaption></figure>
+<figure class="hc q-purple" data-q="purple" data-h="acePilot" tabindex="0" role="button"><img src="media/heroes/acePilot.webp" alt="安托万" loading="lazy" width="288" height="384"><figcaption><b>安托万</b><i>王牌飞行员</i><span>紫 · 射手 · 绝望孤岛</span></figcaption></figure>
+<figure class="hc q-purple" data-q="purple" data-h="wayne" tabindex="0" role="button"><img src="media/heroes/wayne.webp" alt="韦恩" loading="lazy" width="288" height="384"><figcaption><b>韦恩</b><i>气球船长</i><span>紫 · 射手 · 浮空之城</span></figcaption></figure>
+<figure class="hc q-purple" data-q="purple" data-h="akagiKoki" tabindex="0" role="button"><img src="media/heroes/akagiKoki.webp" alt="赤木弘毅" loading="lazy" width="288" height="384"><figcaption><b>赤木弘毅</b><i>土象驭者</i><span>紫 · 法师 · 熔岩深渊</span></figcaption></figure>
+<figure class="hc q-purple" data-q="purple" data-h="graveRaider2" tabindex="0" role="button"><img src="media/heroes/graveRaider2.webp" alt="格拉" loading="lazy" width="288" height="384"><figcaption><b>格拉</b><i>幽影豪杰</i><span>紫 · 进阶 · 战士 · 幽影高原</span></figcaption></figure>
+<figure class="hc q-purple" data-q="purple" data-h="elemArcher2" tabindex="0" role="button"><img src="media/heroes/elemArcher2.webp" alt="艾琳" loading="lazy" width="288" height="384"><figcaption><b>艾琳</b><i>元素领主</i><span>紫 · 进阶 · 射手 · 元素森林</span></figcaption></figure>
+<figure class="hc q-purple" data-q="purple" data-h="desertHermit2" tabindex="0" role="button"><img src="media/heroes/desertHermit2.webp" alt="瑟菲斯" loading="lazy" width="288" height="384"><figcaption><b>瑟菲斯</b><i>沙影宗师</i><span>紫 · 进阶 · 战士 · 绝影沙漠</span></figcaption></figure>
+<figure class="hc q-purple" data-q="purple" data-h="dreamWitch" tabindex="0" role="button"><img src="media/heroes/dreamWitch.webp" alt="安琪拉" loading="lazy" width="288" height="384"><figcaption><b>安琪拉</b><i>梦魇巫女</i><span>紫 · 法师 · 血族城堡</span></figcaption></figure>
+<figure class="hc q-purple" data-q="purple" data-h="dragonSlayer" tabindex="0" role="button"><img src="media/heroes/dragonSlayer.webp" alt="雷尔" loading="lazy" width="288" height="384"><figcaption><b>雷尔</b><i>斩龙勇士</i><span>紫 · 战士 · 龙神遗迹</span></figcaption></figure>
+<figure class="hc q-purple" data-q="purple" data-h="obsVanguard" tabindex="0" role="button"><img src="media/heroes/obsVanguard.webp" alt="道斯" loading="lazy" width="288" height="384"><figcaption><b>道斯</b><i>黑曜先锋</i><span>紫 · 坦克 · 黑曜要塞</span></figcaption></figure>
+<figure class="hc q-purple" data-q="purple" data-h="alibaba2" tabindex="0" role="button"><img src="media/heroes/alibaba2.webp" alt="阿里巴巴" loading="lazy" width="288" height="384"><figcaption><b>阿里巴巴</b><i>沙海巨贾</i><span>紫 · 进阶 · 辅助 · 无尽沙漠</span></figcaption></figure>
+<figure class="hc q-purple" data-q="purple" data-h="wuhao" tabindex="0" role="button"><img src="media/heroes/wuhao.webp" alt="兀昊" loading="lazy" width="288" height="384"><figcaption><b>兀昊</b><i>北原神射</i><span>紫 · 射手 · 北原王庭</span></figcaption></figure>
+<figure class="hc q-purple" data-q="purple" data-h="sule" tabindex="0" role="button"><img src="media/heroes/sule.webp" alt="速勒" loading="lazy" width="288" height="384"><figcaption><b>速勒</b><i>火枪骑将</i><span>紫 · 射手 · 北原王庭</span></figcaption></figure>
+<figure class="hc q-purple" data-q="purple" data-h="swampWarlock" tabindex="0" role="button"><img src="media/heroes/swampWarlock.webp" alt="皮伊森" loading="lazy" width="288" height="384"><figcaption><b>皮伊森</b><i>沼毒术士</i><span>紫 · 法师 · 雾隐沼泽</span></figcaption></figure>
+<figure class="hc q-blue" data-q="blue" data-h="arthur2" tabindex="0" role="button"><img src="media/heroes/arthur2.webp" alt="亚瑟" loading="lazy" width="288" height="384"><figcaption><b>亚瑟</b><i>骑士</i><span>蓝 · 进阶 · 战士 · 第一阶</span></figcaption></figure>
+<figure class="hc q-blue" data-q="blue" data-h="robin2" tabindex="0" role="button"><img src="media/heroes/robin2.webp" alt="罗宾汉" loading="lazy" width="288" height="384"><figcaption><b>罗宾汉</b><i>弓箭手</i><span>蓝 · 进阶 · 射手 · 第一阶</span></figcaption></figure>
+<figure class="hc q-blue" data-q="blue" data-h="merlin2" tabindex="0" role="button"><img src="media/heroes/merlin2.webp" alt="梅林" loading="lazy" width="288" height="384"><figcaption><b>梅林</b><i>法师</i><span>蓝 · 进阶 · 法师 · 第一阶</span></figcaption></figure>
+<figure class="hc q-blue" data-q="blue" data-h="paladin" tabindex="0" role="button"><img src="media/heroes/paladin.webp" alt="罗兰" loading="lazy" width="288" height="384"><figcaption><b>罗兰</b><i>圣骑士</i><span>蓝 · 坦克 · 圣堂墓园</span></figcaption></figure>
+<figure class="hc q-blue" data-q="blue" data-h="priest" tabindex="0" role="button"><img src="media/heroes/priest.webp" alt="希尔德加德" loading="lazy" width="288" height="384"><figcaption><b>希尔德加德</b><i>牧师</i><span>蓝 · 辅助 · 圣堂墓园</span></figcaption></figure>
+<figure class="hc q-blue" data-q="blue" data-h="camelKnight" tabindex="0" role="button"><img src="media/heroes/camelKnight.webp" alt="法里斯" loading="lazy" width="288" height="384"><figcaption><b>法里斯</b><i>骆驼骑士</i><span>蓝 · 战士 · 沙漠神殿</span></figcaption></figure>
+<figure class="hc q-blue" data-q="blue" data-h="versatile" tabindex="0" role="button"><img src="media/heroes/versatile.webp" alt="鲁滨逊" loading="lazy" width="288" height="384"><figcaption><b>鲁滨逊</b><i>多面手</i><span>蓝 · 战士 · 寒冰极地</span></figcaption></figure>
+<figure class="hc q-blue" data-q="blue" data-h="napoleon" tabindex="0" role="button"><img src="media/heroes/napoleon.webp" alt="拿破仑" loading="lazy" width="288" height="384"><figcaption><b>拿破仑</b><i>炮兵统帅</i><span>蓝 · 统御 · 机械工厂</span></figcaption></figure>
+<figure class="hc q-blue" data-q="blue" data-h="engineer2" tabindex="0" role="button"><img src="media/heroes/engineer2.webp" alt="达·芬奇" loading="lazy" width="288" height="384"><figcaption><b>达·芬奇</b><i>工程师</i><span>蓝 · 进阶 · 辅助 · 第三阶</span></figcaption></figure>
+<figure class="hc q-blue" data-q="blue" data-h="sniper" tabindex="0" role="button"><img src="media/heroes/sniper.webp" alt="威廉·退尔" loading="lazy" width="288" height="384"><figcaption><b>威廉·退尔</b><i>狙击手</i><span>蓝 · 射手 · 第四阶</span></figcaption></figure>
+<figure class="hc q-blue" data-q="blue" data-h="elemArcher" tabindex="0" role="button"><img src="media/heroes/elemArcher.webp" alt="艾琳" loading="lazy" width="288" height="384"><figcaption><b>艾琳</b><i>元素射手</i><span>蓝 · 射手 · 元素森林</span></figcaption></figure>
+<figure class="hc q-blue" data-q="blue" data-h="desertHermit" tabindex="0" role="button"><img src="media/heroes/desertHermit.webp" alt="瑟菲斯" loading="lazy" width="288" height="384"><figcaption><b>瑟菲斯</b><i>荒漠隐者</i><span>蓝 · 战士 · 绝影沙漠</span></figcaption></figure>
+<figure class="hc q-blue" data-q="blue" data-h="ironMarshal" tabindex="0" role="button"><img src="media/heroes/ironMarshal.webp" alt="霍恩" loading="lazy" width="288" height="384"><figcaption><b>霍恩</b><i>铁血统帅</i><span>蓝 · 统御 · 铁血要塞</span></figcaption></figure>
+<figure class="hc q-blue" data-q="blue" data-h="andrew" tabindex="0" role="button"><img src="media/heroes/andrew.webp" alt="安德鲁" loading="lazy" width="288" height="384"><figcaption><b>安德鲁</b><i>锻造神匠</i><span>蓝 · 坦克 · 第四阶</span></figcaption></figure>
+<figure class="hc q-blue" data-q="blue" data-h="fane" tabindex="0" role="button"><img src="media/heroes/fane.webp" alt="凡恩" loading="lazy" width="288" height="384"><figcaption><b>凡恩</b><i>魔法傀儡</i><span>蓝 · 法师 · 秘法工厂</span></figcaption></figure>
+<figure class="hc q-blue" data-q="blue" data-h="graveRaider" tabindex="0" role="button"><img src="media/heroes/graveRaider.webp" alt="格拉" loading="lazy" width="288" height="384"><figcaption><b>格拉</b><i>盗墓豪侠</i><span>蓝 · 战士 · 幽影高原</span></figcaption></figure>
+<figure class="hc q-blue" data-q="blue" data-h="coilEngineer" tabindex="0" role="button"><img src="media/heroes/coilEngineer.webp" alt="伊莉娜" loading="lazy" width="288" height="384"><figcaption><b>伊莉娜</b><i>线圈工程师</i><span>蓝 · 法师 · 秘法工厂</span></figcaption></figure>
+<figure class="hc q-blue" data-q="blue" data-h="andreiDragon" tabindex="0" role="button"><img src="media/heroes/andreiDragon.webp" alt="安德烈" loading="lazy" width="288" height="384"><figcaption><b>安德烈</b><i>熔炉铁匠</i><span>蓝 · 辅助 · 熔岩之地</span></figcaption></figure>
+<figure class="hc q-blue" data-q="blue" data-h="drakeCaptain" tabindex="0" role="button"><img src="media/heroes/drakeCaptain.webp" alt="德雷克" loading="lazy" width="288" height="384"><figcaption><b>德雷克</b><i>掠夺之风</i><span>蓝 · 射手 · 黄沙海岸</span></figcaption></figure>
+<figure class="hc q-blue" data-q="blue" data-h="alibaba" tabindex="0" role="button"><img src="media/heroes/alibaba.webp" alt="阿里巴巴" loading="lazy" width="288" height="384"><figcaption><b>阿里巴巴</b><i>骆驼商人</i><span>蓝 · 辅助 · 无尽沙漠</span></figcaption></figure>
+<figure class="hc q-blue" data-q="blue" data-h="redGeneral" tabindex="0" role="button"><img src="media/heroes/redGeneral.webp" alt="埃里希" loading="lazy" width="288" height="384"><figcaption><b>埃里希</b><i>赤血将官</i><span>蓝 · 统御 · 赤血关隘</span></figcaption></figure>
+<figure class="hc q-blue" data-q="blue" data-h="mammothKnight" tabindex="0" role="button"><img src="media/heroes/mammothKnight.webp" alt="汉尼拔" loading="lazy" width="288" height="384"><figcaption><b>汉尼拔</b><i>猛犸骑士</i><span>蓝 · 坦克 · 北极苔原</span></figcaption></figure>
+<figure class="hc q-blue" data-q="blue" data-h="plagueDoctor" tabindex="0" role="button"><img src="media/heroes/plagueDoctor.webp" alt="斯诺" loading="lazy" width="288" height="384"><figcaption><b>斯诺</b><i>瘟疫医官</i><span>蓝 · 辅助 · 灰褐沼泽</span></figcaption></figure>
+<figure class="hc q-blue" data-q="blue" data-h="defuser" tabindex="0" role="button"><img src="media/heroes/defuser.webp" alt="诺贝尔" loading="lazy" width="288" height="384"><figcaption><b>诺贝尔</b><i>拆弹专家</i><span>蓝 · 辅助 · 绝壁峭崖</span></figcaption></figure>
+<figure class="hc q-blue" data-q="blue" data-h="typhoonCaptain" tabindex="0" role="button"><img src="media/heroes/typhoonCaptain.webp" alt="圣迭戈" loading="lazy" width="288" height="384"><figcaption><b>圣迭戈</b><i>台风船长</i><span>蓝 · 射手 · 迷海遗迹</span></figcaption></figure>
+<figure class="hc q-blue" data-q="blue" data-h="shipwright" tabindex="0" role="button"><img src="media/heroes/shipwright.webp" alt="西门" loading="lazy" width="288" height="384"><figcaption><b>西门</b><i>船舶匠师</i><span>蓝 · 辅助 · 黑幽灵船</span></figcaption></figure>
+<figure class="hc q-blue" data-q="blue" data-h="sledRider" tabindex="0" role="button"><img src="media/heroes/sledRider.webp" alt="阿蒙森" loading="lazy" width="288" height="384"><figcaption><b>阿蒙森</b><i>雪橇驭手</i><span>蓝 · 战士 · 冰刺之地</span></figcaption></figure>
+<figure class="hc q-blue" data-q="blue" data-h="spellBlade" tabindex="0" role="button"><img src="media/heroes/spellBlade.webp" alt="希尔薇·萝拉" loading="lazy" width="288" height="384"><figcaption><b>希尔薇·萝拉</b><i>战斗法师</i><span>蓝 · 战士 · 斗神大殿</span></figcaption></figure>
+<figure class="hc q-blue" data-q="blue" data-h="steelMaster" tabindex="0" role="button"><img src="media/heroes/steelMaster.webp" alt="伯恩" loading="lazy" width="288" height="384"><figcaption><b>伯恩</b><i>玄钢大匠</i><span>蓝 · 坦克 · 玄钢山城</span></figcaption></figure>
+<figure class="hc q-blue" data-q="blue" data-h="nightWatchman" tabindex="0" role="button"><img src="media/heroes/nightWatchman.webp" alt="林顿" loading="lazy" width="288" height="384"><figcaption><b>林顿</b><i>打更人</i><span>蓝 · 辅助 · 雪夜神社</span></figcaption></figure>
+<figure class="hc q-blue" data-q="blue" data-h="wallGuard" tabindex="0" role="button"><img src="media/heroes/wallGuard.webp" alt="余机" loading="lazy" width="288" height="384"><figcaption><b>余机</b><i>长城守卫</i><span>蓝 · 统御 · 守望长城</span></figcaption></figure>
+<figure class="hc q-green" data-q="green" data-h="assassin" tabindex="0" role="button"><img src="media/heroes/assassin.webp" alt="夜鸦" loading="lazy" width="288" height="384"><figcaption><b>夜鸦</b><i>刺客</i><span>绿 · 战士 · 荒野</span></figcaption></figure>
+<figure class="hc q-green" data-q="green" data-h="poisoner" tabindex="0" role="button"><img src="media/heroes/poisoner.webp" alt="帕拉塞尔苏斯" loading="lazy" width="288" height="384"><figcaption><b>帕拉塞尔苏斯</b><i>绝命毒师</i><span>绿 · 法师 · 腐化之地</span></figcaption></figure>
+<figure class="hc q-green" data-q="green" data-h="merchant" tabindex="0" role="button"><img src="media/heroes/merchant.webp" alt="马可·波罗" loading="lazy" width="288" height="384"><figcaption><b>马可·波罗</b><i>商人</i><span>绿 · 辅助 · 第一阶</span></figcaption></figure>
+<figure class="hc q-green" data-q="green" data-h="hunter" tabindex="0" role="button"><img src="media/heroes/hunter.webp" alt="范海辛" loading="lazy" width="288" height="384"><figcaption><b>范海辛</b><i>猎魔人</i><span>绿 · 射手 · 冰原</span></figcaption></figure>
+<figure class="hc q-green" data-q="green" data-h="gunslinger" tabindex="0" role="button"><img src="media/heroes/gunslinger.webp" alt="霍青" loading="lazy" width="288" height="384"><figcaption><b>霍青</b><i>火枪镖客</i><span>绿 · 射手 · 荒漠</span></figcaption></figure>
+<figure class="hc q-green" data-q="green" data-h="jaguar" tabindex="0" role="button"><img src="media/heroes/jaguar.webp" alt="奥塞洛特" loading="lazy" width="288" height="384"><figcaption><b>奥塞洛特</b><i>猎豹勇士</i><span>绿 · 战士 · 丛林</span></figcaption></figure>
+<figure class="hc q-green" data-q="green" data-h="crowMage" tabindex="0" role="button"><img src="media/heroes/crowMage.webp" alt="麦肯" loading="lazy" width="288" height="384"><figcaption><b>麦肯</b><i>乌鸦法师</i><span>绿 · 法师 · 幽影高原</span></figcaption></figure>
+<figure class="hc q-green" data-q="green" data-h="airshipHunter" tabindex="0" role="button"><img src="media/heroes/airshipHunter.webp" alt="詹姆斯" loading="lazy" width="288" height="384"><figcaption><b>詹姆斯</b><i>飞艇猎人</i><span>绿 · 射手 · 蒸汽重工</span></figcaption></figure>
+<figure class="hc q-green" data-q="green" data-h="hearthKeeper" tabindex="0" role="button"><img src="media/heroes/hearthKeeper.webp" alt="赫斯缇娅" loading="lazy" width="288" height="384"><figcaption><b>赫斯缇娅</b><i>守夜之火</i><span>绿 · 辅助 · 北极苔原</span></figcaption></figure>
+<figure class="hc q-white" data-q="white" data-h="arthur" tabindex="0" role="button"><img src="media/heroes/arthur.webp" alt="亚瑟" loading="lazy" width="288" height="384"><figcaption><b>亚瑟</b><i>骑士</i><span>白 · 战士 · 第一阶</span></figcaption></figure>
+<figure class="hc q-white" data-q="white" data-h="robin" tabindex="0" role="button"><img src="media/heroes/robin.webp" alt="罗宾汉" loading="lazy" width="288" height="384"><figcaption><b>罗宾汉</b><i>弓箭手</i><span>白 · 射手 · 第一阶</span></figcaption></figure>
+<figure class="hc q-white" data-q="white" data-h="merlin" tabindex="0" role="button"><img src="media/heroes/merlin.webp" alt="梅林" loading="lazy" width="288" height="384"><figcaption><b>梅林</b><i>法师</i><span>白 · 法师 · 第一阶</span></figcaption></figure>
+<figure class="hc q-white" data-q="white" data-h="engineer" tabindex="0" role="button"><img src="media/heroes/engineer.webp" alt="达·芬奇" loading="lazy" width="288" height="384"><figcaption><b>达·芬奇</b><i>工程师</i><span>白 · 辅助 · 第一阶</span></figcaption></figure>
 </div><button class="arr r" aria-label="向右">›</button></div>
 <!-- /gallery:heroes -->
 </div></section>
@@ -268,93 +294,93 @@ footer p{margin:4px 0}
 <!-- gallery:towers -->
 <div class="tabs" role="tablist"><button class="on" data-q="">全部 87</button><button data-q="tower">塔楼 21</button><button data-q="magic">魔法 16</button><button data-q="util">功能 13</button><button data-q="trap">陷阱 15</button><button data-q="wall">城墙 22</button></div>
 <div class="rail-wrap"><button class="arr l" aria-label="向左">‹</button><div class="rail">
-<figure class="bc" data-q="tower"><div class="bc-img"><img src="media/towers/arrowTower.webp" alt="箭塔" loading="lazy"><em>→</em><img src="media/towers/arrowTower_adv.webp" alt="联合箭塔" loading="lazy"></div><figcaption><b>箭塔</b><span>塔楼 · 进阶：联合箭塔</span></figcaption></figure>
-<figure class="bc" data-q="tower"><div class="bc-img"><img src="media/towers/ballista.webp" alt="弩炮塔" loading="lazy"><em>→</em><img src="media/towers/ballista_adv.webp" alt="铁血弩炮" loading="lazy"></div><figcaption><b>弩炮塔</b><span>塔楼 · 进阶：铁血弩炮</span></figcaption></figure>
-<figure class="bc" data-q="tower"><div class="bc-img"><img src="media/towers/catapult.webp" alt="投石塔" loading="lazy"><em>→</em><img src="media/towers/catapult_adv.webp" alt="机簧投石" loading="lazy"></div><figcaption><b>投石塔</b><span>塔楼 · 进阶：机簧投石</span></figcaption></figure>
-<figure class="bc" data-q="tower"><div class="bc-img"><img src="media/towers/cannon.webp" alt="火炮塔" loading="lazy"><em>→</em><img src="media/towers/cannon_adv.webp" alt="要塞火炮" loading="lazy"></div><figcaption><b>火炮塔</b><span>塔楼 · 进阶：要塞火炮</span></figcaption></figure>
-<figure class="bc" data-q="tower"><div class="bc-img"><img src="media/towers/flameTower.webp" alt="喷火塔" loading="lazy"><em>→</em><img src="media/towers/flameTower_adv.webp" alt="蒸汽火塔" loading="lazy"></div><figcaption><b>喷火塔</b><span>塔楼 · 进阶：蒸汽火塔</span></figcaption></figure>
-<figure class="bc" data-q="tower"><div class="bc-img"><img src="media/towers/musketTower.webp" alt="火枪塔" loading="lazy"><em>→</em><img src="media/towers/musketTower_adv.webp" alt="联发火枪" loading="lazy"></div><figcaption><b>火枪塔</b><span>塔楼 · 进阶：联发火枪</span></figcaption></figure>
-<figure class="bc" data-q="tower"><div class="bc-img"><img src="media/towers/rapidTower.webp" alt="速射炮塔" loading="lazy"><em>→</em><img src="media/towers/rapidTower_adv.webp" alt="转轮炮塔" loading="lazy"></div><figcaption><b>速射炮塔</b><span>塔楼 · 进阶：转轮炮塔</span></figcaption></figure>
-<figure class="bc" data-q="tower"><div class="bc-img"><img src="media/towers/nailTower.webp" alt="钉刺塔" loading="lazy"><em>→</em><img src="media/towers/nailTower_adv.webp" alt="合金刺塔" loading="lazy"></div><figcaption><b>钉刺塔</b><span>塔楼 · 进阶：合金刺塔</span></figcaption></figure>
-<figure class="bc" data-q="tower"><div class="bc-img"><img src="media/towers/rapidArrow.webp" alt="速射箭塔" loading="lazy"><em>→</em><img src="media/towers/rapidArrow_adv.webp" alt="转轮箭塔" loading="lazy"></div><figcaption><b>速射箭塔</b><span>塔楼 · 进阶：转轮箭塔</span></figcaption></figure>
-<figure class="bc" data-q="tower"><div class="bc-img"><img src="media/towers/heavyBallista.webp" alt="重弩炮塔" loading="lazy"><em>→</em><img src="media/towers/heavyBallista_adv.webp" alt="蒸汽弩炮" loading="lazy"></div><figcaption><b>重弩炮塔</b><span>塔楼 · 进阶：蒸汽弩炮</span></figcaption></figure>
-<figure class="bc" data-q="tower"><div class="bc-img"><img src="media/towers/heavyCatapult.webp" alt="重型投石" loading="lazy"><em>→</em><img src="media/towers/heavyCatapult_adv.webp" alt="蒸汽投石" loading="lazy"></div><figcaption><b>重型投石</b><span>塔楼 · 进阶：蒸汽投石</span></figcaption></figure>
-<figure class="bc" data-q="tower"><div class="bc-img"><img src="media/towers/aaGun.webp" alt="防空火炮" loading="lazy"><em>→</em><img src="media/towers/aaGun_adv.webp" alt="防空重炮" loading="lazy"></div><figcaption><b>防空火炮</b><span>塔楼 · 进阶：防空重炮</span></figcaption></figure>
-<figure class="bc" data-q="tower"><div class="bc-img"><img src="media/towers/harpoonTower.webp" alt="鱼叉炮塔" loading="lazy"><em>→</em><img src="media/towers/harpoonTower_adv.webp" alt="海神炮台" loading="lazy"></div><figcaption><b>鱼叉炮塔</b><span>塔楼 · 进阶：海神炮台</span></figcaption></figure>
-<figure class="bc" data-q="tower"><div class="bc-img"><img src="media/towers/rocketBattery.webp" alt="火箭炮台" loading="lazy"><em>→</em><img src="media/towers/rocketBattery_adv.webp" alt="火箭阵地" loading="lazy"></div><figcaption><b>火箭炮台</b><span>塔楼 · 进阶：火箭阵地</span></figcaption></figure>
-<figure class="bc" data-q="magic"><div class="bc-img"><img src="media/towers/iceTower.webp" alt="冰球塔" loading="lazy"><em>→</em><img src="media/towers/iceTower_adv.webp" alt="冰域塔" loading="lazy"></div><figcaption><b>冰球塔</b><span>魔法 · 进阶：冰域塔</span></figcaption></figure>
-<figure class="bc" data-q="magic"><div class="bc-img"><img src="media/towers/fireTower.webp" alt="火球塔" loading="lazy"><em>→</em><img src="media/towers/fireTower_adv.webp" alt="熔火塔" loading="lazy"></div><figcaption><b>火球塔</b><span>魔法 · 进阶：熔火塔</span></figcaption></figure>
-<figure class="bc" data-q="magic"><div class="bc-img"><img src="media/towers/earthTower.webp" alt="土刺塔" loading="lazy"><em>→</em><img src="media/towers/earthTower_adv.webp" alt="大地塔" loading="lazy"></div><figcaption><b>土刺塔</b><span>魔法 · 进阶：大地塔</span></figcaption></figure>
-<figure class="bc" data-q="magic"><div class="bc-img"><img src="media/towers/windTower.webp" alt="旋风塔" loading="lazy"><em>→</em><img src="media/towers/windTower_adv.webp" alt="裂风塔" loading="lazy"></div><figcaption><b>旋风塔</b><span>魔法 · 进阶：裂风塔</span></figcaption></figure>
-<figure class="bc" data-q="magic"><div class="bc-img"><img src="media/towers/lightningTower.webp" alt="雷电塔" loading="lazy"><em>→</em><img src="media/towers/lightningTower_adv.webp" alt="圣光雷塔" loading="lazy"></div><figcaption><b>雷电塔</b><span>魔法 · 进阶：圣光雷塔</span></figcaption></figure>
-<figure class="bc" data-q="magic"><div class="bc-img"><img src="media/towers/laserTower.webp" alt="激光塔" loading="lazy"><em>→</em><img src="media/towers/laserTower_adv.webp" alt="灼炎光塔" loading="lazy"></div><figcaption><b>激光塔</b><span>魔法 · 进阶：灼炎光塔</span></figcaption></figure>
-<figure class="bc" data-q="magic"><div class="bc-img"><img src="media/towers/arcMissile.webp" alt="魔导阵塔" loading="lazy"><em>→</em><img src="media/towers/arcMissile_adv.webp" alt="毁灭阵塔" loading="lazy"></div><figcaption><b>魔导阵塔</b><span>魔法 · 进阶：毁灭阵塔</span></figcaption></figure>
-<figure class="bc" data-q="tower"><div class="bc-img"><img src="media/towers/watchtower.webp" alt="瞭望塔" loading="lazy"></div><figcaption><b>瞭望塔</b><span>塔楼</span></figcaption></figure>
-<figure class="bc" data-q="tower"><div class="bc-img"><img src="media/towers/toxTower.webp" alt="炼毒塔" loading="lazy"></div><figcaption><b>炼毒塔</b><span>塔楼</span></figcaption></figure>
-<figure class="bc" data-q="tower"><div class="bc-img"><img src="media/towers/trapFac.webp" alt="陷阱工厂" loading="lazy"></div><figcaption><b>陷阱工厂</b><span>塔楼</span></figcaption></figure>
-<figure class="bc" data-q="tower"><div class="bc-img"><img src="media/towers/bloodPool.webp" alt="血池" loading="lazy"></div><figcaption><b>血池</b><span>塔楼</span></figcaption></figure>
-<figure class="bc" data-q="tower"><div class="bc-img"><img src="media/towers/holyFlameTower.webp" alt="圣焰塔" loading="lazy"></div><figcaption><b>圣焰塔</b><span>塔楼</span></figcaption></figure>
-<figure class="bc" data-q="tower"><div class="bc-img"><img src="media/towers/ynTesla.webp" alt="电能塔" loading="lazy"></div><figcaption><b>电能塔</b><span>塔楼</span></figcaption></figure>
-<figure class="bc" data-q="tower"><div class="bc-img"><img src="media/towers/toxCannon.webp" alt="炼毒炮塔" loading="lazy"></div><figcaption><b>炼毒炮塔</b><span>塔楼</span></figcaption></figure>
-<figure class="bc" data-q="magic"><div class="bc-img"><img src="media/towers/fireCircle.webp" alt="烈火阵塔" loading="lazy"></div><figcaption><b>烈火阵塔</b><span>魔法</span></figcaption></figure>
-<figure class="bc" data-q="magic"><div class="bc-img"><img src="media/towers/iceCircle.webp" alt="寒冰阵塔" loading="lazy"></div><figcaption><b>寒冰阵塔</b><span>魔法</span></figcaption></figure>
-<figure class="bc" data-q="magic"><div class="bc-img"><img src="media/towers/thunderCircle.webp" alt="雷电阵塔" loading="lazy"></div><figcaption><b>雷电阵塔</b><span>魔法</span></figcaption></figure>
-<figure class="bc" data-q="magic"><div class="bc-img"><img src="media/towers/holyCircle.webp" alt="光明阵塔" loading="lazy"></div><figcaption><b>光明阵塔</b><span>魔法</span></figcaption></figure>
-<figure class="bc" data-q="magic"><div class="bc-img"><img src="media/towers/lavaTower.webp" alt="熔岩阵塔" loading="lazy"></div><figcaption><b>熔岩阵塔</b><span>魔法</span></figcaption></figure>
-<figure class="bc" data-q="magic"><div class="bc-img"><img src="media/towers/iceSpikeTower.webp" alt="冰刺阵塔" loading="lazy"></div><figcaption><b>冰刺阵塔</b><span>魔法</span></figcaption></figure>
-<figure class="bc" data-q="magic"><div class="bc-img"><img src="media/towers/mgTower.webp" alt="魔光阵塔" loading="lazy"></div><figcaption><b>魔光阵塔</b><span>魔法</span></figcaption></figure>
-<figure class="bc" data-q="magic"><div class="bc-img"><img src="media/towers/sunCircle.webp" alt="圣光阵塔" loading="lazy"></div><figcaption><b>圣光阵塔</b><span>魔法</span></figcaption></figure>
-<figure class="bc" data-q="magic"><div class="bc-img"><img src="media/towers/stormCircle.webp" alt="飓风阵塔" loading="lazy"></div><figcaption><b>飓风阵塔</b><span>魔法</span></figcaption></figure>
-<figure class="bc" data-q="util"><div class="bc-img"><img src="media/towers/warDrum.webp" alt="战鼓楼" loading="lazy"></div><figcaption><b>战鼓楼</b><span>功能</span></figcaption></figure>
-<figure class="bc" data-q="util"><div class="bc-img"><img src="media/towers/goldMine.webp" alt="矿山" loading="lazy"></div><figcaption><b>矿山</b><span>功能</span></figcaption></figure>
-<figure class="bc" data-q="util"><div class="bc-img"><img src="media/towers/repairTower.webp" alt="维修塔" loading="lazy"></div><figcaption><b>维修塔</b><span>功能</span></figcaption></figure>
-<figure class="bc" data-q="util"><div class="bc-img"><img src="media/towers/bcHeater.webp" alt="供暖塔" loading="lazy"></div><figcaption><b>供暖塔</b><span>功能</span></figcaption></figure>
-<figure class="bc" data-q="util"><div class="bc-img"><img src="media/towers/vcLamp.webp" alt="长明灯" loading="lazy"></div><figcaption><b>长明灯</b><span>功能</span></figcaption></figure>
-<figure class="bc" data-q="util"><div class="bc-img"><img src="media/towers/yjPulse.webp" alt="电磁脉冲塔" loading="lazy"></div><figcaption><b>电磁脉冲塔</b><span>功能</span></figcaption></figure>
-<figure class="bc" data-q="util"><div class="bc-img"><img src="media/towers/magCircle.webp" alt="聚魔法阵" loading="lazy"></div><figcaption><b>聚魔法阵</b><span>功能</span></figcaption></figure>
-<figure class="bc" data-q="util"><div class="bc-img"><img src="media/towers/repairCenter.webp" alt="维修中心" loading="lazy"></div><figcaption><b>维修中心</b><span>功能</span></figcaption></figure>
-<figure class="bc" data-q="util"><div class="bc-img"><img src="media/towers/ynDevice.webp" alt="源能装置" loading="lazy"></div><figcaption><b>源能装置</b><span>功能</span></figcaption></figure>
-<figure class="bc" data-q="util"><div class="bc-img"><img src="media/towers/m8xShrine.webp" alt="道祖神祠" loading="lazy"></div><figcaption><b>道祖神祠</b><span>功能</span></figcaption></figure>
-<figure class="bc" data-q="util"><div class="bc-img"><img src="media/towers/radarBase.webp" alt="雷达基地" loading="lazy"></div><figcaption><b>雷达基地</b><span>功能</span></figcaption></figure>
-<figure class="bc" data-q="util"><div class="bc-img"><img src="media/towers/sfShrine.webp" alt="圣火祭坛" loading="lazy"></div><figcaption><b>圣火祭坛</b><span>功能</span></figcaption></figure>
-<figure class="bc" data-q="util"><div class="bc-img"><img src="media/towers/buddhaStat.webp" alt="护佑佛像" loading="lazy"></div><figcaption><b>护佑佛像</b><span>功能</span></figcaption></figure>
-<figure class="bc" data-q="trap"><div class="bc-img"><img src="media/towers/bearTrap.webp" alt="捕兽夹" loading="lazy"></div><figcaption><b>捕兽夹</b><span>陷阱</span></figcaption></figure>
-<figure class="bc" data-q="trap"><div class="bc-img"><img src="media/towers/mine.webp" alt="地雷" loading="lazy"></div><figcaption><b>地雷</b><span>陷阱</span></figcaption></figure>
-<figure class="bc" data-q="trap"><div class="bc-img"><img src="media/towers/fireMine.webp" alt="燃烧地雷" loading="lazy"></div><figcaption><b>燃烧地雷</b><span>陷阱</span></figcaption></figure>
-<figure class="bc" data-q="trap"><div class="bc-img"><img src="media/towers/spikes.webp" alt="尖刺" loading="lazy"></div><figcaption><b>尖刺</b><span>陷阱</span></figcaption></figure>
-<figure class="bc" data-q="trap"><div class="bc-img"><img src="media/towers/glueTrap.webp" alt="魔法黏胶" loading="lazy"></div><figcaption><b>魔法黏胶</b><span>陷阱</span></figcaption></figure>
-<figure class="bc" data-q="trap"><div class="bc-img"><img src="media/towers/drillMine.webp" alt="钻地地雷" loading="lazy"></div><figcaption><b>钻地地雷</b><span>陷阱</span></figcaption></figure>
-<figure class="bc" data-q="trap"><div class="bc-img"><img src="media/towers/waterMine.webp" alt="水雷陷阱" loading="lazy"></div><figcaption><b>水雷陷阱</b><span>陷阱</span></figcaption></figure>
-<figure class="bc" data-q="trap"><div class="bc-img"><img src="media/towers/floatTrap.webp" alt="浮空陷阱" loading="lazy"></div><figcaption><b>浮空陷阱</b><span>陷阱</span></figcaption></figure>
-<figure class="bc" data-q="trap"><div class="bc-img"><img src="media/towers/quicksand.webp" alt="流沙陷阱" loading="lazy"></div><figcaption><b>流沙陷阱</b><span>陷阱</span></figcaption></figure>
-<figure class="bc" data-q="trap"><div class="bc-img"><img src="media/towers/lavaTerr.webp" alt="熔火岩浆" loading="lazy"></div><figcaption><b>熔火岩浆</b><span>陷阱</span></figcaption></figure>
-<figure class="bc" data-q="trap"><div class="bc-img"><img src="media/towers/shoalTerr.webp" alt="人工浅滩" loading="lazy"></div><figcaption><b>人工浅滩</b><span>陷阱</span></figcaption></figure>
-<figure class="bc" data-q="trap"><div class="bc-img"><img src="media/towers/xgSpike.webp" alt="玄钢地刺" loading="lazy"></div><figcaption><b>玄钢地刺</b><span>陷阱</span></figcaption></figure>
-<figure class="bc" data-q="trap"><div class="bc-img"><img src="media/towers/wdThorn.webp" alt="木龙荆棘" loading="lazy"></div><figcaption><b>木龙荆棘</b><span>陷阱</span></figcaption></figure>
-<figure class="bc" data-q="trap"><div class="bc-img"><img src="media/towers/drkMine.webp" alt="夺命水雷" loading="lazy"></div><figcaption><b>夺命水雷</b><span>陷阱</span></figcaption></figure>
-<figure class="bc" data-q="trap"><div class="bc-img"><img src="media/towers/ycjMa.webp" alt="反骑拒马" loading="lazy"></div><figcaption><b>反骑拒马</b><span>陷阱</span></figcaption></figure>
-<figure class="bc" data-q="wall"><div class="bc-img"><img src="media/towers/wall.webp" alt="城墙" loading="lazy"></div><figcaption><b>城墙</b><span>城墙</span></figcaption></figure>
-<figure class="bc" data-q="wall"><div class="bc-img"><img src="media/towers/gate.webp" alt="城门" loading="lazy"></div><figcaption><b>城门</b><span>城墙</span></figcaption></figure>
-<figure class="bc" data-q="wall"><div class="bc-img"><img src="media/towers/thornWall.webp" alt="荆棘墙" loading="lazy"></div><figcaption><b>荆棘墙</b><span>城墙</span></figcaption></figure>
-<figure class="bc" data-q="wall"><div class="bc-img"><img src="media/towers/thornGate.webp" alt="荆棘城门" loading="lazy"></div><figcaption><b>荆棘城门</b><span>城墙</span></figcaption></figure>
-<figure class="bc" data-q="wall"><div class="bc-img"><img src="media/towers/holyWall.webp" alt="神圣墙" loading="lazy"></div><figcaption><b>神圣墙</b><span>城墙 · 进阶：圣佑墙</span></figcaption></figure>
-<figure class="bc" data-q="wall"><div class="bc-img"><img src="media/towers/holyGate.webp" alt="神圣城门" loading="lazy"></div><figcaption><b>神圣城门</b><span>城墙</span></figcaption></figure>
-<figure class="bc" data-q="wall"><div class="bc-img"><img src="media/towers/iceWall.webp" alt="寒冰墙" loading="lazy"></div><figcaption><b>寒冰墙</b><span>城墙</span></figcaption></figure>
-<figure class="bc" data-q="wall"><div class="bc-img"><img src="media/towers/iceGate.webp" alt="寒冰城门" loading="lazy"></div><figcaption><b>寒冰城门</b><span>城墙</span></figcaption></figure>
-<figure class="bc" data-q="wall"><div class="bc-img"><img src="media/towers/shockWall.webp" alt="魔法电墙" loading="lazy"></div><figcaption><b>魔法电墙</b><span>城墙</span></figcaption></figure>
-<figure class="bc" data-q="wall"><div class="bc-img"><img src="media/towers/shockGate.webp" alt="魔法电门" loading="lazy"></div><figcaption><b>魔法电门</b><span>城墙</span></figcaption></figure>
-<figure class="bc" data-q="wall"><div class="bc-img"><img src="media/towers/ironWall.webp" alt="铁血城墙" loading="lazy"></div><figcaption><b>铁血城墙</b><span>城墙 · 进阶：赤血城墙</span></figcaption></figure>
-<figure class="bc" data-q="wall"><div class="bc-img"><img src="media/towers/ironGate.webp" alt="铁血城门" loading="lazy"></div><figcaption><b>铁血城门</b><span>城墙</span></figcaption></figure>
-<figure class="bc" data-q="wall"><div class="bc-img"><img src="media/towers/taoWall.webp" alt="符墙" loading="lazy"></div><figcaption><b>符墙</b><span>城墙 · 进阶：御箓墙</span></figcaption></figure>
-<figure class="bc" data-q="wall"><div class="bc-img"><img src="media/towers/taoGate.webp" alt="符门" loading="lazy"></div><figcaption><b>符门</b><span>城墙</span></figcaption></figure>
-<figure class="bc" data-q="wall"><div class="bc-img"><img src="media/towers/xgWall.webp" alt="玄钢城墙" loading="lazy"></div><figcaption><b>玄钢城墙</b><span>城墙</span></figcaption></figure>
-<figure class="bc" data-q="wall"><div class="bc-img"><img src="media/towers/xgGate.webp" alt="玄钢城门" loading="lazy"></div><figcaption><b>玄钢城门</b><span>城墙</span></figcaption></figure>
-<figure class="bc" data-q="wall"><div class="bc-img"><img src="media/towers/obWall.webp" alt="黑曜城墙" loading="lazy"></div><figcaption><b>黑曜城墙</b><span>城墙</span></figcaption></figure>
-<figure class="bc" data-q="wall"><div class="bc-img"><img src="media/towers/obGate.webp" alt="黑曜城门" loading="lazy"></div><figcaption><b>黑曜城门</b><span>城墙</span></figcaption></figure>
-<figure class="bc" data-q="wall"><div class="bc-img"><img src="media/towers/immortalWall.webp" alt="不朽城墙" loading="lazy"></div><figcaption><b>不朽城墙</b><span>城墙</span></figcaption></figure>
-<figure class="bc" data-q="wall"><div class="bc-img"><img src="media/towers/immortalGate.webp" alt="不朽城门" loading="lazy"></div><figcaption><b>不朽城门</b><span>城墙</span></figcaption></figure>
-<figure class="bc" data-q="wall"><div class="bc-img"><img src="media/towers/gwWall.webp" alt="长城城墙" loading="lazy"></div><figcaption><b>长城城墙</b><span>城墙</span></figcaption></figure>
-<figure class="bc" data-q="wall"><div class="bc-img"><img src="media/towers/gwGate.webp" alt="长城城门" loading="lazy"></div><figcaption><b>长城城门</b><span>城墙</span></figcaption></figure>
+<figure class="bc" data-q="tower" data-b="arrowTower" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/arrowTower.webp" alt="箭塔" loading="lazy"><em>→</em><img src="media/towers/arrowTower_adv.webp" alt="联合箭塔" loading="lazy"></div><figcaption><b>箭塔</b><span>塔楼 · 进阶：联合箭塔</span></figcaption></figure>
+<figure class="bc" data-q="tower" data-b="ballista" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/ballista.webp" alt="弩炮塔" loading="lazy"><em>→</em><img src="media/towers/ballista_adv.webp" alt="铁血弩炮" loading="lazy"></div><figcaption><b>弩炮塔</b><span>塔楼 · 进阶：铁血弩炮</span></figcaption></figure>
+<figure class="bc" data-q="tower" data-b="catapult" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/catapult.webp" alt="投石塔" loading="lazy"><em>→</em><img src="media/towers/catapult_adv.webp" alt="机簧投石" loading="lazy"></div><figcaption><b>投石塔</b><span>塔楼 · 进阶：机簧投石</span></figcaption></figure>
+<figure class="bc" data-q="tower" data-b="cannon" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/cannon.webp" alt="火炮塔" loading="lazy"><em>→</em><img src="media/towers/cannon_adv.webp" alt="要塞火炮" loading="lazy"></div><figcaption><b>火炮塔</b><span>塔楼 · 进阶：要塞火炮</span></figcaption></figure>
+<figure class="bc" data-q="tower" data-b="flameTower" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/flameTower.webp" alt="喷火塔" loading="lazy"><em>→</em><img src="media/towers/flameTower_adv.webp" alt="蒸汽火塔" loading="lazy"></div><figcaption><b>喷火塔</b><span>塔楼 · 进阶：蒸汽火塔</span></figcaption></figure>
+<figure class="bc" data-q="tower" data-b="musketTower" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/musketTower.webp" alt="火枪塔" loading="lazy"><em>→</em><img src="media/towers/musketTower_adv.webp" alt="联发火枪" loading="lazy"></div><figcaption><b>火枪塔</b><span>塔楼 · 进阶：联发火枪</span></figcaption></figure>
+<figure class="bc" data-q="tower" data-b="rapidTower" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/rapidTower.webp" alt="速射炮塔" loading="lazy"><em>→</em><img src="media/towers/rapidTower_adv.webp" alt="转轮炮塔" loading="lazy"></div><figcaption><b>速射炮塔</b><span>塔楼 · 进阶：转轮炮塔</span></figcaption></figure>
+<figure class="bc" data-q="tower" data-b="nailTower" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/nailTower.webp" alt="钉刺塔" loading="lazy"><em>→</em><img src="media/towers/nailTower_adv.webp" alt="合金刺塔" loading="lazy"></div><figcaption><b>钉刺塔</b><span>塔楼 · 进阶：合金刺塔</span></figcaption></figure>
+<figure class="bc" data-q="tower" data-b="rapidArrow" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/rapidArrow.webp" alt="速射箭塔" loading="lazy"><em>→</em><img src="media/towers/rapidArrow_adv.webp" alt="转轮箭塔" loading="lazy"></div><figcaption><b>速射箭塔</b><span>塔楼 · 进阶：转轮箭塔</span></figcaption></figure>
+<figure class="bc" data-q="tower" data-b="heavyBallista" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/heavyBallista.webp" alt="重弩炮塔" loading="lazy"><em>→</em><img src="media/towers/heavyBallista_adv.webp" alt="蒸汽弩炮" loading="lazy"></div><figcaption><b>重弩炮塔</b><span>塔楼 · 进阶：蒸汽弩炮</span></figcaption></figure>
+<figure class="bc" data-q="tower" data-b="heavyCatapult" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/heavyCatapult.webp" alt="重型投石" loading="lazy"><em>→</em><img src="media/towers/heavyCatapult_adv.webp" alt="蒸汽投石" loading="lazy"></div><figcaption><b>重型投石</b><span>塔楼 · 进阶：蒸汽投石</span></figcaption></figure>
+<figure class="bc" data-q="tower" data-b="aaGun" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/aaGun.webp" alt="防空火炮" loading="lazy"><em>→</em><img src="media/towers/aaGun_adv.webp" alt="防空重炮" loading="lazy"></div><figcaption><b>防空火炮</b><span>塔楼 · 进阶：防空重炮</span></figcaption></figure>
+<figure class="bc" data-q="tower" data-b="harpoonTower" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/harpoonTower.webp" alt="鱼叉炮塔" loading="lazy"><em>→</em><img src="media/towers/harpoonTower_adv.webp" alt="海神炮台" loading="lazy"></div><figcaption><b>鱼叉炮塔</b><span>塔楼 · 进阶：海神炮台</span></figcaption></figure>
+<figure class="bc" data-q="magic" data-b="iceTower" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/iceTower.webp" alt="冰球塔" loading="lazy"><em>→</em><img src="media/towers/iceTower_adv.webp" alt="冰域塔" loading="lazy"></div><figcaption><b>冰球塔</b><span>魔法 · 进阶：冰域塔</span></figcaption></figure>
+<figure class="bc" data-q="magic" data-b="fireTower" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/fireTower.webp" alt="火球塔" loading="lazy"><em>→</em><img src="media/towers/fireTower_adv.webp" alt="熔火塔" loading="lazy"></div><figcaption><b>火球塔</b><span>魔法 · 进阶：熔火塔</span></figcaption></figure>
+<figure class="bc" data-q="magic" data-b="earthTower" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/earthTower.webp" alt="土刺塔" loading="lazy"><em>→</em><img src="media/towers/earthTower_adv.webp" alt="大地塔" loading="lazy"></div><figcaption><b>土刺塔</b><span>魔法 · 进阶：大地塔</span></figcaption></figure>
+<figure class="bc" data-q="magic" data-b="windTower" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/windTower.webp" alt="旋风塔" loading="lazy"><em>→</em><img src="media/towers/windTower_adv.webp" alt="裂风塔" loading="lazy"></div><figcaption><b>旋风塔</b><span>魔法 · 进阶：裂风塔</span></figcaption></figure>
+<figure class="bc" data-q="magic" data-b="lightningTower" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/lightningTower.webp" alt="雷电塔" loading="lazy"><em>→</em><img src="media/towers/lightningTower_adv.webp" alt="圣光雷塔" loading="lazy"></div><figcaption><b>雷电塔</b><span>魔法 · 进阶：圣光雷塔</span></figcaption></figure>
+<figure class="bc" data-q="magic" data-b="laserTower" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/laserTower.webp" alt="激光塔" loading="lazy"><em>→</em><img src="media/towers/laserTower_adv.webp" alt="灼炎光塔" loading="lazy"></div><figcaption><b>激光塔</b><span>魔法 · 进阶：灼炎光塔</span></figcaption></figure>
+<figure class="bc" data-q="magic" data-b="arcMissile" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/arcMissile.webp" alt="魔导阵塔" loading="lazy"><em>→</em><img src="media/towers/arcMissile_adv.webp" alt="毁灭阵塔" loading="lazy"></div><figcaption><b>魔导阵塔</b><span>魔法 · 进阶：毁灭阵塔</span></figcaption></figure>
+<figure class="bc" data-q="tower" data-b="watchtower" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/watchtower.webp" alt="瞭望塔" loading="lazy"></div><figcaption><b>瞭望塔</b><span>塔楼</span></figcaption></figure>
+<figure class="bc" data-q="tower" data-b="toxTower" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/toxTower.webp" alt="炼毒塔" loading="lazy"></div><figcaption><b>炼毒塔</b><span>塔楼</span></figcaption></figure>
+<figure class="bc" data-q="tower" data-b="trapFac" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/trapFac.webp" alt="陷阱工厂" loading="lazy"></div><figcaption><b>陷阱工厂</b><span>塔楼</span></figcaption></figure>
+<figure class="bc" data-q="tower" data-b="bloodPool" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/bloodPool.webp" alt="血池" loading="lazy"></div><figcaption><b>血池</b><span>塔楼</span></figcaption></figure>
+<figure class="bc" data-q="tower" data-b="holyFlameTower" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/holyFlameTower.webp" alt="圣焰塔" loading="lazy"></div><figcaption><b>圣焰塔</b><span>塔楼</span></figcaption></figure>
+<figure class="bc" data-q="tower" data-b="ynTesla" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/ynTesla.webp" alt="电能塔" loading="lazy"></div><figcaption><b>电能塔</b><span>塔楼</span></figcaption></figure>
+<figure class="bc" data-q="tower" data-b="toxCannon" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/toxCannon.webp" alt="炼毒炮塔" loading="lazy"></div><figcaption><b>炼毒炮塔</b><span>塔楼</span></figcaption></figure>
+<figure class="bc" data-q="tower" data-b="rocketBattery" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/rocketBattery.webp" alt="火箭炮台" loading="lazy"></div><figcaption><b>火箭炮台</b><span>塔楼 · 进阶：火箭阵地</span></figcaption></figure>
+<figure class="bc" data-q="magic" data-b="fireCircle" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/fireCircle.webp" alt="烈火阵塔" loading="lazy"></div><figcaption><b>烈火阵塔</b><span>魔法</span></figcaption></figure>
+<figure class="bc" data-q="magic" data-b="iceCircle" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/iceCircle.webp" alt="寒冰阵塔" loading="lazy"></div><figcaption><b>寒冰阵塔</b><span>魔法</span></figcaption></figure>
+<figure class="bc" data-q="magic" data-b="thunderCircle" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/thunderCircle.webp" alt="雷电阵塔" loading="lazy"></div><figcaption><b>雷电阵塔</b><span>魔法</span></figcaption></figure>
+<figure class="bc" data-q="magic" data-b="holyCircle" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/holyCircle.webp" alt="光明阵塔" loading="lazy"></div><figcaption><b>光明阵塔</b><span>魔法</span></figcaption></figure>
+<figure class="bc" data-q="magic" data-b="lavaTower" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/lavaTower.webp" alt="熔岩阵塔" loading="lazy"></div><figcaption><b>熔岩阵塔</b><span>魔法</span></figcaption></figure>
+<figure class="bc" data-q="magic" data-b="iceSpikeTower" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/iceSpikeTower.webp" alt="冰刺阵塔" loading="lazy"></div><figcaption><b>冰刺阵塔</b><span>魔法</span></figcaption></figure>
+<figure class="bc" data-q="magic" data-b="mgTower" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/mgTower.webp" alt="魔光阵塔" loading="lazy"></div><figcaption><b>魔光阵塔</b><span>魔法</span></figcaption></figure>
+<figure class="bc" data-q="magic" data-b="sunCircle" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/sunCircle.webp" alt="圣光阵塔" loading="lazy"></div><figcaption><b>圣光阵塔</b><span>魔法</span></figcaption></figure>
+<figure class="bc" data-q="magic" data-b="stormCircle" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/stormCircle.webp" alt="飓风阵塔" loading="lazy"></div><figcaption><b>飓风阵塔</b><span>魔法</span></figcaption></figure>
+<figure class="bc" data-q="util" data-b="warDrum" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/warDrum.webp" alt="战鼓楼" loading="lazy"></div><figcaption><b>战鼓楼</b><span>功能</span></figcaption></figure>
+<figure class="bc" data-q="util" data-b="goldMine" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/goldMine.webp" alt="矿山" loading="lazy"></div><figcaption><b>矿山</b><span>功能</span></figcaption></figure>
+<figure class="bc" data-q="util" data-b="repairTower" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/repairTower.webp" alt="维修塔" loading="lazy"></div><figcaption><b>维修塔</b><span>功能</span></figcaption></figure>
+<figure class="bc" data-q="util" data-b="bcHeater" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/bcHeater.webp" alt="供暖塔" loading="lazy"></div><figcaption><b>供暖塔</b><span>功能</span></figcaption></figure>
+<figure class="bc" data-q="util" data-b="vcLamp" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/vcLamp.webp" alt="长明灯" loading="lazy"></div><figcaption><b>长明灯</b><span>功能</span></figcaption></figure>
+<figure class="bc" data-q="util" data-b="yjPulse" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/yjPulse.webp" alt="电磁脉冲塔" loading="lazy"></div><figcaption><b>电磁脉冲塔</b><span>功能</span></figcaption></figure>
+<figure class="bc" data-q="util" data-b="magCircle" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/magCircle.webp" alt="聚魔法阵" loading="lazy"></div><figcaption><b>聚魔法阵</b><span>功能</span></figcaption></figure>
+<figure class="bc" data-q="util" data-b="repairCenter" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/repairCenter.webp" alt="维修中心" loading="lazy"></div><figcaption><b>维修中心</b><span>功能</span></figcaption></figure>
+<figure class="bc" data-q="util" data-b="ynDevice" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/ynDevice.webp" alt="源能装置" loading="lazy"></div><figcaption><b>源能装置</b><span>功能</span></figcaption></figure>
+<figure class="bc" data-q="util" data-b="m8xShrine" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/m8xShrine.webp" alt="道祖神祠" loading="lazy"></div><figcaption><b>道祖神祠</b><span>功能</span></figcaption></figure>
+<figure class="bc" data-q="util" data-b="radarBase" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/radarBase.webp" alt="雷达基地" loading="lazy"></div><figcaption><b>雷达基地</b><span>功能</span></figcaption></figure>
+<figure class="bc" data-q="util" data-b="sfShrine" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/sfShrine.webp" alt="圣火祭坛" loading="lazy"></div><figcaption><b>圣火祭坛</b><span>功能</span></figcaption></figure>
+<figure class="bc" data-q="util" data-b="buddhaStat" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/buddhaStat.webp" alt="护佑佛像" loading="lazy"></div><figcaption><b>护佑佛像</b><span>功能</span></figcaption></figure>
+<figure class="bc" data-q="trap" data-b="bearTrap" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/bearTrap.webp" alt="捕兽夹" loading="lazy"></div><figcaption><b>捕兽夹</b><span>陷阱</span></figcaption></figure>
+<figure class="bc" data-q="trap" data-b="mine" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/mine.webp" alt="地雷" loading="lazy"></div><figcaption><b>地雷</b><span>陷阱</span></figcaption></figure>
+<figure class="bc" data-q="trap" data-b="fireMine" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/fireMine.webp" alt="燃烧地雷" loading="lazy"></div><figcaption><b>燃烧地雷</b><span>陷阱</span></figcaption></figure>
+<figure class="bc" data-q="trap" data-b="spikes" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/spikes.webp" alt="尖刺" loading="lazy"></div><figcaption><b>尖刺</b><span>陷阱</span></figcaption></figure>
+<figure class="bc" data-q="trap" data-b="glueTrap" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/glueTrap.webp" alt="魔法黏胶" loading="lazy"></div><figcaption><b>魔法黏胶</b><span>陷阱</span></figcaption></figure>
+<figure class="bc" data-q="trap" data-b="drillMine" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/drillMine.webp" alt="钻地地雷" loading="lazy"></div><figcaption><b>钻地地雷</b><span>陷阱</span></figcaption></figure>
+<figure class="bc" data-q="trap" data-b="waterMine" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/waterMine.webp" alt="水雷陷阱" loading="lazy"></div><figcaption><b>水雷陷阱</b><span>陷阱</span></figcaption></figure>
+<figure class="bc" data-q="trap" data-b="floatTrap" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/floatTrap.webp" alt="浮空陷阱" loading="lazy"></div><figcaption><b>浮空陷阱</b><span>陷阱</span></figcaption></figure>
+<figure class="bc" data-q="trap" data-b="quicksand" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/quicksand.webp" alt="流沙陷阱" loading="lazy"></div><figcaption><b>流沙陷阱</b><span>陷阱</span></figcaption></figure>
+<figure class="bc" data-q="trap" data-b="lavaTerr" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/lavaTerr.webp" alt="熔火岩浆" loading="lazy"></div><figcaption><b>熔火岩浆</b><span>陷阱</span></figcaption></figure>
+<figure class="bc" data-q="trap" data-b="shoalTerr" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/shoalTerr.webp" alt="人工浅滩" loading="lazy"></div><figcaption><b>人工浅滩</b><span>陷阱</span></figcaption></figure>
+<figure class="bc" data-q="trap" data-b="xgSpike" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/xgSpike.webp" alt="玄钢地刺" loading="lazy"></div><figcaption><b>玄钢地刺</b><span>陷阱</span></figcaption></figure>
+<figure class="bc" data-q="trap" data-b="wdThorn" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/wdThorn.webp" alt="木龙荆棘" loading="lazy"></div><figcaption><b>木龙荆棘</b><span>陷阱</span></figcaption></figure>
+<figure class="bc" data-q="trap" data-b="drkMine" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/drkMine.webp" alt="夺命水雷" loading="lazy"></div><figcaption><b>夺命水雷</b><span>陷阱</span></figcaption></figure>
+<figure class="bc" data-q="trap" data-b="ycjMa" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/ycjMa.webp" alt="反骑拒马" loading="lazy"></div><figcaption><b>反骑拒马</b><span>陷阱</span></figcaption></figure>
+<figure class="bc" data-q="wall" data-b="wall" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/wall.webp" alt="城墙" loading="lazy"></div><figcaption><b>城墙</b><span>城墙</span></figcaption></figure>
+<figure class="bc" data-q="wall" data-b="gate" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/gate.webp" alt="城门" loading="lazy"></div><figcaption><b>城门</b><span>城墙</span></figcaption></figure>
+<figure class="bc" data-q="wall" data-b="thornWall" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/thornWall.webp" alt="荆棘墙" loading="lazy"></div><figcaption><b>荆棘墙</b><span>城墙</span></figcaption></figure>
+<figure class="bc" data-q="wall" data-b="thornGate" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/thornGate.webp" alt="荆棘城门" loading="lazy"></div><figcaption><b>荆棘城门</b><span>城墙</span></figcaption></figure>
+<figure class="bc" data-q="wall" data-b="holyWall" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/holyWall.webp" alt="神圣墙" loading="lazy"></div><figcaption><b>神圣墙</b><span>城墙 · 进阶：圣佑墙</span></figcaption></figure>
+<figure class="bc" data-q="wall" data-b="holyGate" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/holyGate.webp" alt="神圣城门" loading="lazy"></div><figcaption><b>神圣城门</b><span>城墙</span></figcaption></figure>
+<figure class="bc" data-q="wall" data-b="iceWall" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/iceWall.webp" alt="寒冰墙" loading="lazy"></div><figcaption><b>寒冰墙</b><span>城墙</span></figcaption></figure>
+<figure class="bc" data-q="wall" data-b="iceGate" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/iceGate.webp" alt="寒冰城门" loading="lazy"></div><figcaption><b>寒冰城门</b><span>城墙</span></figcaption></figure>
+<figure class="bc" data-q="wall" data-b="shockWall" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/shockWall.webp" alt="魔法电墙" loading="lazy"></div><figcaption><b>魔法电墙</b><span>城墙</span></figcaption></figure>
+<figure class="bc" data-q="wall" data-b="shockGate" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/shockGate.webp" alt="魔法电门" loading="lazy"></div><figcaption><b>魔法电门</b><span>城墙</span></figcaption></figure>
+<figure class="bc" data-q="wall" data-b="ironWall" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/ironWall.webp" alt="铁血城墙" loading="lazy"></div><figcaption><b>铁血城墙</b><span>城墙 · 进阶：赤血城墙</span></figcaption></figure>
+<figure class="bc" data-q="wall" data-b="ironGate" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/ironGate.webp" alt="铁血城门" loading="lazy"></div><figcaption><b>铁血城门</b><span>城墙</span></figcaption></figure>
+<figure class="bc" data-q="wall" data-b="taoWall" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/taoWall.webp" alt="符墙" loading="lazy"></div><figcaption><b>符墙</b><span>城墙 · 进阶：御箓墙</span></figcaption></figure>
+<figure class="bc" data-q="wall" data-b="taoGate" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/taoGate.webp" alt="符门" loading="lazy"></div><figcaption><b>符门</b><span>城墙</span></figcaption></figure>
+<figure class="bc" data-q="wall" data-b="xgWall" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/xgWall.webp" alt="玄钢城墙" loading="lazy"></div><figcaption><b>玄钢城墙</b><span>城墙</span></figcaption></figure>
+<figure class="bc" data-q="wall" data-b="xgGate" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/xgGate.webp" alt="玄钢城门" loading="lazy"></div><figcaption><b>玄钢城门</b><span>城墙</span></figcaption></figure>
+<figure class="bc" data-q="wall" data-b="obWall" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/obWall.webp" alt="黑曜城墙" loading="lazy"></div><figcaption><b>黑曜城墙</b><span>城墙</span></figcaption></figure>
+<figure class="bc" data-q="wall" data-b="obGate" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/obGate.webp" alt="黑曜城门" loading="lazy"></div><figcaption><b>黑曜城门</b><span>城墙</span></figcaption></figure>
+<figure class="bc" data-q="wall" data-b="immortalWall" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/immortalWall.webp" alt="不朽城墙" loading="lazy"></div><figcaption><b>不朽城墙</b><span>城墙</span></figcaption></figure>
+<figure class="bc" data-q="wall" data-b="immortalGate" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/immortalGate.webp" alt="不朽城门" loading="lazy"></div><figcaption><b>不朽城门</b><span>城墙</span></figcaption></figure>
+<figure class="bc" data-q="wall" data-b="gwWall" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/gwWall.webp" alt="长城城墙" loading="lazy"></div><figcaption><b>长城城墙</b><span>城墙</span></figcaption></figure>
+<figure class="bc" data-q="wall" data-b="gwGate" tabindex="0" role="button"><div class="bc-img"><img src="media/towers/gwGate.webp" alt="长城城门" loading="lazy"></div><figcaption><b>长城城门</b><span>城墙</span></figcaption></figure>
 </div><button class="arr r" aria-label="向右">›</button></div>
 <!-- /gallery:towers -->
 </div></section>
@@ -691,7 +717,7 @@ footer p{margin:4px 0}
     <div class="card"><img src="media/settle.webp" alt="开拓地" loading="lazy"><div><b>开拓地与大地图</b><span>打下来的地归你：盖工坊、民居产出资源，布好城墙和塔楼迎战入侵；大地图上贸易、出征、接悬赏</span></div></div>
     <div class="card"><img src="media/story.webp" alt="剧情" loading="lazy"><div><b>剧情</b><span>第一卷「荒野」二十三章：亚瑟从理想主义的骑士，一步步走成精于算计的联盟主；第二卷连载中</span></div></div>
     <div class="card"><img src="media/modes.webp" alt="难度与模式" loading="lazy"><div><b>模式与难度</b><span>常规二十波、无尽、噩梦、炼狱，娱乐模式另有玩法；噩梦、炼狱里亡灵也抽卡，一局比一局难</span></div></div>
-    <div class="card"><img src="media/gacha.webp" alt="英雄奖池" loading="lazy"><div><b>养成与收集</b><span>科技树、建筑科技、装备打造、锻造、强化、宝石、符文、附魔；勋章、皮肤、兑换码。金币全靠游戏里打，无内购</span></div></div>
+    <div class="card"><img src="media/gacha.webp" alt="英雄奖池" loading="lazy"><div><b>养成与收集</b><span>科技树、建筑科技、装备打造、锻造、强化、宝石、符文、附魔；勋章、皮肤、兑换码。金币靠游戏里打</span></div></div>
   </div>
 </div></section>
 
@@ -702,7 +728,7 @@ footer p{margin:4px 0}
 </div></section>
 
 <footer><div class="wrap">
-  <p class="free">游戏完全免费，抵制倒卖。如果你是花钱从别人那里买到的，请联系作者。</p>
+  <p class="free">游戏免费下载、免费游玩，抵制倒卖。如果你是花钱从别人那里买到的，请联系作者。</p>
   <p>QQ 游戏交流群：1126694396 · 当前版本 v0.14.12.2 稳定版</p>
   <p>存档保存在你自己的浏览器 / 设备里；网页版和电脑版、安卓版的存档互不相通。</p>
   <p><a href="team.html">制作组成员退休感言</a> · <a href="privacy.html">隐私政策 Privacy Policy</a> · <a href="privacy-taptap.html">TapTap 版隐私政策</a></p>
@@ -714,6 +740,41 @@ document.querySelectorAll('.rail-wrap').forEach(w=>{const r=w.querySelector('.ra
 document.querySelectorAll('.tabs').forEach(t=>t.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
   t.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));
   const r=t.nextElementSibling.querySelector('.rail');[...r.children].forEach(c=>c.hidden=!!b.dataset.q&&c.dataset.q!==b.dataset.q);r.scrollLeft=0;}));
+</script>
+<div class="dlg" id="dlg" role="dialog" aria-modal="true"><div class="dlg-box"><button class="dlg-x" aria-label="关闭">×</button><div id="dlgBody"></div></div></div>
+<script>
+(()=>{const D=document.getElementById('dlg'),Bd=document.getElementById('dlgBody'),C={};let cur=null,st=5;
+let BR=true;try{BR=localStorage.getItem('skBrief')!=='0'}catch(e){}
+const get=u=>C[u]||(C[u]=fetch(u).then(r=>{if(!r.ok)throw 0;return r.json()}));
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const open=()=>{D.classList.add('on');document.body.style.overflow='hidden'};
+const close=()=>{D.classList.remove('on');document.body.style.overflow='';cur=null};
+D.addEventListener('click',e=>{if(e.target===D||e.target.closest('.dlg-x'))close()});
+addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+function bar(maxSt,hasBrief){let h='<div class="dlg-bar">';if(maxSt)for(let i=1;i<=maxSt;i++)h+=`<button data-st="${i}" class="${i===st?'on':''}">${i>5?'白金':i+'★'}</button>`;
+  h+='<span class="sp"></span>';if(hasBrief)h+=`<button data-br="1" class="${BR?'on':''}">简略</button><button data-br="0" class="${BR?'':'on'}">详细</button>`;return h+'</div>'}
+function hero(id,d,fig){const mx=Math.max(...d.skills.map(s=>s.pages.length));if(st>mx)st=Math.min(5,mx);const hb=d.skills.some(s=>s.pages.some(p=>p.brief));
+  let h=`<div class="dlg-hd"><img src="media/heroes/${id}.webp" alt=""><div><b>${esc(d.name)}</b><small>${esc(d.title)}</small><small>${fig?esc(fig.querySelector('span').textContent):''}</small></div></div>`+bar(mx,hb);
+  for(const s of d.skills){const p=s.pages[Math.min(st,s.pages.length)-1];
+    h+=`<div class="sk"><div class="sk-h"><b>${esc(s.name)}</b><span>${esc(p.type)}</span>${p.lock?'<em>未解锁</em>':''}</div><div class="sk-t">${BR&&p.brief?p.brief:p.full}</div></div>`}
+  if(!BR&&d.stars.length){h+='<h4>升星</h4>';for(const x of d.stars)h+=`<div class="ev"><b>${x.st>5?'白金':x.st+'★'}</b>：${x.desc}</div>`}
+  return h}
+function bld(id,d,fig){const im=fig?[...fig.querySelectorAll('img')].map(i=>`<img class="px" src="${i.getAttribute('src')}" alt="">`).join(''):'';
+  const hb=!!(d.note&&d.note.brief!==d.note.full)||d.evo.some(g=>g.opts.some(o=>o.brief!==o.full))||!!d.adv;
+  let h=`<div class="dlg-hd">${im}<div><b>${esc(d.name)}</b><small>${fig?esc(fig.querySelector('span').textContent):''}</small></div></div>`+bar(0,hb);
+  if(d.note)h+=`<div class="sk-t">${BR?d.note.brief:d.note.full}</div>`;
+  h+='<h4>属性</h4><div class="sk-t">'+d.stats+'</div>';
+  if(d.evo.length){h+='<h4>进化</h4>';for(const g of d.evo){h+=`<div class="ev-t">${g.tier}（选一）</div>`;for(const o of g.opts)h+=`<div class="ev"><b>${esc(o.name)}</b>：${BR?o.brief:o.full}</div>`}}
+  if(d.adv){h+=`<h4>50 级进阶：${esc(d.adv.name)}</h4><div class="ev">${d.adv.base}</div>`;
+    h+=BR?`<div class="ev"><b>进阶效果</b>：${d.adv.brief}</div>`:d.adv.fx.map(f=>`<div class="ev"><b>${f.n}</b>：${f.d}</div>`).join('')}
+  return h}
+function render(){if(!cur)return;const[k,id,d,fig]=cur;Bd.innerHTML=k==='h'?hero(id,d,fig):bld(id,d,fig);if(fig)D.querySelector('.dlg-box').style.setProperty('--qc',getComputedStyle(fig).getPropertyValue('--qc'))}
+Bd.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.st){st=+b.dataset.st}else if(b.dataset.br){BR=b.dataset.br==='1';try{localStorage.setItem('skBrief',BR?'1':'0')}catch(e){}}render()});
+function show(fig){const k=fig.dataset.h?'h':'b',id=fig.dataset.h||fig.dataset.b;if(k==='h')st=5;
+  Bd.innerHTML='<p class="sk-t">读取中……</p>';open();
+  get(`media/data/${k}/${id}.json`).then(d=>{cur=[k,id,d,fig];render()}).catch(()=>{Bd.innerHTML='<p class="sk-t">读取失败，请稍后再试。</p>'})}
+document.addEventListener('click',e=>{const f=e.target.closest('[data-h],[data-b]');if(f&&!D.contains(f))show(f)});
+document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches&&e.target.matches('[data-h],[data-b]')){e.preventDefault();show(e.target)}});})();
 </script>
 </body>
 </html>

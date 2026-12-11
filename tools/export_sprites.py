@@ -8,17 +8,30 @@ sys.path.insert(0, os.path.join(GAME, 'tools'))
 import pwlib
 from PIL import Image
 
-JS = r"""()=>{
+JS = r"""async()=>{
+// 新版美术（设置「美术资源」= 新版）：建筑新图 + 塔顶武器（朝右下）合成；没有新图的用旧图
+SET.artVer='new';artvApply();
 const CAT={tower:'塔楼',magic:'魔法',util:'功能',trap:'陷阱',wall:'城墙'};
+const T=Object.keys(CFG.buildings).filter(t=>CAT[CFG.buildings[t].cat]);
+const wall=t=>isWallT(t);
+for(const t of T){if(wall(t))artvWall(t,0,5);else if(artvBKeys().has(t))artvBLoad(t);if(ARTV_M.wp&&ARTV_M.wp[t])artvW(t,2)}
+for(let k=0;k<200;k++){let busy=false;for(const t of T){if(wall(t)){if(artvWLKeys().has(t)&&!artvWall(t,0,5))busy=true}else{if(artvBKeys().has(t)&&!ARTV_B.has(t)&&ARTV_BS.get(t)!=='bad')busy=true;if(ARTV_M.wp&&ARTV_M.wp[t]&&!artvW(t,2)&&ARTV_BS.get('w:'+t+2)!=='bad')busy=true}}
+  if(!busy)break;await new Promise(r=>setTimeout(r,100))}
+function comp(b,w,wp,flipW){   // 图像像素（世界 ×2）里合成：建筑底边中点为锚点，武器在锚点 + 位置 ×2
+  if(!b)return null;const bc=b.c,BW=bc.width,BH=bc.height,L=(ARTV_BO.get(b)||[0,0])[0]*2;
+  let x0=-BW/2,y0=-BH,x1=BW/2,y1=0,wx=0,wy=0;
+  if(w){wx=wp[0]*2;wy=wp[1]*2;x0=Math.min(x0,wx);y0=Math.min(y0,wy);x1=Math.max(x1,wx+w.c.width);y1=Math.max(y1,wy+w.c.height)}
+  const c=document.createElement('canvas');c.width=Math.ceil(x1-x0);c.height=Math.ceil(y1-y0);const x=c.getContext('2d');x.imageSmoothingEnabled=false;
+  x.drawImage(bc,Math.round(-BW/2-x0),Math.round(-BH-y0));if(w)x.drawImage(w.c,Math.round(wx-x0),Math.round(wy-y0));return c}
+function url(c,s){if(!c)return null;const d=document.createElement('canvas');d.width=c.width*s;d.height=c.height*s;const x=d.getContext('2d');x.imageSmoothingEnabled=false;x.drawImage(c,0,0,d.width,d.height);return d.toDataURL('image/png')}
 const out=[];
-function url(r,k){if(!r)return null;const c=r.c;if(!c||!c.width)return null;
-  const s=Math.max(1,Math.round(k*(r.k?1/r.k:1)));const w=Math.round(c.width*s),h=Math.round(c.height*s);
-  const d=document.createElement('canvas');d.width=w;d.height=h;const x=d.getContext('2d');x.imageSmoothingEnabled=false;x.drawImage(c,0,0,w,h);return d.toDataURL('image/png');}
-for(const t in CFG.buildings){const b=CFG.buildings[t];if(!CAT[b.cat])continue;
-  const base=b.cat==='wall'&&typeof wkey==='function'&&SPR.wall?SPR.wall[wkey(t,0,5)]:(SPR.bL&&SPR.bL[t]?SPR.bL[t][2]:SPR.b&&SPR.b[t]);
-  const A=CFG.towerAdv&&CFG.towerAdv[t],ar=A&&SPR.tadv&&SPR.tadv[t]?SPR.tadv[t][2]||SPR.tadv[t][0]:null;
-  out.push({id:t,name:b.name,cat:b.cat,catN:CAT[b.cat],img:url(base,4),adv:A?A.name:null,advImg:url(ar,4)});}
-return out;}"""
+for(const t of T){const B=CFG.buildings[t],A=CFG.towerAdv&&CFG.towerAdv[t];let base=null,adv=null,nw=false;
+  if(wall(t)){const r=artvWall(t,0,5);if(r){base=r.c;nw=true}else{const o=SPR.wall[wkey(t,0,5)];base=o&&o.c}}
+  else{const N=ARTV_B.get(t);const F=ARTV_M.wp&&ARTV_M.wp[t]?artvW(t,2):null,wi=F?(ARTV_M.wp[t][2]?0:3):0;   // 3 = 朝右下；投掷的取「待发」
+    if(N&&N[2]){nw=true;base=comp(N[2],F&&F.r[wi],F&&F.p[wi]);if(A){const ta=artvBTa(t,N,2);if(ta)adv=comp(ta,F&&F.r[wi],F&&F.p[wi]);else{const ao=SPR.tadv&&SPR.tadv[t]?SPR.tadv[t][2]:null;adv=ao&&ao.c}}}
+    else{const o=bSpr(t,5);base=o&&o.c;const ao=A&&SPR.tadv&&SPR.tadv[t]?SPR.tadv[t][2]:null;adv=ao&&ao.c}}
+  out.push({id:t,name:B.name,cat:B.cat,catN:CAT[B.cat],nw,img:url(base,2),adv:A?A.name:null,advImg:url(adv,2)})}
+return out}"""
 
 async def main():
     from playwright.async_api import async_playwright
@@ -27,6 +40,7 @@ async def main():
         b = await p.chromium.launch()
         ctx, pg = await pwlib.page(b, 'desk', errs)
         L = await pg.evaluate(JS)
+        print('new art', sum(1 for x in L if x.get('nw')), '/', len(L))
         await b.close()
     od = os.path.join(SITE, 'media', 'towers'); os.makedirs(od, exist_ok=True)
     for f in os.listdir(od): os.remove(os.path.join(od, f))
@@ -38,8 +52,6 @@ async def main():
             im = Image.open(io.BytesIO(base64.b64decode(x[k].split(',', 1)[1]))).convert('RGBA')
             bb = im.getbbox()
             if bb: im = im.crop(bb)
-            f = max(1, min(3, 72 // max(1, im.height)))
-            if f > 1: im = im.resize((im.width * f, im.height * f), Image.NEAREST)
             im.save(os.path.join(od, fn + '.webp'), 'WEBP', lossless=True)
             x[k] = 'media/towers/' + fn + '.webp'
         keep.append(x)

@@ -60,7 +60,7 @@ for (const h of H) counts[h.q] = (counts[h.q] || 0) + 1;
 const qTabs = ['ancient', 'red', 'gold', 'purple', 'blue', 'green', 'white'].filter(q => counts[q]);
 const tabs = `<div class="tabs" role="tablist"><button class="on" data-q="">全部 ${H.length}</button>` +
   qTabs.map(q => `<button data-q="${q}">${esc((C.heroQualities[q] || {}).name)} ${counts[q]}</button>`).join('') + '</div>';
-const cards = H.map(h => `<figure class="hc q-${h.q}" data-q="${h.q}"><img src="media/heroes/${h.id}.webp" alt="${esc(h.name)}" loading="lazy" width="288" height="384"><figcaption><b>${esc(h.name)}</b><i>${esc(h.title)}</i><span>${esc(h.qn)}${h.adv ? ' · 进阶' : ''}${h.role ? ' · ' + esc(h.role) : ''}${h.where ? ' · ' + esc(h.where) : ''}</span></figcaption></figure>`).join('\n');
+const cards = H.map(h => `<figure class="hc q-${h.q}" data-q="${h.q}" data-h="${h.id}" tabindex="0" role="button"><img src="media/heroes/${h.id}.webp" alt="${esc(h.name)}" loading="lazy" width="288" height="384"><figcaption><b>${esc(h.name)}</b><i>${esc(h.title)}</i><span>${esc(h.qn)}${h.adv ? ' · 进阶' : ''}${h.role ? ' · ' + esc(h.role) : ''}${h.where ? ' · ' + esc(h.where) : ''}</span></figcaption></figure>`).join('\n');
 
 const rail = (tabsHtml, items) => tabsHtml + '\n<div class="rail-wrap"><button class="arr l" aria-label="向左">‹</button><div class="rail">\n' + items + '\n</div><button class="arr r" aria-label="向右">›</button></div>';
 const tabRow = (all, list) => `<div class="tabs" role="tablist"><button class="on" data-q="">全部 ${all}</button>` +
@@ -78,7 +78,7 @@ if (fs.existsSync(twf)) {
   const cats = [['tower', '塔楼'], ['magic', '魔法'], ['util', '功能'], ['trap', '陷阱'], ['wall', '城墙']];
   const tc = {}; for (const t of T) tc[t.cat] = (tc[t.cat] || 0) + 1;
   T.sort((a, b) => (b.advImg ? 1 : 0) - (a.advImg ? 1 : 0) || cats.findIndex(c => c[0] === a.cat) - cats.findIndex(c => c[0] === b.cat));
-  const items = T.map(t => `<figure class="bc" data-q="${t.cat}"><div class="bc-img"><img src="${t.img}" alt="${esc(t.name)}" loading="lazy">${t.advImg ? `<em>→</em><img src="${t.advImg}" alt="${esc(t.adv)}" loading="lazy">` : ''}</div><figcaption><b>${esc(t.name)}</b><span>${esc(t.catN)}${t.adv ? ' · 进阶：' + esc(t.adv) : ''}</span></figcaption></figure>`).join('\n');
+  const items = T.map(t => `<figure class="bc" data-q="${t.cat}" data-b="${t.id}" tabindex="0" role="button"><div class="bc-img"><img src="${t.img}" alt="${esc(t.name)}" loading="lazy">${t.advImg ? `<em>→</em><img src="${t.advImg}" alt="${esc(t.adv)}" loading="lazy">` : ''}</div><figcaption><b>${esc(t.name)}</b><span>${esc(t.catN)}${t.adv ? ' · 进阶：' + esc(t.adv) : ''}</span></figcaption></figure>`).join('\n');
   html = writeBetween(html, 'towers', rail(tabRow(T.length, cats.filter(c => tc[c[0]]).map(c => [c[0], c[1], tc[c[0]]])), items));
   out.towers = T.length;
 }
