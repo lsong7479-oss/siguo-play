@@ -1,11 +1,11 @@
 {
  "ch": "test",
- "ver": "0.14.12.2",
- "code": 386,
- "size": 33159574,
- "sha256": "224188c1da5d8362fc074361aade9341bdddcc58a6cb0cdba56d40cc8362cfd2",
+ "ver": "0.14.12.2a",
+ "code": 387,
+ "size": 33233885,
+ "sha256": "acf7b3d114083226fb867b1f5640d841928668a8b4e10850db972fecd7d2c355",
  "minLoader": 1,
- "sig": "osEf1wIa3M9LD1kSPhdHy5JouO70wQvOUCyFYCyat8bif8M9biSQ0E5XR2LQbAFkrbaAQh4yarjuPybjX0ir7g==",
- "note": "王牌塔楼第二批 8 种；卡包改为先看牌再付钱、按卡定价，调整 14 张卡；兵种、精英、建筑、城墙新版美术（设置→声音与画面→美术资源）；骑兵改为跑打；精铸 100 级去重；气球类载具不再手持火枪",
- "at": "2026-12-11 19:32 UTC"
+ "sig": "bksV3u24iY8714Z162s6xlDQzhrBqlhKXtP9G1pJi3KA4/pjqHOc6Q+m6XtsuMcs+IwNR/pKm0L51HsJWiJeZA==",
+ "note": "兵种、精英新版小人照旧拿武器；城门换新版美术；宝石商人可一键购买；英灵碑新刻一代",
+ "at": "2026-12-11 20:26 UTC"
 }
