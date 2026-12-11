@@ -1,11 +1,11 @@
 {
  "ch": "test",
  "ver": "0.14.12",
- "code": 374,
- "size": 30234518,
- "sha256": "b9c451e087a74060e4f46014fc5064aaf184c7aec74cb99a0a239408cc35cd7e",
+ "code": 376,
+ "size": 30236910,
+ "sha256": "5bc9f056beabc5024234615a613b084eab7f6e0767cad812d9304f0f1d5031fc",
  "minLoader": 1,
- "sig": "FBrNNqbyrvDrDOG+wpjkN/ILAeCA3lwI/VOrxX38r8qxyj6t1gxgTsf/MqNYVq+J1FE6YTB9LLmtb4i/m3GdPw==",
- "note": "新英雄 12 位；新塔楼、陷阱、地形、城墙、圣火军营等新建筑；黑幕改为地图外 8 格场外带；三阶科技王牌编制；亡灵同屏软上限；四阶以上塔楼加强；家族兵种全部换上专属形象；黄虎改为隐藏英雄",
- "at": "2026-12-10 23:41 UTC"
+ "sig": "PjKL3M5OpcMyY13+R3aB41RmH2IfS4cJUCqn10L48q8WZ+vCEC7O4rl2toLIPrZ5zf8rkE0dOKWLDLaagvDuPg==",
+ "note": "新英雄 12 位；新塔楼、陷阱、地形、城墙、圣火军营等新建筑；黑幕改为地图外 8 格场外带；三阶科技王牌编制；亡灵同屏软上限；四阶以上塔楼加强、王牌塔楼平衡；限伤与治疗抵消规则统一；家族兵种全部换上专属形象；黄虎改为隐藏英雄",
+ "at": "2026-12-11 00:27 UTC"
 }
