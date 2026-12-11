@@ -1,11 +1,11 @@
 {
  "ch": "test",
- "ver": "0.14.12.2a",
- "code": 387,
- "size": 33233885,
- "sha256": "acf7b3d114083226fb867b1f5640d841928668a8b4e10850db972fecd7d2c355",
+ "ver": "0.14.12.3",
+ "code": 389,
+ "size": 33552010,
+ "sha256": "d349ca83489e577b4a60bf7cb4984fc86b14ff18f7b8dc59e6ac493fb9d1ee1e",
  "minLoader": 1,
- "sig": "bksV3u24iY8714Z162s6xlDQzhrBqlhKXtP9G1pJi3KA4/pjqHOc6Q+m6XtsuMcs+IwNR/pKm0L51HsJWiJeZA==",
- "note": "兵种、精英新版小人照旧拿武器；城门换新版美术；宝石商人可一键购买；英灵碑新刻一代",
- "at": "2026-12-11 20:26 UTC"
+ "sig": "kj1dBF5SioeoBab1bFMX7W1RsUk0tXk+HEIfkVPTwwJ797NtYUkCFlkUzAjinh+90B+0En+BI//Q0QIS/Qjjhw==",
+ "note": "新版美术：塔楼皮肤换新图；兵种、精英照旧拿武器，武器柄对齐到手上；城门换新图；火箭匣改成整体倾斜；宝石商人可一键购买；兵营皮肤士兵换色修正；英灵碑新刻一代",
+ "at": "2026-12-11 22:03 UTC"
 }
