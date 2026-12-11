@@ -62,10 +62,62 @@ const tabs = `<div class="tabs" role="tablist"><button class="on" data-q="">全�
   qTabs.map(q => `<button data-q="${q}">${esc((C.heroQualities[q] || {}).name)} ${counts[q]}</button>`).join('') + '</div>';
 const cards = H.map(h => `<figure class="hc q-${h.q}" data-q="${h.q}"><img src="media/heroes/${h.id}.webp" alt="${esc(h.name)}" loading="lazy" width="288" height="384"><figcaption><b>${esc(h.name)}</b><i>${esc(h.title)}</i><span>${esc(h.qn)}${h.adv ? ' · 进阶' : ''}${h.role ? ' · ' + esc(h.role) : ''}${h.where ? ' · ' + esc(h.where) : ''}</span></figcaption></figure>`).join('\n');
 
+const rail = (tabsHtml, items) => tabsHtml + '\n<div class="rail-wrap"><button class="arr l" aria-label="向左">‹</button><div class="rail">\n' + items + '\n</div><button class="arr r" aria-label="向右">›</button></div>';
+const tabRow = (all, list) => `<div class="tabs" role="tablist"><button class="on" data-q="">全部 ${all}</button>` +
+  list.map(([q, n, c]) => `<button data-q="${q}">${esc(n)} ${c}</button>`).join('') + '</div>';
+
 const idx = path.join(SITE, 'index.html');
 let html = fs.readFileSync(idx, 'utf8');
-html = writeBetween(html, 'heroes', tabs + '\n<div class="rail-wrap"><button class="arr l" aria-label="向左">‹</button><div class="rail" id="heroRail">\n' + cards + '\n</div><button class="arr r" aria-label="向右">›</button></div>');
+html = writeBetween(html, 'heroes', rail(tabs, cards));
+const out = { heroes: H.length };
+
+// 建筑：tools/export_sprites.py 导出的 media/towers/list.json
+const twf = path.join(SITE, 'media', 'towers', 'list.json');
+if (fs.existsSync(twf)) {
+  const T = JSON.parse(fs.readFileSync(twf, 'utf8'));
+  const cats = [['tower', '塔楼'], ['magic', '魔法'], ['util', '功能'], ['trap', '陷阱'], ['wall', '城墙']];
+  const tc = {}; for (const t of T) tc[t.cat] = (tc[t.cat] || 0) + 1;
+  T.sort((a, b) => (b.advImg ? 1 : 0) - (a.advImg ? 1 : 0) || cats.findIndex(c => c[0] === a.cat) - cats.findIndex(c => c[0] === b.cat));
+  const items = T.map(t => `<figure class="bc" data-q="${t.cat}"><div class="bc-img"><img src="${t.img}" alt="${esc(t.name)}" loading="lazy">${t.advImg ? `<em>→</em><img src="${t.advImg}" alt="${esc(t.adv)}" loading="lazy">` : ''}</div><figcaption><b>${esc(t.name)}</b><span>${esc(t.catN)}${t.adv ? ' · 进阶：' + esc(t.adv) : ''}</span></figcaption></figure>`).join('\n');
+  html = writeBetween(html, 'towers', rail(tabRow(T.length, cats.filter(c => tc[c[0]]).map(c => [c[0], c[1], tc[c[0]]])), items));
+  out.towers = T.length;
+}
+
+// 地图：tools/export_maps.py 导出的 media/maps/list.json
+const mpf = path.join(SITE, 'media', 'maps', 'list.json');
+if (fs.existsSync(mpf)) {
+  const P = JSON.parse(fs.readFileSync(mpf, 'utf8'));
+  let n = 0; const items = [];
+  for (const p of P) for (const m of p.maps) {
+    if (!m.img) continue; n++;
+    items.push(`<figure class="mc" data-q="t${p.tier}"><img src="${m.img}" alt="${esc(m.name)}" loading="lazy" width="1280" height="720"><figcaption><b>${esc(m.name)}</b><span>${esc(p.page)}</span><i>${esc(m.desc)}</i></figcaption></figure>`);
+  }
+  html = writeBetween(html, 'maps', rail(tabRow(n, P.filter(p => p.maps.some(m => m.img)).map(p => ['t' + p.tier, p.page.replace('地区', ''), p.maps.filter(m => m.img).length])), items.join('\n')));
+  out.maps = n;
+}
+
+// 卡牌：直接读数据表
+{
+  const Q = C.cardQ, packs = (C.cardPack && C.cardPack.packs) || {};
+  const pct = v => (Math.round(v * 1000) / 10) + '%';
+  const fmt = (c) => (c.desc || '').replace(/\{(\w+)(%?)\}/g, (_, k, p) => {
+    const qv = c.qv && c.qv[k], v = c.eff ? c.eff[k] : undefined;
+    const f = x => p ? pct(x) : String(Math.round(x * 100) / 100);
+    if (c.q === 'all' && qv) return f(qv[0]) + '～' + f(qv[qv.length - 1]);
+    return typeof v === 'number' ? f(v) : '…';
+  }).replace(/，?现在(每波)? ?\+…/g, '').replace(/立即获得 … 铜币/g, '立即获得一笔铜币');
+  const L = C.cards.filter(c => c.desc && Q[c.q] || c.q === 'all');
+  const qn = q => q === 'all' ? '随品质' : (Q[q] || {}).name || q;
+  const qc = q => q === 'all' ? '#c8c2b4' : (Q[q] || {}).color || '#888';
+  const cnt = {}; for (const c of L) cnt[c.q] = (cnt[c.q] || 0) + 1;
+  const ord = ['myth', 'abyss', 'saint', 'legend', 'epic', 'all', 'curse'];
+  L.sort((a, b) => (ord.indexOf(a.q) + 99) % 99 - (ord.indexOf(b.q) + 99) % 99);
+  const items = L.map(c => `<figure class="cc" data-q="${c.q}" style="--qc:${qc(c.q)}"><figcaption><b>${esc(c.name)}</b><span>${esc(qn(c.q))}${c.pk && packs[c.pk] ? ' · ' + esc(packs[c.pk].name) : ''}</span><p>${esc(fmt(c))}</p></figcaption></figure>`).join('\n');
+  html = writeBetween(html, 'cards', rail(tabRow(L.length, ord.filter(q => cnt[q] >= 5).map(q => [q, qn(q), cnt[q]])), items));
+  out.cards = L.length;
+}
 fs.writeFileSync(idx, html);
+console.log(JSON.stringify(out));
 
 const sz = fs.readdirSync(outDir).reduce((s, f) => s + fs.statSync(path.join(outDir, f)).size, 0);
 console.log(`heroes ${H.length}（隐藏英雄已排除），立绘 ${(sz / 1024 / 1024).toFixed(1)}MB`, JSON.stringify(counts));

@@ -56,7 +56,7 @@ video{width:100%;display:block;background:#000;box-shadow:0 0 0 2px var(--line),
 .tabs button{font:inherit;font-size:14px;padding:5px 14px;color:var(--ash);background:var(--panel);border:0;box-shadow:inset 0 0 0 1px var(--line);cursor:pointer}
 .tabs button.on{color:#24160a;background:var(--gold);box-shadow:none;font-weight:700}
 .rail-wrap{position:relative}
-.rail{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:4px 2px 14px;scrollbar-width:thin;scrollbar-color:var(--line) transparent;overscroll-behavior-x:contain}
+.rail{display:flex;align-items:flex-start;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:4px 2px 14px;scrollbar-width:thin;scrollbar-color:var(--line) transparent;overscroll-behavior-x:contain}
 .hc{flex:0 0 168px;margin:0;scroll-snap-align:start;background:radial-gradient(ellipse at 50% 70%,var(--qc,#3a2e3e) -60%,var(--panel) 70%);box-shadow:inset 0 0 0 1px var(--line),inset 0 -3px 0 var(--qc,#555)}
 .hc img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:contain}
 .hc figcaption{padding:6px 10px 10px;line-height:1.35}
@@ -64,10 +64,27 @@ video{width:100%;display:block;background:#000;box-shadow:0 0 0 2px var(--line),
 .hc i{display:block;font-style:normal;font-size:13px;color:var(--bone);opacity:.85;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .hc span{display:block;font-size:12px;color:var(--ash);margin-top:2px}
 .hc[hidden]{display:none}
+.bc{flex:0 0 200px;margin:0;scroll-snap-align:start;background:var(--panel);box-shadow:inset 0 0 0 1px var(--line)}
+.bc-img{height:168px;display:flex;align-items:flex-end;justify-content:center;gap:10px;padding:12px;background:radial-gradient(ellipse at 50% 90%,#3a2e22 0%,transparent 70%)}
+.bc-img img{image-rendering:pixelated;height:auto;width:auto;max-height:144px}
+.bc-img em{font-style:normal;color:var(--gold2);font-size:16px;align-self:center}
+.bc figcaption,.mc figcaption,.cc figcaption{padding:8px 12px 12px;line-height:1.4}
+.bc b,.mc b{display:block;font-size:16px;color:var(--gold)}
+.bc span,.mc span{display:block;font-size:12px;color:var(--ash)}
+.mc{flex:0 0 min(440px,82vw);margin:0;scroll-snap-align:start;background:var(--panel);box-shadow:inset 0 0 0 1px var(--line)}
+.mc img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;image-rendering:pixelated}
+.mc i{display:block;font-style:normal;font-size:13px;color:var(--bone);opacity:.85;margin-top:4px}
+.cc{flex:0 0 210px;margin:0;scroll-snap-align:start;background:linear-gradient(180deg,#261d2a,var(--panel));box-shadow:inset 0 0 0 1px var(--line),inset 0 3px 0 var(--qc)}
+.cc figcaption{padding:14px 14px 16px;min-height:170px}
+.cc b{display:block;font-size:17px;color:var(--qc);font-family:"Noto Serif SC",serif}
+.cc span{display:block;font-size:12px;color:var(--ash);margin:2px 0 8px}
+.cc p{margin:0;font-size:13px;color:var(--bone);opacity:.9;line-height:1.55}
+.rail>[hidden]{display:none}
 .q-white{--qc:#d8d2c4}.q-green{--qc:#8fbf5a}.q-blue{--qc:#6aa0d0}.q-purple{--qc:#b07ad8}.q-gold{--qc:#f3c64a}.q-red{--qc:#e0533f}.q-ancient{--qc:#3fd8c8}
 .arr{position:absolute;top:40%;z-index:2;width:40px;height:56px;border:0;font-size:32px;line-height:1;color:var(--bone);background:rgba(18,13,20,.82);box-shadow:inset 0 0 0 1px var(--line);cursor:pointer}
 .arr.l{left:-6px}.arr.r{right:-6px}
 @media (hover:none){.arr{display:none}}
+@media (min-width:1200px){.arr.l{left:-52px}.arr.r{right:-52px}}
 @media (max-width:460px){.hc{flex-basis:140px}}
 footer{padding:36px 0 48px;border-top:1px solid #2a2028;color:var(--ash);font-size:14px}
 footer p{margin:4px 0}
@@ -103,7 +120,7 @@ footer p{margin:4px 0}
   <p class="lead">从白色到上古，七种品质。每位英雄三个技能，可以亲自操控，也能交给 AI；升星、突破、进阶，部分英雄进阶后技能整套换新。左右滑动查看。</p>
 <!-- gallery:heroes -->
 <div class="tabs" role="tablist"><button class="on" data-q="">全部 137</button><button data-q="ancient">上古 4</button><button data-q="red">红 14</button><button data-q="gold">金 37</button><button data-q="purple">紫 38</button><button data-q="blue">蓝 31</button><button data-q="green">绿 9</button><button data-q="white">白 4</button></div>
-<div class="rail-wrap"><button class="arr l" aria-label="向左">‹</button><div class="rail" id="heroRail">
+<div class="rail-wrap"><button class="arr l" aria-label="向左">‹</button><div class="rail">
 <figure class="hc q-ancient" data-q="ancient"><img src="media/heroes/xina.webp" alt="希娜" loading="lazy" width="288" height="384"><figcaption><b>希娜</b><i>自然龙神</i><span>上古 · 辅助 · 龙神遗迹</span></figcaption></figure>
 <figure class="hc q-ancient" data-q="ancient"><img src="media/heroes/zhugexian.webp" alt="诸葛闲" loading="lazy" width="288" height="384"><figcaption><b>诸葛闲</b><i>闲云军师</i><span>上古 · 统御 · 朱雀王城</span></figcaption></figure>
 <figure class="hc q-ancient" data-q="ancient"><img src="media/heroes/chyao.webp" alt="赤曜" loading="lazy" width="288" height="384"><figcaption><b>赤曜</b><i>赤色皇帝</i><span>上古 · 统御 · 赤曜帝城</span></figcaption></figure>
@@ -245,6 +262,423 @@ footer p{margin:4px 0}
 <!-- /gallery:heroes -->
 </div></section>
 
+<section id="towers"><div class="wrap">
+  <h2>塔楼与建筑</h2>
+  <p class="lead">塔楼、魔法阵塔、功能建筑、陷阱、城墙，每种都能升级、选进化路线；塔楼练到 50 级可以进阶，换一副外形和一套新效果（左为基础形态，右为进阶形态）。</p>
+<!-- gallery:towers -->
+<div class="tabs" role="tablist"><button class="on" data-q="">全部 87</button><button data-q="tower">塔楼 21</button><button data-q="magic">魔法 16</button><button data-q="util">功能 13</button><button data-q="trap">陷阱 15</button><button data-q="wall">城墙 22</button></div>
+<div class="rail-wrap"><button class="arr l" aria-label="向左">‹</button><div class="rail">
+<figure class="bc" data-q="tower"><div class="bc-img"><img src="media/towers/arrowTower.webp" alt="箭塔" loading="lazy"><em>→</em><img src="media/towers/arrowTower_adv.webp" alt="联合箭塔" loading="lazy"></div><figcaption><b>箭塔</b><span>塔楼 · 进阶：联合箭塔</span></figcaption></figure>
+<figure class="bc" data-q="tower"><div class="bc-img"><img src="media/towers/ballista.webp" alt="弩炮塔" loading="lazy"><em>→</em><img src="media/towers/ballista_adv.webp" alt="铁血弩炮" loading="lazy"></div><figcaption><b>弩炮塔</b><span>塔楼 · 进阶：铁血弩炮</span></figcaption></figure>
+<figure class="bc" data-q="tower"><div class="bc-img"><img src="media/towers/catapult.webp" alt="投石塔" loading="lazy"><em>→</em><img src="media/towers/catapult_adv.webp" alt="机簧投石" loading="lazy"></div><figcaption><b>投石塔</b><span>塔楼 · 进阶：机簧投石</span></figcaption></figure>
+<figure class="bc" data-q="tower"><div class="bc-img"><img src="media/towers/cannon.webp" alt="火炮塔" loading="lazy"><em>→</em><img src="media/towers/cannon_adv.webp" alt="要塞火炮" loading="lazy"></div><figcaption><b>火炮塔</b><span>塔楼 · 进阶：要塞火炮</span></figcaption></figure>
+<figure class="bc" data-q="tower"><div class="bc-img"><img src="media/towers/flameTower.webp" alt="喷火塔" loading="lazy"><em>→</em><img src="media/towers/flameTower_adv.webp" alt="蒸汽火塔" loading="lazy"></div><figcaption><b>喷火塔</b><span>塔楼 · 进阶：蒸汽火塔</span></figcaption></figure>
+<figure class="bc" data-q="tower"><div class="bc-img"><img src="media/towers/musketTower.webp" alt="火枪塔" loading="lazy"><em>→</em><img src="media/towers/musketTower_adv.webp" alt="联发火枪" loading="lazy"></div><figcaption><b>火枪塔</b><span>塔楼 · 进阶：联发火枪</span></figcaption></figure>
+<figure class="bc" data-q="tower"><div class="bc-img"><img src="media/towers/rapidTower.webp" alt="速射炮塔" loading="lazy"><em>→</em><img src="media/towers/rapidTower_adv.webp" alt="转轮炮塔" loading="lazy"></div><figcaption><b>速射炮塔</b><span>塔楼 · 进阶：转轮炮塔</span></figcaption></figure>
+<figure class="bc" data-q="tower"><div class="bc-img"><img src="media/towers/nailTower.webp" alt="钉刺塔" loading="lazy"><em>→</em><img src="media/towers/nailTower_adv.webp" alt="合金刺塔" loading="lazy"></div><figcaption><b>钉刺塔</b><span>塔楼 · 进阶：合金刺塔</span></figcaption></figure>
+<figure class="bc" data-q="tower"><div class="bc-img"><img src="media/towers/rapidArrow.webp" alt="速射箭塔" loading="lazy"><em>→</em><img src="media/towers/rapidArrow_adv.webp" alt="转轮箭塔" loading="lazy"></div><figcaption><b>速射箭塔</b><span>塔楼 · 进阶：转轮箭塔</span></figcaption></figure>
+<figure class="bc" data-q="tower"><div class="bc-img"><img src="media/towers/heavyBallista.webp" alt="重弩炮塔" loading="lazy"><em>→</em><img src="media/towers/heavyBallista_adv.webp" alt="蒸汽弩炮" loading="lazy"></div><figcaption><b>重弩炮塔</b><span>塔楼 · 进阶：蒸汽弩炮</span></figcaption></figure>
+<figure class="bc" data-q="tower"><div class="bc-img"><img src="media/towers/heavyCatapult.webp" alt="重型投石" loading="lazy"><em>→</em><img src="media/towers/heavyCatapult_adv.webp" alt="蒸汽投石" loading="lazy"></div><figcaption><b>重型投石</b><span>塔楼 · 进阶：蒸汽投石</span></figcaption></figure>
+<figure class="bc" data-q="tower"><div class="bc-img"><img src="media/towers/aaGun.webp" alt="防空火炮" loading="lazy"><em>→</em><img src="media/towers/aaGun_adv.webp" alt="防空重炮" loading="lazy"></div><figcaption><b>防空火炮</b><span>塔楼 · 进阶：防空重炮</span></figcaption></figure>
+<figure class="bc" data-q="tower"><div class="bc-img"><img src="media/towers/harpoonTower.webp" alt="鱼叉炮塔" loading="lazy"><em>→</em><img src="media/towers/harpoonTower_adv.webp" alt="海神炮台" loading="lazy"></div><figcaption><b>鱼叉炮塔</b><span>塔楼 · 进阶：海神炮台</span></figcaption></figure>
+<figure class="bc" data-q="tower"><div class="bc-img"><img src="media/towers/rocketBattery.webp" alt="火箭炮台" loading="lazy"><em>→</em><img src="media/towers/rocketBattery_adv.webp" alt="火箭阵地" loading="lazy"></div><figcaption><b>火箭炮台</b><span>塔楼 · 进阶：火箭阵地</span></figcaption></figure>
+<figure class="bc" data-q="magic"><div class="bc-img"><img src="media/towers/iceTower.webp" alt="冰球塔" loading="lazy"><em>→</em><img src="media/towers/iceTower_adv.webp" alt="冰域塔" loading="lazy"></div><figcaption><b>冰球塔</b><span>魔法 · 进阶：冰域塔</span></figcaption></figure>
+<figure class="bc" data-q="magic"><div class="bc-img"><img src="media/towers/fireTower.webp" alt="火球塔" loading="lazy"><em>→</em><img src="media/towers/fireTower_adv.webp" alt="熔火塔" loading="lazy"></div><figcaption><b>火球塔</b><span>魔法 · 进阶：熔火塔</span></figcaption></figure>
+<figure class="bc" data-q="magic"><div class="bc-img"><img src="media/towers/earthTower.webp" alt="土刺塔" loading="lazy"><em>→</em><img src="media/towers/earthTower_adv.webp" alt="大地塔" loading="lazy"></div><figcaption><b>土刺塔</b><span>魔法 · 进阶：大地塔</span></figcaption></figure>
+<figure class="bc" data-q="magic"><div class="bc-img"><img src="media/towers/windTower.webp" alt="旋风塔" loading="lazy"><em>→</em><img src="media/towers/windTower_adv.webp" alt="裂风塔" loading="lazy"></div><figcaption><b>旋风塔</b><span>魔法 · 进阶：裂风塔</span></figcaption></figure>
+<figure class="bc" data-q="magic"><div class="bc-img"><img src="media/towers/lightningTower.webp" alt="雷电塔" loading="lazy"><em>→</em><img src="media/towers/lightningTower_adv.webp" alt="圣光雷塔" loading="lazy"></div><figcaption><b>雷电塔</b><span>魔法 · 进阶：圣光雷塔</span></figcaption></figure>
+<figure class="bc" data-q="magic"><div class="bc-img"><img src="media/towers/laserTower.webp" alt="激光塔" loading="lazy"><em>→</em><img src="media/towers/laserTower_adv.webp" alt="灼炎光塔" loading="lazy"></div><figcaption><b>激光塔</b><span>魔法 · 进阶：灼炎光塔</span></figcaption></figure>
+<figure class="bc" data-q="magic"><div class="bc-img"><img src="media/towers/arcMissile.webp" alt="魔导阵塔" loading="lazy"><em>→</em><img src="media/towers/arcMissile_adv.webp" alt="毁灭阵塔" loading="lazy"></div><figcaption><b>魔导阵塔</b><span>魔法 · 进阶：毁灭阵塔</span></figcaption></figure>
+<figure class="bc" data-q="tower"><div class="bc-img"><img src="media/towers/watchtower.webp" alt="瞭望塔" loading="lazy"></div><figcaption><b>瞭望塔</b><span>塔楼</span></figcaption></figure>
+<figure class="bc" data-q="tower"><div class="bc-img"><img src="media/towers/toxTower.webp" alt="炼毒塔" loading="lazy"></div><figcaption><b>炼毒塔</b><span>塔楼</span></figcaption></figure>
+<figure class="bc" data-q="tower"><div class="bc-img"><img src="media/towers/trapFac.webp" alt="陷阱工厂" loading="lazy"></div><figcaption><b>陷阱工厂</b><span>塔楼</span></figcaption></figure>
+<figure class="bc" data-q="tower"><div class="bc-img"><img src="media/towers/bloodPool.webp" alt="血池" loading="lazy"></div><figcaption><b>血池</b><span>塔楼</span></figcaption></figure>
+<figure class="bc" data-q="tower"><div class="bc-img"><img src="media/towers/holyFlameTower.webp" alt="圣焰塔" loading="lazy"></div><figcaption><b>圣焰塔</b><span>塔楼</span></figcaption></figure>
+<figure class="bc" data-q="tower"><div class="bc-img"><img src="media/towers/ynTesla.webp" alt="电能塔" loading="lazy"></div><figcaption><b>电能塔</b><span>塔楼</span></figcaption></figure>
+<figure class="bc" data-q="tower"><div class="bc-img"><img src="media/towers/toxCannon.webp" alt="炼毒炮塔" loading="lazy"></div><figcaption><b>炼毒炮塔</b><span>塔楼</span></figcaption></figure>
+<figure class="bc" data-q="magic"><div class="bc-img"><img src="media/towers/fireCircle.webp" alt="烈火阵塔" loading="lazy"></div><figcaption><b>烈火阵塔</b><span>魔法</span></figcaption></figure>
+<figure class="bc" data-q="magic"><div class="bc-img"><img src="media/towers/iceCircle.webp" alt="寒冰阵塔" loading="lazy"></div><figcaption><b>寒冰阵塔</b><span>魔法</span></figcaption></figure>
+<figure class="bc" data-q="magic"><div class="bc-img"><img src="media/towers/thunderCircle.webp" alt="雷电阵塔" loading="lazy"></div><figcaption><b>雷电阵塔</b><span>魔法</span></figcaption></figure>
+<figure class="bc" data-q="magic"><div class="bc-img"><img src="media/towers/holyCircle.webp" alt="光明阵塔" loading="lazy"></div><figcaption><b>光明阵塔</b><span>魔法</span></figcaption></figure>
+<figure class="bc" data-q="magic"><div class="bc-img"><img src="media/towers/lavaTower.webp" alt="熔岩阵塔" loading="lazy"></div><figcaption><b>熔岩阵塔</b><span>魔法</span></figcaption></figure>
+<figure class="bc" data-q="magic"><div class="bc-img"><img src="media/towers/iceSpikeTower.webp" alt="冰刺阵塔" loading="lazy"></div><figcaption><b>冰刺阵塔</b><span>魔法</span></figcaption></figure>
+<figure class="bc" data-q="magic"><div class="bc-img"><img src="media/towers/mgTower.webp" alt="魔光阵塔" loading="lazy"></div><figcaption><b>魔光阵塔</b><span>魔法</span></figcaption></figure>
+<figure class="bc" data-q="magic"><div class="bc-img"><img src="media/towers/sunCircle.webp" alt="圣光阵塔" loading="lazy"></div><figcaption><b>圣光阵塔</b><span>魔法</span></figcaption></figure>
+<figure class="bc" data-q="magic"><div class="bc-img"><img src="media/towers/stormCircle.webp" alt="飓风阵塔" loading="lazy"></div><figcaption><b>飓风阵塔</b><span>魔法</span></figcaption></figure>
+<figure class="bc" data-q="util"><div class="bc-img"><img src="media/towers/warDrum.webp" alt="战鼓楼" loading="lazy"></div><figcaption><b>战鼓楼</b><span>功能</span></figcaption></figure>
+<figure class="bc" data-q="util"><div class="bc-img"><img src="media/towers/goldMine.webp" alt="矿山" loading="lazy"></div><figcaption><b>矿山</b><span>功能</span></figcaption></figure>
+<figure class="bc" data-q="util"><div class="bc-img"><img src="media/towers/repairTower.webp" alt="维修塔" loading="lazy"></div><figcaption><b>维修塔</b><span>功能</span></figcaption></figure>
+<figure class="bc" data-q="util"><div class="bc-img"><img src="media/towers/bcHeater.webp" alt="供暖塔" loading="lazy"></div><figcaption><b>供暖塔</b><span>功能</span></figcaption></figure>
+<figure class="bc" data-q="util"><div class="bc-img"><img src="media/towers/vcLamp.webp" alt="长明灯" loading="lazy"></div><figcaption><b>长明灯</b><span>功能</span></figcaption></figure>
+<figure class="bc" data-q="util"><div class="bc-img"><img src="media/towers/yjPulse.webp" alt="电磁脉冲塔" loading="lazy"></div><figcaption><b>电磁脉冲塔</b><span>功能</span></figcaption></figure>
+<figure class="bc" data-q="util"><div class="bc-img"><img src="media/towers/magCircle.webp" alt="聚魔法阵" loading="lazy"></div><figcaption><b>聚魔法阵</b><span>功能</span></figcaption></figure>
+<figure class="bc" data-q="util"><div class="bc-img"><img src="media/towers/repairCenter.webp" alt="维修中心" loading="lazy"></div><figcaption><b>维修中心</b><span>功能</span></figcaption></figure>
+<figure class="bc" data-q="util"><div class="bc-img"><img src="media/towers/ynDevice.webp" alt="源能装置" loading="lazy"></div><figcaption><b>源能装置</b><span>功能</span></figcaption></figure>
+<figure class="bc" data-q="util"><div class="bc-img"><img src="media/towers/m8xShrine.webp" alt="道祖神祠" loading="lazy"></div><figcaption><b>道祖神祠</b><span>功能</span></figcaption></figure>
+<figure class="bc" data-q="util"><div class="bc-img"><img src="media/towers/radarBase.webp" alt="雷达基地" loading="lazy"></div><figcaption><b>雷达基地</b><span>功能</span></figcaption></figure>
+<figure class="bc" data-q="util"><div class="bc-img"><img src="media/towers/sfShrine.webp" alt="圣火祭坛" loading="lazy"></div><figcaption><b>圣火祭坛</b><span>功能</span></figcaption></figure>
+<figure class="bc" data-q="util"><div class="bc-img"><img src="media/towers/buddhaStat.webp" alt="护佑佛像" loading="lazy"></div><figcaption><b>护佑佛像</b><span>功能</span></figcaption></figure>
+<figure class="bc" data-q="trap"><div class="bc-img"><img src="media/towers/bearTrap.webp" alt="捕兽夹" loading="lazy"></div><figcaption><b>捕兽夹</b><span>陷阱</span></figcaption></figure>
+<figure class="bc" data-q="trap"><div class="bc-img"><img src="media/towers/mine.webp" alt="地雷" loading="lazy"></div><figcaption><b>地雷</b><span>陷阱</span></figcaption></figure>
+<figure class="bc" data-q="trap"><div class="bc-img"><img src="media/towers/fireMine.webp" alt="燃烧地雷" loading="lazy"></div><figcaption><b>燃烧地雷</b><span>陷阱</span></figcaption></figure>
+<figure class="bc" data-q="trap"><div class="bc-img"><img src="media/towers/spikes.webp" alt="尖刺" loading="lazy"></div><figcaption><b>尖刺</b><span>陷阱</span></figcaption></figure>
+<figure class="bc" data-q="trap"><div class="bc-img"><img src="media/towers/glueTrap.webp" alt="魔法黏胶" loading="lazy"></div><figcaption><b>魔法黏胶</b><span>陷阱</span></figcaption></figure>
+<figure class="bc" data-q="trap"><div class="bc-img"><img src="media/towers/drillMine.webp" alt="钻地地雷" loading="lazy"></div><figcaption><b>钻地地雷</b><span>陷阱</span></figcaption></figure>
+<figure class="bc" data-q="trap"><div class="bc-img"><img src="media/towers/waterMine.webp" alt="水雷陷阱" loading="lazy"></div><figcaption><b>水雷陷阱</b><span>陷阱</span></figcaption></figure>
+<figure class="bc" data-q="trap"><div class="bc-img"><img src="media/towers/floatTrap.webp" alt="浮空陷阱" loading="lazy"></div><figcaption><b>浮空陷阱</b><span>陷阱</span></figcaption></figure>
+<figure class="bc" data-q="trap"><div class="bc-img"><img src="media/towers/quicksand.webp" alt="流沙陷阱" loading="lazy"></div><figcaption><b>流沙陷阱</b><span>陷阱</span></figcaption></figure>
+<figure class="bc" data-q="trap"><div class="bc-img"><img src="media/towers/lavaTerr.webp" alt="熔火岩浆" loading="lazy"></div><figcaption><b>熔火岩浆</b><span>陷阱</span></figcaption></figure>
+<figure class="bc" data-q="trap"><div class="bc-img"><img src="media/towers/shoalTerr.webp" alt="人工浅滩" loading="lazy"></div><figcaption><b>人工浅滩</b><span>陷阱</span></figcaption></figure>
+<figure class="bc" data-q="trap"><div class="bc-img"><img src="media/towers/xgSpike.webp" alt="玄钢地刺" loading="lazy"></div><figcaption><b>玄钢地刺</b><span>陷阱</span></figcaption></figure>
+<figure class="bc" data-q="trap"><div class="bc-img"><img src="media/towers/wdThorn.webp" alt="木龙荆棘" loading="lazy"></div><figcaption><b>木龙荆棘</b><span>陷阱</span></figcaption></figure>
+<figure class="bc" data-q="trap"><div class="bc-img"><img src="media/towers/drkMine.webp" alt="夺命水雷" loading="lazy"></div><figcaption><b>夺命水雷</b><span>陷阱</span></figcaption></figure>
+<figure class="bc" data-q="trap"><div class="bc-img"><img src="media/towers/ycjMa.webp" alt="反骑拒马" loading="lazy"></div><figcaption><b>反骑拒马</b><span>陷阱</span></figcaption></figure>
+<figure class="bc" data-q="wall"><div class="bc-img"><img src="media/towers/wall.webp" alt="城墙" loading="lazy"></div><figcaption><b>城墙</b><span>城墙</span></figcaption></figure>
+<figure class="bc" data-q="wall"><div class="bc-img"><img src="media/towers/gate.webp" alt="城门" loading="lazy"></div><figcaption><b>城门</b><span>城墙</span></figcaption></figure>
+<figure class="bc" data-q="wall"><div class="bc-img"><img src="media/towers/thornWall.webp" alt="荆棘墙" loading="lazy"></div><figcaption><b>荆棘墙</b><span>城墙</span></figcaption></figure>
+<figure class="bc" data-q="wall"><div class="bc-img"><img src="media/towers/thornGate.webp" alt="荆棘城门" loading="lazy"></div><figcaption><b>荆棘城门</b><span>城墙</span></figcaption></figure>
+<figure class="bc" data-q="wall"><div class="bc-img"><img src="media/towers/holyWall.webp" alt="神圣墙" loading="lazy"></div><figcaption><b>神圣墙</b><span>城墙 · 进阶：圣佑墙</span></figcaption></figure>
+<figure class="bc" data-q="wall"><div class="bc-img"><img src="media/towers/holyGate.webp" alt="神圣城门" loading="lazy"></div><figcaption><b>神圣城门</b><span>城墙</span></figcaption></figure>
+<figure class="bc" data-q="wall"><div class="bc-img"><img src="media/towers/iceWall.webp" alt="寒冰墙" loading="lazy"></div><figcaption><b>寒冰墙</b><span>城墙</span></figcaption></figure>
+<figure class="bc" data-q="wall"><div class="bc-img"><img src="media/towers/iceGate.webp" alt="寒冰城门" loading="lazy"></div><figcaption><b>寒冰城门</b><span>城墙</span></figcaption></figure>
+<figure class="bc" data-q="wall"><div class="bc-img"><img src="media/towers/shockWall.webp" alt="魔法电墙" loading="lazy"></div><figcaption><b>魔法电墙</b><span>城墙</span></figcaption></figure>
+<figure class="bc" data-q="wall"><div class="bc-img"><img src="media/towers/shockGate.webp" alt="魔法电门" loading="lazy"></div><figcaption><b>魔法电门</b><span>城墙</span></figcaption></figure>
+<figure class="bc" data-q="wall"><div class="bc-img"><img src="media/towers/ironWall.webp" alt="铁血城墙" loading="lazy"></div><figcaption><b>铁血城墙</b><span>城墙 · 进阶：赤血城墙</span></figcaption></figure>
+<figure class="bc" data-q="wall"><div class="bc-img"><img src="media/towers/ironGate.webp" alt="铁血城门" loading="lazy"></div><figcaption><b>铁血城门</b><span>城墙</span></figcaption></figure>
+<figure class="bc" data-q="wall"><div class="bc-img"><img src="media/towers/taoWall.webp" alt="符墙" loading="lazy"></div><figcaption><b>符墙</b><span>城墙 · 进阶：御箓墙</span></figcaption></figure>
+<figure class="bc" data-q="wall"><div class="bc-img"><img src="media/towers/taoGate.webp" alt="符门" loading="lazy"></div><figcaption><b>符门</b><span>城墙</span></figcaption></figure>
+<figure class="bc" data-q="wall"><div class="bc-img"><img src="media/towers/xgWall.webp" alt="玄钢城墙" loading="lazy"></div><figcaption><b>玄钢城墙</b><span>城墙</span></figcaption></figure>
+<figure class="bc" data-q="wall"><div class="bc-img"><img src="media/towers/xgGate.webp" alt="玄钢城门" loading="lazy"></div><figcaption><b>玄钢城门</b><span>城墙</span></figcaption></figure>
+<figure class="bc" data-q="wall"><div class="bc-img"><img src="media/towers/obWall.webp" alt="黑曜城墙" loading="lazy"></div><figcaption><b>黑曜城墙</b><span>城墙</span></figcaption></figure>
+<figure class="bc" data-q="wall"><div class="bc-img"><img src="media/towers/obGate.webp" alt="黑曜城门" loading="lazy"></div><figcaption><b>黑曜城门</b><span>城墙</span></figcaption></figure>
+<figure class="bc" data-q="wall"><div class="bc-img"><img src="media/towers/immortalWall.webp" alt="不朽城墙" loading="lazy"></div><figcaption><b>不朽城墙</b><span>城墙</span></figcaption></figure>
+<figure class="bc" data-q="wall"><div class="bc-img"><img src="media/towers/immortalGate.webp" alt="不朽城门" loading="lazy"></div><figcaption><b>不朽城门</b><span>城墙</span></figcaption></figure>
+<figure class="bc" data-q="wall"><div class="bc-img"><img src="media/towers/gwWall.webp" alt="长城城墙" loading="lazy"></div><figcaption><b>长城城墙</b><span>城墙</span></figcaption></figure>
+<figure class="bc" data-q="wall"><div class="bc-img"><img src="media/towers/gwGate.webp" alt="长城城门" loading="lazy"></div><figcaption><b>长城城门</b><span>城墙</span></figcaption></figure>
+</div><button class="arr r" aria-label="向右">›</button></div>
+<!-- /gallery:towers -->
+</div></section>
+
+<section id="maps"><div class="wrap">
+  <h2>十阶地图</h2>
+  <p class="lead">从荒野到源能研究所，十个阶段。每张地图有自己的地形、天气、亡灵和机制，打法各不相同。</p>
+<!-- gallery:maps -->
+<div class="tabs" role="tablist"><button class="on" data-q="">全部 51</button><button data-q="t1">一阶 2</button><button data-q="t2">二阶 3</button><button data-q="t3">三阶 4</button><button data-q="t4">四阶 4</button><button data-q="t5">五阶 5</button><button data-q="t6">六阶 8</button><button data-q="t7">七阶 8</button><button data-q="t8">八阶 8</button><button data-q="t9">九阶 8</button><button data-q="t10">十阶 1</button></div>
+<div class="rail-wrap"><button class="arr l" aria-label="向左">‹</button><div class="rail">
+<figure class="mc" data-q="t1"><img src="media/maps/wild.webp" alt="荒野" loading="lazy" width="1280" height="720"><figcaption><b>荒野</b><span>一阶地区</span><i>四面墓地，亡灵沿土路进攻</i></figcaption></figure>
+<figure class="mc" data-q="t1"><img src="media/maps/corrupt.webp" alt="腐化之地" loading="lazy" width="1280" height="720"><figcaption><b>腐化之地</b><span>一阶地区</span><i>腐土与毒沼：爬行/极速僵尸、酸液、隐身幽灵、自爆僵尸；首领赶尸人与傀儡刀尸</i></figcaption></figure>
+<figure class="mc" data-q="t2"><img src="media/maps/tundra.webp" alt="冰原" loading="lazy" width="1280" height="720"><figcaption><b>冰原</b><span>二阶地区</span><i>积雪覆盖的冻土：冰霜减速、掘墓地道、牧师治疗、雪兽拆塔</i></figcaption></figure>
+<figure class="mc" data-q="t2"><img src="media/maps/jungle.webp" alt="丛林" loading="lazy" width="1280" height="720"><figcaption><b>丛林</b><span>二阶地区</span><i>密林与瘴气：毒蜂、尸猿上树、蟒蛇吞噬、紫色瘴气；首领腐化猎豹勇士</i></figcaption></figure>
+<figure class="mc" data-q="t2"><img src="media/maps/desert.webp" alt="荒漠" loading="lazy" width="1280" height="720"><figcaption><b>荒漠</b><span>二阶地区</span><i>黄沙与古墓：流沙牵引、沙尘暴、沙虫破土、木乃伊复生；首领不朽法老</i></figcaption></figure>
+<figure class="mc" data-q="t3"><img src="media/maps/sanctum.webp" alt="圣堂墓园" loading="lazy" width="1280" height="720"><figcaption><b>圣堂墓园</b><span>三阶地区</span><i>倒塌的圣堂与墓园：腐化骑士团的护盾、治疗、替伤、复活、腐化领域；首领腐化圣堂僧侣的全场替伤与印记</i></figcaption></figure>
+<figure class="mc" data-q="t3"><img src="media/maps/temple.webp" alt="沙漠神殿" loading="lazy" width="1280" height="720"><figcaption><b>沙漠神殿</b><span>三阶地区</span><i>黄沙里的古神殿：前 10 波在神殿里守，之后神殿塌陷，沙尘暴让室外的守军失明；八条路、八个出怪点；首领无头镖客骑士</i></figcaption></figure>
+<figure class="mc" data-q="t3"><img src="media/maps/polar.webp" alt="寒冰极地" loading="lazy" width="1280" height="720"><figcaption><b>寒冰极地</b><span>三阶地区</span><i>冰封的极地：每 10 波在极昼和极夜之间切换；寒冰旋风从四面八方刮来推着守军走，冰湖上越滑越快；八条路、八个出怪点；首领极地战神</i></figcaption></figure>
+<figure class="mc" data-q="t3"><img src="media/maps/factory.webp" alt="机械工厂" loading="lazy" width="1280" height="720"><figcaption><b>机械工厂</b><span>三阶地区</span><i>腐化的机械工厂：蒸汽管道每波都会泄露，伤人、致盲、吹偏箭矢、引爆炮弹；传送带把人往一边送，齿轮挡路挡箭；八条路、八个出怪点；首领腐化拿破仑</i></figcaption></figure>
+<figure class="mc" data-q="t4"><img src="media/maps/cathedral.webp" alt="腐化圣堂" loading="lazy" width="1280" height="720"><figcaption><b>腐化圣堂</b><span>四阶地区</span><i>腐化骑士团的大教堂：25 波一轮；士兵死后会腐化成亡灵，新出场的亡灵 30 秒内快速回血，墓碑不断冒出骷髅；每 5 波一位骑士幻影，第 25 波教皇约恩</i></figcaption></figure>
+<figure class="mc" data-q="t4"><img src="media/maps/shadowDesert.webp" alt="绝影沙漠" loading="lazy" width="1280" height="720"><figcaption><b>绝影沙漠</b><span>四阶地区</span><i>暮色笼罩的大沙漠：亡灵出场时全部隐身，造成或受到伤害才会显形，造一圈陷阱能破；流沙遍地；小首领棺材、世界吞噬者、腐化狮鹫首领，大首领绝影大法师</i></figcaption></figure>
+<figure class="mc" data-q="t4"><img src="media/maps/elemForest.webp" alt="元素森林" loading="lazy" width="1280" height="720"><figcaption><b>元素森林</b><span>四阶地区</span><i>古老的精灵森林：每波随机进入风、地、水、火四种状态；小首领三位暗黑精灵，大首领暗黑大德鲁伊伊拉，倒下后变成暗黑元素魔弓手</i></figcaption></figure>
+<figure class="mc" data-q="t4"><img src="media/maps/ironFort.webp" alt="铁血要塞" loading="lazy" width="1280" height="720"><figcaption><b>铁血要塞</b><span>四阶地区</span><i>纯粹的战场：你守在南边一座 48×24 的要塞里，亡灵大军从北、西、东六个方向压过来，数量出奇地多；亡灵穿重甲，抗物理、抗爆炸；小首领冠军先锋、冠军重炮、王牌弩手，大首领铁血统帅·威廉</i></figcaption></figure>
+<figure class="mc" data-q="t5"><img src="media/maps/shadowHigh.webp" alt="幽影高原" loading="lazy" width="1280" height="720"><figcaption><b>幽影高原</b><span>五阶地区</span><i>永远是深夜的高原：亡灵死后有一半会爬起来再打一次，士兵在黑暗里只能摸着走，英雄也慢了下来；幽影族隐身、偏斜、暴击，死灵族厚甲带盾、挡箭、把死去的士兵拉起来；第 5 / 10 / 15 波死灵掘墓者、鸦影法师、死灵骑士王·亚瑟，第 20 波幽影魔王</i></figcaption></figure>
+<figure class="mc" data-q="t5"><img src="media/maps/arcaneFactory.webp" alt="秘法工厂" loading="lazy" width="1280" height="720"><figcaption><b>秘法工厂</b><span>五阶地区</span><i>失控的秘法工厂：傀儡、飞艇、僚机源源不断地开出来，魔法水晶给傀儡回血，电磁机关地板时不时让上面的建筑失灵；亡灵抗法、抗爆、抗元素；第 5 / 10 / 15 波 Z.O.M.G.、秘法工程师、魔法傀儡·凡罗，第 20 波秘法之主带着秘法傀儡</i></figcaption></figure>
+<figure class="mc" data-q="t5"><img src="media/maps/lavaLand.webp" alt="熔岩之地" loading="lazy" width="1280" height="720"><figcaption><b>熔岩之地</b><span>五阶地区</span><i>112×112 的大地图，熔岩河横贯焦土，喷泉时不时喷出熔岩；恶魔、燃烧的骷髅、火焰水母和龙系生物从四面涌来，亡灵个个抗火；第 5 / 10 / 15 波地狱大法师、地狱狂战士、地狱龙，第 20 波中立的火焰领主德拉贡</i></figcaption></figure>
+<figure class="mc" data-q="t5"><img src="media/maps/taoRuins.webp" alt="道观废墟" loading="lazy" width="1280" height="720"><figcaption><b>道观废墟</b><span>五阶地区</span><i>山中一座废弃的道观：张道成在这里结下大阵，每一波借你一路五神法；四面八方涌来的是东方的僵尸——跳着走的僵尸、土俑、木人、成建制的僵尸士兵和它们的统领，个个皮糙肉厚，近战带尸毒；第 5 / 10 / 15 / 20 波赢勾、后卿、旱魃、将臣，第 25 波不化骨带着其中一位一起来</i></figcaption></figure>
+<figure class="mc" data-q="t5"><img src="media/maps/sandCoast.webp" alt="黄沙海岸" loading="lazy" width="1280" height="720"><figcaption><b>黄沙海岸</b><span>五阶地区</span><i>你守在东边的沙滩上，亡灵从西边的大海里涌来：溺尸、三叉戟溺尸、潜水溺尸、冲锋艇和楼船，北边、南边的海滩上也有零星的亡灵；海水一波波地涨，第 10 波后整片陆地都成了浅滩；第 5 / 10 / 15 波渊海溺尸、深水潜艇、航空母舰，第 20 波腐化章鱼王</i></figcaption></figure>
+<figure class="mc" data-q="t6"><img src="media/maps/steamWorks.webp" alt="蒸汽重工" loading="lazy" width="1280" height="720"><figcaption><b>蒸汽重工</b><span>六阶地区</span><i>轰鸣的重工厂区：蒸汽战士、机炮战士、精械工程师和他们的无人机、战斗机、轰炸机、飞艇一拨拨地来，铁甲列车在铁轨上横冲直撞；地面会裂开喷蒸汽，大齿轮挡路；第 5 / 10 / 15 波精械总督、高压锅炉巨像、重装铁甲列车，第 20 波重工芯片</i></figcaption></figure>
+<figure class="mc" data-q="t6"><img src="media/maps/bloodPass.webp" alt="赤血关隘" loading="lazy" width="1280" height="720"><figcaption><b>赤血关隘</b><span>六阶地区</span><i>贯穿南北的关隘要塞：赤血军团从东、西两面压过来，成排成连地布阵推进，侦察兵标记目标、暗杀者潜伏偷袭、统领带着整营的兵；第 5 / 10 / 15 波陷阵、先登、摧城三位将军，第 20 波赤血元帅</i></figcaption></figure>
+<figure class="mc" data-q="t6"><img src="media/maps/fallenSanctum.webp" alt="堕落圣堂" loading="lazy" width="1280" height="720"><figcaption><b>堕落圣堂</b><span>六阶地区</span><i>堕落的大教堂：亡灵第一次倒下 3 秒内不会死，攻击会把士兵堕化成亡灵、腐蚀建筑；第 5 / 10 / 15 / 20 波征服、惩戒、天启、恐惧四位骑士，第 25 波教皇</i></figcaption></figure>
+<figure class="mc" data-q="t6"><img src="media/maps/endlessDesert.webp" alt="无尽沙漠" loading="lazy" width="1280" height="720"><figcaption><b>无尽沙漠</b><span>六阶地区</span><i>望不到边的大沙漠：四座元素碑，每波由你操控的英雄按「风 → 地 → 水 → 火」点亮一座，点错或没点，这一波的亡灵连同首领再来一遍，再来的这一遍击杀铜币减半；第 5 / 10 / 15 波小首领圣甲壳虫、骆驼爵士、埋沙巨像，第 20 波蜃楼女王</i></figcaption></figure>
+<figure class="mc" data-q="t6"><img src="media/maps/arcticTundra.webp" alt="北极苔原" loading="lazy" width="1280" height="720"><figcaption><b>北极苔原</b><span>六阶地区</span><i>永夜里的暴风雪苔原：攻速降低，积雪一波比一波厚，越厚走得越慢，踩过会踩掉；冰湖会塌成冷湖，冰车僵尸压出冰道；第 5 / 10 / 15 波小首领雪狼之子、腐化猛犸、陆行雪鹄，第 20 波寂灭先知</i></figcaption></figure>
+<figure class="mc" data-q="t6"><img src="media/maps/greyMarsh.webp" alt="灰褐沼泽" loading="lazy" width="1280" height="720"><figcaption><b>灰褐沼泽</b><span>六阶地区</span><i>遍地毒沼和沼泽树的灰褐沼泽：进毒沼减速、掉血；雾天和每 5 波弥漫毒沼之雾，守军慢慢失血、亡灵回血；不同种类亡灵的中毒叠在一起；第 5 / 10 / 15 波小首领腐虫母巢、灰泽腐树、瘟疫医师，第 20 波腐化潮母</i></figcaption></figure>
+<figure class="mc" data-q="t6"><img src="media/maps/despairIsle.webp" alt="绝望孤岛" loading="lazy" width="1280" height="720"><figcaption><b>绝望孤岛</b><span>六阶地区</span><i>大海中央的孤岛：亡灵的舰队从四面八方开来，船靠岸放下僵尸水手，海兽在浅海里游弋，潜艇、航母、导弹驱逐舰在远处开火；每一波涨潮，岛从半径 48 格缩到第 10 波的 24 格；第 5 / 10 / 15 波虎鲸骑士、秘法潜艇、海盗旗舰，第 20 波飞鸿号</i></figcaption></figure>
+<figure class="mc" data-q="t6"><img src="media/maps/cliffEdge.webp" alt="绝壁峭崖" loading="lazy" width="1280" height="720"><figcaption><b>绝壁峭崖</b><span>六阶地区</span><i>一条夹在崖壁和深渊之间的窄路：亡灵从东边和北边崖壁的洞穴里涌来，崖上不停滚下巨石，掉进南边的深渊就回不来了；爆炸、击退无处不在；第 5 / 10 / 15 波 H.B.飞艇、空军工程师、王者巨猿，第 20 波特型巨人·沃尔特</i></figcaption></figure>
+<figure class="mc" data-q="t7"><img src="media/maps/echoCrypt.webp" alt="回声墓城" loading="lazy" width="1280" height="720"><figcaption><b>回声墓城</b><span>七阶地区</span><i>埋在地下的古墓城：石柱隔出一条条街道，亡灵从四面的甬道涌来。这里的亡灵会记仇——每一波都在学你上一波是怎么杀它的；第 5 / 10 / 15 波七彩石像、镜像骑士、藏馆老人，第 20 波回声监守者</i></figcaption></figure>
+<figure class="mc" data-q="t7"><img src="media/maps/mistSea.webp" alt="迷海遗迹" loading="lazy" width="1280" height="720"><figcaption><b>迷海遗迹</b><span>七阶地区</span><i>迷雾笼罩的大海中央，只剩一块 12 × 12 格的人造陆地：外面一圈浅海，再往外是深海。海兽、溺尸、海盗从八个方向涌来；第 5 / 10 / 15 波腐化海王、腐化水龙、水元素领主，第 20 波海洋霸主</i></figcaption></figure>
+<figure class="mc" data-q="t7"><img src="media/maps/wuHall.webp" alt="斗神大殿" loading="lazy" width="1280" height="720"><figcaption><b>斗神大殿</b><span>七阶地区</span><i>供奉斗神的大殿：一排排朱红大柱撑着殿顶，亡灵从四面的殿门进来。它们各有一门功夫——拳脚破甲、曲铠挡箭、秘法铠甲、水晶铠甲、百步穿杨、毒烟咒术；每一波还轮流练成破阵、破法、御魔、御武。第 5 / 10 / 15 波武神瓦尔、御神德夫、箭神切尔、咒神贝尔，第 20 波斗神萝拉</i></figcaption></figure>
+<figure class="mc" data-q="t7"><img src="media/maps/skyCity.webp" alt="浮空之城" loading="lazy" width="1280" height="720"><figcaption><b>浮空之城</b><span>七阶地区</span><i>云海之上的浮空之城：一座主岛、八座副岛，铁索桥连着外面八座小岛，亡灵从那里来。大多数亡灵会飞——风元素、女巫、鸦群、风妖、天使、风蛟、风龙，只有鹰身女妖走桥；常常起风，没遮挡的士兵会被吹下岛；云中的亡灵很会偏斜，物理攻击常常打偏。第 5 / 10 / 15 波风生魔王莱特、魔风龙王怀恩、鹰身女王洁素，第 20 波空域之主索伦</i></figcaption></figure>
+<figure class="mc" data-q="t7"><img src="media/maps/steelCity.webp" alt="玄钢山城" loading="lazy" width="1280" height="720"><figcaption><b>玄钢山城</b><span>七阶地区</span><i>依山而建的玄钢之城：街道、民居、商铺和钟楼、铸钢厂、大教堂、市集，好几片街区已成废墟，只剩一圈木栅；正中王城还立着玄钢城墙。亡灵披着铜、银、金、玄四阶甲胄成军而来——战士、射手、骑兵、重炮手、投石手，统领指挥作战。第 5 / 10 / 15 波玄钢冠军，第 20 波玄钢元帅俾斯麦</i></figcaption></figure>
+<figure class="mc" data-q="t7"><img src="media/maps/ghostShip.webp" alt="黑幽灵船" loading="lazy" width="1280" height="720"><figcaption><b>黑幽灵船</b><span>七阶地区</span><i>在深海上航行的黑幽灵船：主舰的甲板就是战场，四周的海盗船开上来架起绳索桥，水手顺着桥冲上甲板，还会甩勾锁荡过海；海里的冲锋艇、火炮艇、潜艇、铁甲船从北边和两侧逼近，天上飘着热气球和气艇；第 5 / 10 / 15 波猩红巡洋舰、深蓝潜水艇、暗黑战列舰，第 20 波黑色幽灵亲自靠上来</i></figcaption></figure>
+<figure class="mc" data-q="t7"><img src="media/maps/lavaAbyss.webp" alt="熔岩深渊" loading="lazy" width="1280" height="720"><figcaption><b>熔岩深渊</b><span>七阶地区</span><i>主堡在北边的高地上，南边的火山向北伸出九条深渊裂谷；每一波火山喷发，熔岩灌满几条裂谷、在各处冒出熔岩池；灰烬僵尸、熔岩史莱姆、地狱犬、烈焰地龙从焦土上涌来，深渊幽魂在暗处游荡</i></figcaption></figure>
+<figure class="mc" data-q="t7"><img src="media/maps/iceSpike.webp" alt="冰刺之地" loading="lazy" width="1280" height="720"><figcaption><b>冰刺之地</b><span>七阶地区</span><i>整张地图冻成了冰面，大大小小的冰刺林立；冰面每 15 秒塌陷一片，塌出来的冰窟冰冷刺骨；城外的守军会慢慢失温，塔楼开火时可能被冻住</i></figcaption></figure>
+<figure class="mc" data-q="t8"><img src="media/maps/vampCastle.webp" alt="血族城堡" loading="lazy" width="1280" height="720"><figcaption><b>血族城堡</b><span>八阶地区</span><i>血族的城堡深处：四角的大门敞开着，回廊里列着石柱，主堡守在正中的大厅；吸血蝙蝠成群扑来，女巫骑着扫帚越过城墙，干尸拖着裹布走进来，吸血鬼贴着地面冲锋</i></figcaption></figure>
+<figure class="mc" data-q="t8"><img src="media/maps/buddhaCave.webp" alt="废弃佛窟" loading="lazy" width="1280" height="720"><figcaption><b>废弃佛窟</b><span>八阶地区</span><i>荒废的石窟深处：两侧崖壁上凿满了佛龛，大佛的脸早已剥落；东西南北四组罗汉像面面相对，亡灵僧人敲着木鱼走来，亮起的罗汉像为它们加持</i></figcaption></figure>
+<figure class="mc" data-q="t8"><img src="media/maps/papalPalace.webp" alt="教廷王宫" loading="lazy" width="1280" height="720"><figcaption><b>教廷王宫</b><span>八阶地区</span><i>教廷国的首都、教皇的王宫：彩窗的光斑落在大理石地面上，红毯从紧闭的正门一直铺到北边的王座；王室近卫、骑兵和主教们都已腐化，从宫殿的七道门涌进来</i></figcaption></figure>
+<figure class="mc" data-q="t8"><img src="media/maps/snowShrine.webp" alt="雪夜神社" loading="lazy" width="1280" height="720"><figcaption><b>雪夜神社</b><span>八阶地区</span><i>雪夜里的山顶神社：主堡守在正殿前，一条石阶主路穿过三座鸟居通往山下，几条小路绕过竹林和冻住的溪流；雷云压在山头，只有闪电亮起的那一刻才看得清四周</i></figcaption></figure>
+<figure class="mc" data-q="t8"><img src="media/maps/obsidianFort.webp" alt="黑曜要塞" loading="lazy" width="1280" height="720"><figcaption><b>黑曜要塞</b><span>八阶地区</span><i>帝国腹地的黑曜要塞：两横两竖四条铁路穿过城墙，铁路口就是亡灵进来的地方；城里是废弃的军营、校场、军火库，正中一座黑曜石砌的方城。帝国的黑曜军团已经腐化——近卫军、重骑兵、长弓手、重炮手，井阑、热气球、战斗机、机枪手，皇室禁卫和王牌射手，统领们带着部下结阵而来。第 20 波三位统帅，第 25 波黑曜三军元帅·曼施泰因</i></figcaption></figure>
+<figure class="mc" data-q="t8"><img src="media/maps/greatWall.webp" alt="守望长城" loading="lazy" width="1280" height="720"><figcaption><b>守望长城</b><span>八阶地区</span><i>阳朝北疆的长城：城墙外就是北原。北原骑兵从北边八条山口南下——游骑、重骑、枪骑、炮骑，三阶起骑着巨狼，冲锋时能飞过城墙；各队结成雁行、锋矢、方阵、鹤翼互相配合，在集结线上会合了再一起冲。第 20 波四位北原统领，第 25 波北原可汗·伊尔斯</i></figcaption></figure>
+<figure class="mc" data-q="t8"><img src="media/maps/ynCity.webp" alt="源能王城" loading="lazy" width="1280" height="720"><figcaption><b>源能王城</b><span>八阶地区</span><i>源能之国的王都：金属铺成的街区、纵横的能量管线、一座座能量柱，全城的机械都由源能驱动。亡灵占了西南的王宫，把这里改造成了机械亡灵的要塞——这一次是我们去攻城。第 11 波起亡灵在西南筑起城墙、塔楼，一阶段比一阶段坚固；要摧毁亡灵主堡才能进入下一波。首领：移动堡垒、空天航母、导弹基地</i></figcaption></figure>
+<figure class="mc" data-q="t8"><img src="media/maps/dragonRuins.webp" alt="龙神遗迹" loading="lazy" width="1280" height="720"><figcaption><b>龙神遗迹</b><span>八阶地区</span><i>帝国腹地、大湖东岸的古老林海，一棵棵参天巨木遮住了天空，林间埋着龙神时代的石砌遗迹。亡灵和龙族从林中八条古道一齐涌来：盗墓僵尸挖着地道、窃宝僵尸偷走建筑，二阶起是蜥蜴、巨鸟、翼龙和霸王龙，三阶起是火焰地龙、风刃翼龙、迅捷盗龙和利刃刀龙。第 20 波三位龙族小首领，最后一波自然龙神•希娜</i></figcaption></figure>
+<figure class="mc" data-q="t9"><img src="media/maps/blSpring.webp" alt="不老之泉" loading="lazy" width="1280" height="720"><figcaption><b>不老之泉</b><span>九阶地区</span><i>泰原雪山脚下的长生泉：主堡立在泉水环绕的小岛上，八条河道从护城河流向八口白玉小泉，北边还有一口大泉；喝过泉水的亡灵怎么也打不死，倒下了又从泉里站起来</i></figcaption></figure>
+<figure class="mc" data-q="t9"><img src="media/maps/scourgeSea.webp" alt="天灾海域" loading="lazy" width="1280" height="720"><figcaption><b>天灾海域</b><span>九阶地区</span><i>天灾肆虐的深海：一条主船带着四条护卫船在雷雨里漂着，船和船之间没有桥；海盗船从四面八方开过来，搭上登陆板就往甲板上冲，烟雾炮打得塔楼两眼一抹黑；甲板被凿穿了要花钱补上，护卫船漏了一半就整条沉下去；中后期还有掠过海面的疾鹰、潜在水下的海蛇和导弹潜艇、铁甲炮船、恶灵气球，最后是航母、战机和死神号飞艇</i></figcaption></figure>
+<figure class="mc" data-q="t9"><img src="media/maps/swampMist.webp" alt="雾隐沼泽" loading="lazy" width="1280" height="720"><figcaption><b>雾隐沼泽</b><span>九阶地区</span><i>灰绿色的烂泥地上到处是冒泡的毒坑，长藤从歪斜的老树上垂下来；一团团迷雾在沼泽上慢慢飘，雾里的人看不清三格以外，雾里的亡灵却越泡越精神</i></figcaption></figure>
+<figure class="mc" data-q="t9"><img src="media/maps/northCourt.webp" alt="北原王庭" loading="lazy" width="1280" height="720"><figcaption><b>北原王庭</b><span>九阶地区</span><i>北原深处可汗的王庭：一望无际的草原上散落着成片的蒙古包，北原骑兵从地图边缘和蒙古包里不断涌出；四位统领守在王庭，北原可汗·伊尔斯在草原边缘游走，等统领们都倒下过一次才亲自进攻</i></figcaption></figure>
+<figure class="mc" data-q="t9"><img src="media/maps/zhuqueCity.webp" alt="朱雀王城" loading="lazy" width="1280" height="720"><figcaption><b>朱雀王城</b><span>九阶地区</span><i>星阳王朝的旧都：四面城墙围着棋盘一样的街坊，朱雀大街从南城门一直通到北边的朱雀大殿，东市、西市的铺子还挂着褪色的幌子；天师在城里布下五行大阵，五颗五行珠镇在城墙脚下</i></figcaption></figure>
+<figure class="mc" data-q="t9"><img src="media/maps/godKingdom.webp" alt="教廷神国" loading="lazy" width="1280" height="720"><figcaption><b>教廷神国</b><span>九阶地区</span><i>教廷经卷里许诺的神国：大地之上的云海里，一望无际的白云托着看不见的天庭，没有一棵树、一块石头；死去的圣职者和圣骑士在这里重新列队，替他们的神守着云端</i></figcaption></figure>
+<figure class="mc" data-q="t9"><img src="media/maps/sfAltar.webp" alt="圣火祭坛" loading="lazy" width="1280" height="720"><figcaption><b>圣火祭坛</b><span>九阶地区</span><i>沙海深处的圣火祭坛：北边的清真寺圣殿里，圣火教团的亡灵日夜诵经；四处是会吞人的流沙，风一起就是遮天蔽日的沙尘暴</i></figcaption></figure>
+<figure class="mc" data-q="t9"><img src="media/maps/chyCity.webp" alt="赤曜帝城" loading="lazy" width="1280" height="720"><figcaption><b>赤曜帝城</b><span>九阶地区</span><i>赤曜帝国的都城脚下：南边是高耸的赤曜城墙和城楼，墙下一道宽阔的护城河，吊桥已经放下；帝国的亡灵军团带着机炮、坦克、战机和战舰，从四面八方压过来</i></figcaption></figure>
+<figure class="mc" data-q="t10"><img src="media/maps/yjLab.webp" alt="源能研究所" loading="lazy" width="1280" height="720"><figcaption><b>源能研究所</b><span>十阶地区</span><i>源能王城(议会国国都)里的源能研究所：亡灵和机械在这里被拼装到一起。主堡在中央广场，四周是一栋栋实验楼，楼与楼之间是铺着源能管线的金属街道；地下的源能反应堆不时掀起源能风暴</i></figcaption></figure>
+</div><button class="arr r" aria-label="向右">›</button></div>
+<!-- /gallery:maps -->
+</div></section>
+
+<section id="cards"><div class="wrap">
+  <h2>卡牌</h2>
+  <p class="lead">每波打完三选一，在卡牌里构筑你的流派；出征带上卡包，在流浪商人那里看牌挑选。</p>
+<!-- gallery:cards -->
+<div class="tabs" role="tablist"><button class="on" data-q="">全部 249</button><button data-q="myth">神话 24</button><button data-q="abyss">深渊 5</button><button data-q="legend">传说 86</button><button data-q="epic">史诗 62</button><button data-q="all">随品质 61</button><button data-q="curse">诅咒 5</button></div>
+<div class="rail-wrap"><button class="arr l" aria-label="向左">‹</button><div class="rail">
+<figure class="cc" data-q="myth" style="--qc:#ff3b2f"><figcaption><b>震波打击</b><span>神话</span><p>亡灵每受到一次伤害，此后受到的伤害 +3%，逐次叠加，最多 +300%</p></figcaption></figure>
+<figure class="cc" data-q="myth" style="--qc:#ff3b2f"><figcaption><b>英雄动员</b><span>神话</span><p>自选一位没有出战的已拥有英雄加入战斗，本局一直在场</p></figcaption></figure>
+<figure class="cc" data-q="myth" style="--qc:#ff3b2f"><figcaption><b>破军之星</b><span>神话</span><p>全军物理伤害 +77%(独立乘区)</p></figcaption></figure>
+<figure class="cc" data-q="myth" style="--qc:#ff3b2f"><figcaption><b>命运垂青</b><span>神话</span><p>此后每波结束，幸运 +5</p></figcaption></figure>
+<figure class="cc" data-q="myth" style="--qc:#ff3b2f"><figcaption><b>云集豪杰</b><span>神话</span><p>随机 5 位没有出战的已拥有英雄助战 20 波</p></figcaption></figure>
+<figure class="cc" data-q="myth" style="--qc:#ff3b2f"><figcaption><b>神王宝库</b><span>神话</span><p>顶替王之宝库：幸运合计 +100；此后每波结束有 40% 概率额外抽一次卡(只出数值卡，效果 −50%)</p></figcaption></figure>
+<figure class="cc" data-q="myth" style="--qc:#ff3b2f"><figcaption><b>武曲之星</b><span>神话</span><p>全军物理减伤 +77%(独立乘区)</p></figcaption></figure>
+<figure class="cc" data-q="myth" style="--qc:#ff3b2f"><figcaption><b>文曲之星</b><span>神话</span><p>全军法术减伤 +77%(独立乘区)</p></figcaption></figure>
+<figure class="cc" data-q="myth" style="--qc:#ff3b2f"><figcaption><b>廉贞之星</b><span>神话</span><p>全军冷却速度 +77%(独立乘区)</p></figcaption></figure>
+<figure class="cc" data-q="myth" style="--qc:#ff3b2f"><figcaption><b>禄存之星</b><span>神话</span><p>全军治疗效果 +77%(独立乘区)</p></figcaption></figure>
+<figure class="cc" data-q="myth" style="--qc:#ff3b2f"><figcaption><b>贪狼之星</b><span>神话</span><p>全军吸血效果 +77%(独立乘区)</p></figcaption></figure>
+<figure class="cc" data-q="myth" style="--qc:#ff3b2f"><figcaption><b>巨门之星</b><span>神话</span><p>全军暴击韧性 +77%(独立乘区)</p></figcaption></figure>
+<figure class="cc" data-q="myth" style="--qc:#ff3b2f"><figcaption><b>炎魔</b><span>神话</span><p>所有非建筑单位受到的火焰、爆炸伤害减伤 +200%，造成的火焰、爆炸伤害 +100%，独立乘区，爆炸范围 +50%</p></figcaption></figure>
+<figure class="cc" data-q="myth" style="--qc:#ff3b2f"><figcaption><b>屠杀战意</b><span>神话</span><p>英雄击杀亡灵叠「战意」：第 n 层要再杀 n 只，每层伤害 +1%，独立乘区，最多 100 层</p></figcaption></figure>
+<figure class="cc" data-q="myth" style="--qc:#ff3b2f"><figcaption><b>鸿运齐天</b><span>神话 · 幸运卡包</span><p>每次抽卡和刷新，幸运 +3，至多获得 900 点</p></figcaption></figure>
+<figure class="cc" data-q="myth" style="--qc:#ff3b2f"><figcaption><b>白虎锐力</b><span>神话 · 白虎卡包</span><p>士兵单位物理伤害 +100%</p></figcaption></figure>
+<figure class="cc" data-q="myth" style="--qc:#ff3b2f"><figcaption><b>白虎嗷啸</b><span>神话 · 白虎卡包</span><p>全场所有亡灵每隔 10 秒受到 3 秒晕眩(吃控制抗性)</p></figcaption></figure>
+<figure class="cc" data-q="myth" style="--qc:#ff3b2f"><figcaption><b>杀伐之金</b><span>神话 · 白虎卡包</span><p>全体单位暴击率 +25%、暴击伤害 +40%</p></figcaption></figure>
+<figure class="cc" data-q="myth" style="--qc:#ff3b2f"><figcaption><b>极锐之金</b><span>神话 · 白虎卡包</span><p>全体单位忽略 50% 物理防御和 40(%) 物理减伤</p></figcaption></figure>
+<figure class="cc" data-q="myth" style="--qc:#ff3b2f"><figcaption><b>夺气之金</b><span>神话 · 白虎卡包</span><p>全体英雄、精英获得效果：每次造成伤害时移除目标所有增益状态，冷却 1 秒</p></figcaption></figure>
+<figure class="cc" data-q="myth" style="--qc:#ff3b2f"><figcaption><b>炎轮蒸海</b><span>神话 · 火焰卡包</span><p>所有火焰伤害的 30% 转变为真实伤害</p></figcaption></figure>
+<figure class="cc" data-q="myth" style="--qc:#ff3b2f"><figcaption><b>极寒冰爆</b><span>神话 · 冰霜卡包</span><p>亡灵在冰冻中受到的伤害 ×150%；冰冻中死亡时，半径 2.5 格内的亡灵被冰冻 2 秒并受到自身最大生命 20% 的伤害</p></figcaption></figure>
+<figure class="cc" data-q="myth" style="--qc:#ff3b2f"><figcaption><b>相柳之毒</b><span>神话 · 剧毒卡包</span><p>同名中毒效果也可无限叠加层数，各层独立计算持续时间(沼毒扣除最大生命不叠加)</p></figcaption></figure>
+<figure class="cc" data-q="myth" style="--qc:#ff3b2f"><figcaption><b>永恒之墙</b><span>神话 · 筑垒卡包</span><p>主堡生命 +400%、城墙生命 +150%；每波开始时，主堡和城墙获得生命上限 100% 的护盾</p></figcaption></figure>
+<figure class="cc" data-q="abyss" style="--qc:#b3122e"><figcaption><b>走火入魔</b><span>深渊</span><p>所有单位每次出手，自己造成的伤害 +2%、受到的伤害 +2%，最多各 +500%；每波结束清零</p></figcaption></figure>
+<figure class="cc" data-q="abyss" style="--qc:#b3122e"><figcaption><b>玻璃大炮</b><span>深渊</span><p>所有单位生命 −20%(独立乘区)，造成的伤害 +25%(独立乘区)</p></figcaption></figure>
+<figure class="cc" data-q="abyss" style="--qc:#b3122e"><figcaption><b>龙之财宝</b><span>深渊</span><p>顶替王之宝库：幸运合计 +50；此后每波结束幸运 −5，并额外抽一次卡(只出数值卡，效果 −50%)</p></figcaption></figure>
+<figure class="cc" data-q="abyss" style="--qc:#b3122e"><figcaption><b>以量胜质</b><span>深渊</span><p>此后每波结束，幸运 −5、刷新卡牌的次数 +1</p></figcaption></figure>
+<figure class="cc" data-q="abyss" style="--qc:#b3122e"><figcaption><b>龙之贪婪</b><span>深渊</span><p>初始幸运 −50；不会再出【龙之财宝】；此后每波结束后多抽一次卡，这次抽卡不受幸运影响、只出普通～传说的数值卡，效果 ×0.7</p></figcaption></figure>
+<figure class="cc" data-q="saint" style="--qc:#ffe9a8"><figcaption><b>北斗大阵</b><span>圣灵</span><p>七星的效果都提升到 100%</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>火力覆盖</b><span>传说</span><p>建筑射程 +20%</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>铁血军团</b><span>传说</span><p>士兵减伤 +50%</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>净化圣焰</b><span>传说</span><p>所有英雄周围 10 格内的亡灵每秒失去 2% 最大生命，算神圣伤害；精英、首领减半</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>斩首行动</b><span>传说</span><p>对精英、小首领、首领造成的伤害 +30%，独立乘区</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>不落要塞</b><span>传说</span><p>所有建筑生命 +30%(独立乘区)，物理防御、法术防御 +5</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>王之宝库</b><span>传说</span><p>顶替幸运宝库：幸运合计 +50；此后每波结束有 20% 概率额外抽一次卡(只出数值卡，效果 −50%)</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>王牌部队</b><span>传说</span><p>士兵生命、伤害 +50%，训练速度 −50%</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>战争动员</b><span>传说</span><p>兵营最大士兵数量 +30%，和「征兵令」「募兵令」合计最多 +100%</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>持筹握算</b><span>传说</span><p>顶替精打细算：所有铜币花费 −20%(独立乘区)</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>奥术阵座</b><span>传说</span><p>魔法建筑造成的伤害 +50%、装填速度 +50%</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>破甲弩箭</b><span>传说</span><p>弓弩建筑造成的伤害 +50%、最大穿透数 +50%</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>高爆炸药</b><span>传说</span><p>建筑造成的爆炸伤害 +50%、爆炸范围 +20%</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>破片子弹</b><span>传说</span><p>建筑的炮弹命中后，额外分裂出 3 枚继承 30% 伤害的破片子弹</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>固若金汤</b><span>传说</span><p>城墙减伤 +100%</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>众城一体</b><span>传说</span><p>城墙受到伤害时，相连的城墙一起分担；城墙减伤 +20%</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>天降横财</b><span>传说</span><p>立即将现有铜币翻倍</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>资本主义</b><span>传说</span><p>每波结束获得现有铜币 3% 的铜币(每波至多 30000)</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>百战老兵</b><span>传说</span><p>从当前波次开始，士兵每一波生命、伤害 +3%，最多 +60%</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>不屈意志</b><span>传说</span><p>重甲士兵濒死时，死亡结算延迟 3 秒</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>法力共鸣</b><span>传说</span><p>法术士兵周围 5 格内每有一个法术单位，法术伤害 +2%，最多 +100%</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>赤焰</b><span>传说</span><p>顶替火矢：灼烧变成每秒 50% 伤害，持续 3 秒</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>猛毒</b><span>传说</span><p>顶替淬毒：中毒最多叠 5 层</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>开拓英雄</b><span>传说</span><p>可建造半径 +3 格，和「开拓者」「领军者」合计最多 +8</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>群英荟萃</b><span>传说</span><p>随机 3 位没有出战的已拥有英雄助战 10 波</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>抉择之机</b><span>传说</span><p>此后每次选卡多一张可选</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>破阵之刃</b><span>传说</span><p>全体近战物理单位获得 40% 物理穿透</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>破阵之矢</b><span>传说</span><p>全体远程物理单位获得 30% 物理穿透</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>破法之书</b><span>传说</span><p>全体法术单位获得 50% 法术穿透</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>所向披靡</b><span>传说</span><p>骑兵加速度 +50%，冲撞伤害 +20%</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>矢坠如雨</b><span>传说</span><p>远程物理士兵的装填速度、攻击速度 +50%</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>拔山盖世</b><span>传说</span><p>近战物理士兵的基础攻击力 +50%</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>战争机器</b><span>传说</span><p>英雄技能冷却时间 −20%，攻击速度 +50%</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>背水一战</b><span>传说</span><p>英雄生命每降低 1%，造成的伤害 +1%(独立乘区)</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>定风神珠</b><span>传说</span><p>顶替稳若泰山：受到的风属性击退和牵引效果 −75%</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>赤焰行者</b><span>传说</span><p>所有非建筑单位移动时，在走过的地方留下等同于自己攻击力的火焰路径</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>绝对零度</b><span>传说</span><p>亡灵的寒冰抗性对减速、冰冻时间的效果 −40%；我方造成的冰冻时间 ×2</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>冰霜冲击</b><span>传说</span><p>我方单位和建筑每次命中，追加这一下伤害 10% 的寒冰伤害，并减速 10%，持续 1 秒；每个单位每秒最多触发一次</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>纳米合金</b><span>传说</span><p>顶替记忆材料：战斗中城墙每秒回复 2% 最大生命</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>集群攻势</b><span>传说</span><p>顶替集群火力：攻击塔周围 8 格每有一座别的攻击塔，伤害 +5%，独立乘区</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>绝世壁垒</b><span>传说</span><p>顶替无懈格挡：战斗中英雄每 4 秒获得 1 层格挡，最多 5 层</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>猛毒骤发</b><span>传说</span><p>中毒不再随时间造成伤害：亡灵每次中毒、毒加深或续上时间，立刻受到新增的全部中毒伤害</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>毒疫传播</b><span>传说</span><p>中毒的亡灵死亡时，把身上的毒传给 3 格内的其它亡灵</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>断泉</b><span>传说</span><p>所有单位造成伤害后，目标禁疗 50%(受到的治疗 −50%)，持续 3 秒；顶替「蚀泉」</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>铁蹄撼山</b><span>传说 · 骑兵卡包</span><p>骑兵单位冲锋攻击时强制击退目标 3 格(霸体时免疫)</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>盾阵壁垒</b><span>传说 · 步兵卡包</span><p>步兵单位格挡后，自身和半径 5 格内的步兵物理防御、格挡防御 +30%，格挡率 +30%，持续 3 秒，不可叠加</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>神圣屏障</b><span>传说 · 步兵卡包</span><p>每波开始时和之后每 30 秒，所有步兵单位获得一层共享护盾，护盾值 = 步兵单位生命总和的 30%</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>爆破弩箭</b><span>传说 · 弩箭卡包</span><p>弩箭最后一次命中时在半径 1.5 格内爆炸，造成 50% 伤害并灼烧 30%，持续 3 秒</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>速射机匣</b><span>传说 · 弩箭卡包</span><p>射弩箭的单位攻速 ×150%，弹匣数量 +50%</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>霜冻弩箭</b><span>传说 · 弩箭卡包</span><p>亡灵第一次被弩箭命中时冰冻 3 秒</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>闪电弩箭</b><span>传说 · 弩箭卡包</span><p>弩箭命中后召唤落雷，在半径 1 格内造成 200% 伤害；每个射手 2 秒一次</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>剧毒弹丸</b><span>传说 · 火枪卡包</span><p>火枪单位命中时造成 30% 中毒和 50% 禁疗，持续 2 秒</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>爆裂子弹</b><span>传说 · 火枪卡包</span><p>火枪单位命中后，向前方 90° 扇形散射 3 颗子弹(射程 3 格)，各造成 50% 伤害</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>双管火枪</b><span>传说 · 火枪卡包</span><p>火枪单位每次攻击额外再发动一次攻击(总伤害 ×2)</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>火药推进</b><span>传说 · 火枪卡包</span><p>火枪单位射程 +25%</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>蚀骨弹壳</b><span>传说 · 火枪卡包</span><p>火枪单位每次命中使目标物理减伤 −5(%)，每层独立持续 4 秒，至多 −50(%)</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>冲击火炮</b><span>传说 · 火炮卡包</span><p>火炮炮弹命中的目标(含爆炸波及的)额外被击退 1 格(霸体时免疫)</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>推进火药</b><span>传说 · 火炮卡包</span><p>火炮单位射程 +25%</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>毁灭炮弹</b><span>传说 · 火炮卡包</span><p>火炮单位攻速 ×60%，造成的伤害 ×2，爆炸半径 ×1.5</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>幸运卡包</b><span>传说</span><p>免费获得一张携带卡包里的卡牌，至多三选一(不计入商人购买次数)</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>维修保险</b><span>传说 · 维修卡包</span><p>修理价格 −50%；这一波(准备阶段到战斗结束)没有花铜币修理过建筑时，本波波次结算铜币 ×150%，否则 ×50%(只乘基础的结算铜币，不含矿山等加成)</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>战时维修</b><span>传说 · 维修卡包</span><p>战斗中也能修理建筑(入侵战照旧不能修)</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>紧急抢救</b><span>传说 · 维修卡包</span><p>每一波被摧毁的前 3 座建筑在原地满血复活(主堡、陷阱、临时建筑除外)</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>维修大师</b><span>传说 · 维修卡包</span><p>士兵、精英、英雄、建筑给一座建筑回复生命时，它周围 3×3 内的其他建筑获得这次回复量的 50%(手动修理不算)</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>奥术洪流</b><span>传说 · 魔法卡包</span><p>所有单位(士兵、精英、英雄、建筑)造成法术伤害时，增伤的部分 ×150%，至多 +150(%)(只算卡牌、科技等加算的增伤，不算英雄增伤、装备套装、建筑进化)</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>秘法工厂</b><span>传说 · 魔法卡包</span><p>魔法建筑的建造、升级价格 ×80%(Lv5 以后的强化价格不变)</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>工业图纸</b><span>传说 · 经济卡包</span><p>所有塔楼、兵营、城墙的建造、升级价格 ×80%(Lv5 以后的强化价格不变)</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>超效经济</b><span>传说 · 经济卡包</span><p>数值类经济卡牌的效果 ×125%(战利品、盐铁税、猎魔赏金；唯一卡不算)</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>幸运重置</b><span>传说 · 经济卡包</span><p>流浪商人卡包的购买次数视为少 5 次(价格 ÷ 1.25⁵，不会少于 0 次)</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>牛筋劲弦</b><span>传说 · 弓兵卡包</span><p>弓弩士兵单位射程 +35%</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>散射箭矢</b><span>传说 · 弓兵卡包</span><p>弓弩士兵单位射击时向 ±15°、±30° 各额外射出 1 支散射箭矢(各造成这一箭 50% 的伤害)</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>连珠箭矢</b><span>传说 · 弓兵卡包</span><p>弓弩士兵单位攻击时在 0.1 秒后额外进行 1 次攻击</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>爆破弩箭</b><span>传说 · 弓兵卡包</span><p>弓弩士兵单位的箭矢、弩箭最后一次命中时在半径 1.5 格内爆炸，造成 50% 伤害并灼烧 30%，持续 3 秒(同弩箭卡包的爆破弩箭，两张都有只算一次)</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>幸运天降</b><span>传说 · 幸运卡包</span><p>当前幸运值翻倍(至多 +1000)</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>厄运退散</b><span>传说 · 幸运卡包</span><p>所有降低幸运的数值效果被移除</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>好运连连</b><span>传说 · 幸运卡包</span><p>每波结束后幸运 +3</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>护佑之金</b><span>传说 · 白虎卡包</span><p>全体单位(士兵、精英、英雄)开波时获得 100% 最大生命的护盾，15 秒后，此护盾每秒消失 4% 最大生命</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>火海之狱</b><span>传说 · 火焰卡包</span><p>火坑形成时半径 +35%</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>神魔之焰</b><span>传说 · 火焰卡包</span><p>所有我方单位造成火焰伤害时，增伤的部分 ×150%，至多 +150(%)(按火焰占比；只算卡牌、科技等加算的增伤，不算英雄增伤、装备套装、建筑进化)</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>千里冰封</b><span>传说 · 冰霜卡包</span><p>主堡 48×48 格范围内每 8 秒冰冻所有亡灵 1 秒；32×32 格内改为 2 秒；16×16 格内改为 3 秒</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>万里雪飘</b><span>传说 · 冰霜卡包</span><p>全局所有亡灵持续受到 30% 的冰属性减速</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>永恒冰晶</b><span>传说 · 冰霜卡包</span><p>亡灵受到冰冻时增长的异常状态抗性 ×50%</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>毒入骨髓</b><span>传说 · 剧毒卡包</span><p>中毒伤害的 10% 转变为真实伤害</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>三衰之毒</b><span>传说 · 剧毒卡包</span><p>亡灵中毒时，每层中毒额外使其虚弱、易伤、减速 5%，至多 50%</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>不倒之墙</b><span>传说 · 筑垒卡包</span><p>城墙濒死时 5 秒内不会被摧毁，然后进入 10 秒冷却</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>铁血要塞</b><span>传说 · 筑垒卡包</span><p>建筑每次受伤叠加 2% 减伤，持续 3 秒，至多叠加 50 层</p></figcaption></figure>
+<figure class="cc" data-q="legend" style="--qc:#ff9a3c"><figcaption><b>王牌建筑</b><span>传说</span><p>获得一次王牌塔楼选择机会</p></figcaption></figure>
+<figure class="cc" data-q="epic" style="--qc:#b07ad8"><figcaption><b>神圣光辉</b><span>史诗</span><p>所有士兵与英雄每 5 秒回复 5% 最大生命</p></figcaption></figure>
+<figure class="cc" data-q="epic" style="--qc:#b07ad8"><figcaption><b>反伤棘甲</b><span>史诗</span><p>所有单位作为主要目标受到伤害时，反弹 20% 的伤害</p></figcaption></figure>
+<figure class="cc" data-q="epic" style="--qc:#b07ad8"><figcaption><b>幸运宝库</b><span>史诗</span><p>幸运 +20；此后每波结束有 10% 概率额外抽一次卡(只出数值卡，效果 −50%)</p></figcaption></figure>
+<figure class="cc" data-q="epic" style="--qc:#b07ad8"><figcaption><b>凛风刺骨</b><span>史诗</span><p>亡灵每次解冻时受到当前生命 10% 的寒冰伤害；精英 5%、小 BOSS 2%、大 BOSS 1%</p></figcaption></figure>
+<figure class="cc" data-q="epic" style="--qc:#b07ad8"><figcaption><b>精打细算</b><span>史诗</span><p>所有铜币花费 −10%(独立乘区)</p></figcaption></figure>
+<figure class="cc" data-q="epic" style="--qc:#b07ad8"><figcaption><b>弹道原理</b><span>史诗</span><p>所有抛射单位的攻击距离 +20%</p></figcaption></figure>
+<figure class="cc" data-q="epic" style="--qc:#b07ad8"><figcaption><b>盐铁论</b><span>史诗</span><p>每波结束的基础铜币 +50%</p></figcaption></figure>
+<figure class="cc" data-q="epic" style="--qc:#b07ad8"><figcaption><b>屯田令</b><span>史诗</span><p>每波结束额外获得 士兵数量 × 0.4 × (波次 × 0.5 + 1) 铜币</p></figcaption></figure>
+<figure class="cc" data-q="epic" style="--qc:#b07ad8"><figcaption><b>火矢</b><span>史诗</span><p>全体远程物理单位造成伤害时附加灼烧：每秒 20% 伤害，持续 3 秒</p></figcaption></figure>
+<figure class="cc" data-q="epic" style="--qc:#b07ad8"><figcaption><b>淬毒</b><span>史诗</span><p>全体单位造成伤害时附加 1 层中毒：每秒 10% 伤害，持续 3 秒</p></figcaption></figure>
+<figure class="cc" data-q="epic" style="--qc:#b07ad8"><figcaption><b>忘川之河</b><span>史诗</span><p>清除当前所有「回声屏障」的层数</p></figcaption></figure>
+<figure class="cc" data-q="epic" style="--qc:#b07ad8"><figcaption><b>稳若泰山</b><span>史诗</span><p>受到的风属性击退和牵引效果 −50%</p></figcaption></figure>
+<figure class="cc" data-q="epic" style="--qc:#b07ad8"><figcaption><b>灼焰</b><span>史诗</span><p>所有单位造成的火焰伤害 +50%，独立乘区</p></figcaption></figure>
+<figure class="cc" data-q="epic" style="--qc:#b07ad8"><figcaption><b>记忆材料</b><span>史诗</span><p>战斗中城墙每秒回复 1% 最大生命</p></figcaption></figure>
+<figure class="cc" data-q="epic" style="--qc:#b07ad8"><figcaption><b>城楼垛口</b><span>史诗</span><p>城墙上的士兵造成的伤害 +10%，独立乘区；射程 +5%</p></figcaption></figure>
+<figure class="cc" data-q="epic" style="--qc:#b07ad8"><figcaption><b>集群火力</b><span>史诗</span><p>攻击塔上下左右每有一座别的攻击塔，伤害 +5%，独立乘区</p></figcaption></figure>
+<figure class="cc" data-q="epic" style="--qc:#b07ad8"><figcaption><b>倒刺城墙</b><span>史诗</span><p>城墙受到亡灵攻击时，对攻击者造成城墙物理防御 × 5 的物理伤害</p></figcaption></figure>
+<figure class="cc" data-q="epic" style="--qc:#b07ad8"><figcaption><b>饮血之刃</b><span>史诗</span><p>士兵的攻击和英雄的普通攻击吸取造成伤害的 10% 回复生命</p></figcaption></figure>
+<figure class="cc" data-q="epic" style="--qc:#b07ad8"><figcaption><b>无懈格挡</b><span>史诗</span><p>战斗中英雄每 8 秒获得 1 层格挡，最多 3 层；每层抵挡一次伤害</p></figcaption></figure>
+<figure class="cc" data-q="epic" style="--qc:#b07ad8"><figcaption><b>毒素蔓延</b><span>史诗</span><p>亡灵中毒时，身边 1.5 格内没中毒的亡灵也染上它一半的毒</p></figcaption></figure>
+<figure class="cc" data-q="epic" style="--qc:#b07ad8"><figcaption><b>蚀泉</b><span>史诗</span><p>所有单位造成伤害后，目标禁疗 20%(受到的治疗 −20%)，持续 3 秒；和别的禁疗相乘</p></figcaption></figure>
+<figure class="cc" data-q="epic" style="--qc:#b07ad8"><figcaption><b>冲锋之势</b><span>史诗 · 骑兵卡包</span><p>骑兵单位冲锋伤害倍率 +0.5</p></figcaption></figure>
+<figure class="cc" data-q="epic" style="--qc:#b07ad8"><figcaption><b>游击骑行</b><span>史诗 · 骑兵卡包</span><p>骑兵单位每移动 1 格，下一击造成伤害 +5%，至多 +50%</p></figcaption></figure>
+<figure class="cc" data-q="epic" style="--qc:#b07ad8"><figcaption><b>锥形突破</b><span>史诗 · 骑兵卡包</span><p>所有骑兵单位无视目标 20(%) 减伤，编入阵型的骑兵改为 40(%)</p></figcaption></figure>
+<figure class="cc" data-q="epic" style="--qc:#b07ad8"><figcaption><b>碾压之势</b><span>史诗 · 骑兵卡包</span><p>骑兵单位冲锋命中后，目标 2 秒内无法普通攻击</p></figcaption></figure>
+<figure class="cc" data-q="epic" style="--qc:#b07ad8"><figcaption><b>铁骑连创</b><span>史诗 · 骑兵卡包</span><p>骑兵单位冲锋命中后，目标受到骑兵单位的伤害 +10%，持续 3 秒，可叠加 10 层</p></figcaption></figure>
+<figure class="cc" data-q="epic" style="--qc:#b07ad8"><figcaption><b>法盾屏障</b><span>史诗 · 步兵卡包</span><p>步兵单位可以格挡法术攻击</p></figcaption></figure>
+<figure class="cc" data-q="epic" style="--qc:#b07ad8"><figcaption><b>阵前嘲讽</b><span>史诗 · 步兵卡包</span><p>步兵单位每次攻击时，吸引面前 90° 扇形 5 格内亡灵的仇恨(没有被强制仇恨的)，3 秒内不会转移</p></figcaption></figure>
+<figure class="cc" data-q="epic" style="--qc:#b07ad8"><figcaption><b>雁行守御</b><span>史诗 · 步兵卡包</span><p>所有步兵单位减伤 +25%，编入阵型的步兵单位改为 +50%</p></figcaption></figure>
+<figure class="cc" data-q="epic" style="--qc:#b07ad8"><figcaption><b>荆棘战盾</b><span>史诗 · 步兵卡包</span><p>步兵单位格挡时，把原伤害的 20% 反弹给攻击者</p></figcaption></figure>
+<figure class="cc" data-q="epic" style="--qc:#b07ad8"><figcaption><b>钢铁弩箭</b><span>史诗 · 弩箭卡包</span><p>弩箭最大穿透数 +5，造成的伤害 +25%</p></figcaption></figure>
+<figure class="cc" data-q="epic" style="--qc:#b07ad8"><figcaption><b>荧光弩箭</b><span>史诗 · 弩箭卡包</span><p>弩箭命中后 3 秒内，目标无法隐身并始终显示在视野里，受到的伤害 +15%(不可叠加，再次命中刷新时间)</p></figcaption></figure>
+<figure class="cc" data-q="epic" style="--qc:#b07ad8"><figcaption><b>寒冰弩箭</b><span>史诗 · 弩箭卡包</span><p>弩箭命中后造成 30% 减速，持续 3 秒</p></figcaption></figure>
+<figure class="cc" data-q="epic" style="--qc:#b07ad8"><figcaption><b>圣光弩箭</b><span>史诗 · 弩箭卡包</span><p>弩箭造成伤害时附带 15% 的神圣伤害</p></figcaption></figure>
+<figure class="cc" data-q="epic" style="--qc:#b07ad8"><figcaption><b>破甲子弹</b><span>史诗 · 火枪卡包</span><p>火枪单位造成伤害时无视 30% 物理防御和 30(%) 物理减伤</p></figcaption></figure>
+<figure class="cc" data-q="epic" style="--qc:#b07ad8"><figcaption><b>转轮弹匣</b><span>史诗 · 火枪卡包</span><p>火枪单位弹匣 +50%，装填速度 ×150%</p></figcaption></figure>
+<figure class="cc" data-q="epic" style="--qc:#b07ad8"><figcaption><b>撕裂子弹</b><span>史诗 · 火枪卡包</span><p>火枪单位命中后造成 30% 虚弱，持续 2 秒，不可叠加</p></figcaption></figure>
+<figure class="cc" data-q="epic" style="--qc:#b07ad8"><figcaption><b>燃烧爆弹</b><span>史诗 · 火炮卡包</span><p>火炮爆炸造成伤害时附带 30% 灼烧，持续 3 秒(没有爆炸的炮弹按命中的那一下)</p></figcaption></figure>
+<figure class="cc" data-q="epic" style="--qc:#b07ad8"><figcaption><b>弹射炮壳</b><span>史诗 · 火炮卡包</span><p>火炮炮弹命中后弹出一枚弹壳，对 2.5 格内最近的另一个亡灵造成这一发 50% 的伤害(弹壳不爆炸)</p></figcaption></figure>
+<figure class="cc" data-q="epic" style="--qc:#b07ad8"><figcaption><b>破片炮弹</b><span>史诗 · 火炮卡包</span><p>火炮炮弹命中后碎裂成 3 个破片，朝前方 90° 扇形内随机方向飞射 3 格，各造成 50% 伤害</p></figcaption></figure>
+<figure class="cc" data-q="epic" style="--qc:#b07ad8"><figcaption><b>维修工程</b><span>史诗 · 维修卡包</span><p>士兵、精英、英雄、建筑给建筑回复生命(维修量) ×150%(手动修理、每波结束的回复、建筑自己的回血不算)</p></figcaption></figure>
+<figure class="cc" data-q="epic" style="--qc:#b07ad8"><figcaption><b>良心工程</b><span>史诗 · 维修卡包</span><p>所有建筑生命上限 ×125%</p></figcaption></figure>
+<figure class="cc" data-q="epic" style="--qc:#b07ad8"><figcaption><b>破障之法</b><span>史诗 · 魔法卡包</span><p>所有单位造成的法术伤害无视目标 30% 法术防御和 30(%) 法术减伤</p></figcaption></figure>
+<figure class="cc" data-q="epic" style="--qc:#b07ad8"><figcaption><b>魔法屏障</b><span>史诗 · 魔法卡包</span><p>每波开始时，所有建筑获得最大生命 50% 的魔法护盾(只抵挡法术伤害)</p></figcaption></figure>
+<figure class="cc" data-q="epic" style="--qc:#b07ad8"><figcaption><b>法力回流</b><span>史诗 · 魔法卡包</span><p>所有魔法建筑装填间隔 ÷(1 + 50%)、弹匣容量 +50%(没有弹匣的魔法建筑改为攻击间隔 ÷(1 + 50%))</p></figcaption></figure>
+<figure class="cc" data-q="epic" style="--qc:#b07ad8"><figcaption><b>法力激荡</b><span>史诗 · 魔法卡包</span><p>造成单体法术伤害时，对命中点半径 1.5 格内的其他亡灵造成这一下 50% 的伤害(范围法术伤害不触发，溅出去的伤害不再触发)</p></figcaption></figure>
+<figure class="cc" data-q="epic" style="--qc:#b07ad8"><figcaption><b>奥术进修</b><span>史诗 · 魔法卡包</span><p>非建筑单位(士兵、精英、英雄)造成的法术伤害 +50%</p></figcaption></figure>
+<figure class="cc" data-q="epic" style="--qc:#b07ad8"><figcaption><b>联盟支援</b><span>史诗 · 经济卡包</span><p>每波结束后额外获得 (300 + 60 × 波次) 的结算铜币</p></figcaption></figure>
+<figure class="cc" data-q="epic" style="--qc:#b07ad8"><figcaption><b>屯驻大军</b><span>史诗 · 经济卡包</span><p>每波结束后额外获得 (20 + 2 × 波次) × (10 + 所有兵营最大驻军数之和 × 0.5) 的结算铜币(驻军数至多算 100)</p></figcaption></figure>
+<figure class="cc" data-q="epic" style="--qc:#b07ad8"><figcaption><b>幸运交易</b><span>史诗 · 经济卡包</span><p>每波结束后，消耗这一波原始结算铜币(不含矿山等经济加成)60% 的铜币，获得 1 次刷新次数和 3 点幸运(铜币不够就不换)</p></figcaption></figure>
+<figure class="cc" data-q="epic" style="--qc:#b07ad8"><figcaption><b>穿刺箭头</b><span>史诗 · 弓兵卡包</span><p>弓弩士兵单位最大穿透数 +3，忽略目标 30% 物理防御和 30(%) 物理减伤</p></figcaption></figure>
+<figure class="cc" data-q="epic" style="--qc:#b07ad8"><figcaption><b>屏息瞄准</b><span>史诗 · 弓兵卡包</span><p>弓弩士兵单位攻速 ×85%，暴击率 +30%、暴击伤害 +50%，造成的伤害 +25%(独立乘区)</p></figcaption></figure>
+<figure class="cc" data-q="epic" style="--qc:#b07ad8"><figcaption><b>时来运转</b><span>史诗 · 幸运卡包</span><p>当前幸运取绝对值</p></figcaption></figure>
+<figure class="cc" data-q="epic" style="--qc:#b07ad8"><figcaption><b>熊熊烈火</b><span>史诗 · 火焰卡包</span><p>火坑持续时间 +25%，火坑造成的灼烧伤害 +25%</p></figcaption></figure>
+<figure class="cc" data-q="epic" style="--qc:#b07ad8"><figcaption><b>蚀月之火</b><span>史诗 · 火焰卡包</span><p>火焰伤害忽略目标 50(%) 的火焰抗性</p></figcaption></figure>
+<figure class="cc" data-q="epic" style="--qc:#b07ad8"><figcaption><b>光焰破影</b><span>史诗 · 火焰卡包</span><p>火焰伤害使目标受到的伤害 +20%，不可叠加；被灼烧的亡灵持续暴露视野并破除隐身</p></figcaption></figure>
+<figure class="cc" data-q="epic" style="--qc:#b07ad8"><figcaption><b>寒冰盾墙</b><span>史诗 · 冰霜卡包</span><p>在冰冻状态中死亡的三阶及以下亡灵会在原地留下一面生命等同于自身最大生命的冰墙阻挡敌人，持续整波(同一格 5 秒冷却)</p></figcaption></figure>
+<figure class="cc" data-q="epic" style="--qc:#b07ad8"><figcaption><b>冻彻心扉</b><span>史诗 · 冰霜卡包</span><p>造成的冰冻、寒冰减速持续时间 ×150%；寒冰伤害忽略目标 50(%) 的寒冰抗性</p></figcaption></figure>
+<figure class="cc" data-q="epic" style="--qc:#b07ad8"><figcaption><b>毒疫扩散</b><span>史诗 · 剧毒卡包</span><p>亡灵受到中毒效果时，半径 2 格内的其他亡灵也受到此中毒效果，持续 50% 时间</p></figcaption></figure>
+<figure class="cc" data-q="epic" style="--qc:#b07ad8"><figcaption><b>毒雾爆发</b><span>史诗 · 剧毒卡包</span><p>亡灵在中毒状态下死亡时爆发半径 2.5 格的毒雾，每秒造成其中毒伤害 50% 的伤害，持续 3 秒；不同毒雾取最大伤害</p></figcaption></figure>
+<figure class="cc" data-q="epic" style="--qc:#b07ad8"><figcaption><b>淬毒弹药</b><span>史诗 · 剧毒卡包</span><p>我方造成直接伤害时附带这一下 10% 的中毒效果，持续 5 秒</p></figcaption></figure>
+<figure class="cc" data-q="epic" style="--qc:#b07ad8"><figcaption><b>铁血筑垒</b><span>史诗 · 筑垒卡包</span><p>所有建筑独立生命 +100%(最多拿 3 张，同一个乘区，张数相加)</p></figcaption></figure>
+<figure class="cc" data-q="all" style="--qc:#c8c2b4"><figcaption><b>精制火药</b><span>随品质</span><p>建筑造成的爆炸伤害 +25%～50%，爆炸范围 +2%～10%</p></figcaption></figure>
+<figure class="cc" data-q="all" style="--qc:#c8c2b4"><figcaption><b>倒刺箭头</b><span>随品质</span><p>弓弩建筑造成的伤害 +25%～50%</p></figcaption></figure>
+<figure class="cc" data-q="all" style="--qc:#c8c2b4"><figcaption><b>精制弹丸</b><span>随品质</span><p>建筑造成的炮弹伤害 +25%～50%</p></figcaption></figure>
+<figure class="cc" data-q="all" style="--qc:#c8c2b4"><figcaption><b>城墙加固</b><span>随品质</span><p>城墙生命 +25%～50%</p></figcaption></figure>
+<figure class="cc" data-q="all" style="--qc:#c8c2b4"><figcaption><b>强健体魄</b><span>随品质</span><p>英雄生命 +25%～50%</p></figcaption></figure>
+<figure class="cc" data-q="all" style="--qc:#c8c2b4"><figcaption><b>武器强化</b><span>随品质</span><p>英雄伤害、治疗效果 +25%～50%</p></figcaption></figure>
+<figure class="cc" data-q="all" style="--qc:#c8c2b4"><figcaption><b>战利品</b><span>随品质</span><p>立即获得一笔铜币，波次越高给得越多</p></figcaption></figure>
+<figure class="cc" data-q="all" style="--qc:#c8c2b4"><figcaption><b>眼疾手快</b><span>随品质</span><p>英雄攻击速度 +20%～40%</p></figcaption></figure>
+<figure class="cc" data-q="all" style="--qc:#c8c2b4"><figcaption><b>重装战甲</b><span>随品质</span><p>英雄减伤 +35%～70%</p></figcaption></figure>
+<figure class="cc" data-q="all" style="--qc:#c8c2b4"><figcaption><b>时间秒表</b><span>随品质</span><p>英雄技能冷却速度 +10%～20%</p></figcaption></figure>
+<figure class="cc" data-q="all" style="--qc:#c8c2b4"><figcaption><b>盐铁税</b><span>随品质</span><p>此后每波结束额外获得铜币，波次越高给得越多</p></figcaption></figure>
+<figure class="cc" data-q="all" style="--qc:#c8c2b4"><figcaption><b>疾速行军</b><span>随品质</span><p>士兵和英雄的移速 +10%～20%</p></figcaption></figure>
+<figure class="cc" data-q="all" style="--qc:#c8c2b4"><figcaption><b>快速装填</b><span>随品质</span><p>士兵和英雄的装填速度 +25%～50%，英雄获得一半</p></figcaption></figure>
+<figure class="cc" data-q="all" style="--qc:#c8c2b4"><figcaption><b>陷阱工匠</b><span>随品质</span><p>陷阱的恢复速度、伤害、持续时间 +20%～40%</p></figcaption></figure>
+<figure class="cc" data-q="all" style="--qc:#c8c2b4"><figcaption><b>盾墙防护</b><span>随品质</span><p>士兵的格挡防御 +15%～30%</p></figcaption></figure>
+<figure class="cc" data-q="all" style="--qc:#c8c2b4"><figcaption><b>幸运眷顾</b><span>随品质</span><p>幸运 +10～20</p></figcaption></figure>
+<figure class="cc" data-q="all" style="--qc:#c8c2b4"><figcaption><b>以快打快</b><span>随品质</span><p>士兵和英雄的攻击速度 +15%～30%，英雄获得一半</p></figcaption></figure>
+<figure class="cc" data-q="all" style="--qc:#c8c2b4"><figcaption><b>闪电强化</b><span>随品质</span><p>我方造成的闪电伤害 +20%～40%</p></figcaption></figure>
+<figure class="cc" data-q="all" style="--qc:#c8c2b4"><figcaption><b>魔力之阵</b><span>随品质</span><p>魔法建筑造成的伤害 +25%～50%</p></figcaption></figure>
+<figure class="cc" data-q="all" style="--qc:#c8c2b4"><figcaption><b>寒冰侵蚀</b><span>随品质</span><p>我方造成的寒冰、冻结持续时间 +10%～20%</p></figcaption></figure>
+<figure class="cc" data-q="all" style="--qc:#c8c2b4"><figcaption><b>精确瞄准</b><span>随品质</span><p>全体单位的精准 +15%～30%，命中 +1～5</p></figcaption></figure>
+<figure class="cc" data-q="all" style="--qc:#c8c2b4"><figcaption><b>弱点瞄准</b><span>随品质</span><p>全体单位的暴击伤害 +10%～20%，暴击 +3～6</p></figcaption></figure>
+<figure class="cc" data-q="all" style="--qc:#c8c2b4"><figcaption><b>救死扶伤</b><span>随品质</span><p>士兵的治疗效果 +15%～30%，英雄获得一半</p></figcaption></figure>
+<figure class="cc" data-q="all" style="--qc:#c8c2b4"><figcaption><b>破甲锋刃</b><span>随品质</span><p>士兵和建筑的物理穿透 +1～5</p></figcaption></figure>
+<figure class="cc" data-q="all" style="--qc:#c8c2b4"><figcaption><b>破法书</b><span>随品质</span><p>士兵和建筑的法术穿透 +1～5</p></figcaption></figure>
+<figure class="cc" data-q="all" style="--qc:#c8c2b4"><figcaption><b>抗毒药水</b><span>随品质</span><p>全体单位的中毒抗性 +50%～100%</p></figcaption></figure>
+<figure class="cc" data-q="all" style="--qc:#c8c2b4"><figcaption><b>抗寒药水</b><span>随品质</span><p>全体单位的寒冰抗性 +50%～100%</p></figcaption></figure>
+<figure class="cc" data-q="all" style="--qc:#c8c2b4"><figcaption><b>锐利之目</b><span>随品质</span><p>全体单位的视野 +10%～20%</p></figcaption></figure>
+<figure class="cc" data-q="all" style="--qc:#c8c2b4"><figcaption><b>拾荒</b><span>随品质</span><p>之后每波结算的银币和建材 +10%～20%</p></figcaption></figure>
+<figure class="cc" data-q="all" style="--qc:#c8c2b4"><figcaption><b>灵感</b><span>随品质</span><p>之后每波结算的设计点和科研点 +10%～20%</p></figcaption></figure>
+<figure class="cc" data-q="all" style="--qc:#c8c2b4"><figcaption><b>夺宝</b><span>随品质</span><p>打造书和装备的掉率 +10%～20%</p></figcaption></figure>
+<figure class="cc" data-q="all" style="--qc:#c8c2b4"><figcaption><b>猎魔赏金</b><span>随品质</span><p>击杀亡灵获得的铜币 +10%～20%</p></figcaption></figure>
+<figure class="cc" data-q="all" style="--qc:#c8c2b4"><figcaption><b>坚固营造</b><span>随品质</span><p>所有建筑的生命 +15%～30%</p></figcaption></figure>
+<figure class="cc" data-q="all" style="--qc:#c8c2b4"><figcaption><b>登高望远</b><span>随品质</span><p>建筑射程 +5%～10%</p></figcaption></figure>
+<figure class="cc" data-q="all" style="--qc:#c8c2b4"><figcaption><b>铁甲护身</b><span>随品质</span><p>士兵的物理减伤 +20%～40%</p></figcaption></figure>
+<figure class="cc" data-q="all" style="--qc:#c8c2b4"><figcaption><b>辟邪护符</b><span>随品质</span><p>士兵的法术减伤 +20%～40%</p></figcaption></figure>
+<figure class="cc" data-q="all" style="--qc:#c8c2b4"><figcaption><b>心如止水</b><span>随品质</span><p>我方单位受到的控制时间缩短：持续时间 ÷ (1 + 15%～30%)</p></figcaption></figure>
+<figure class="cc" data-q="all" style="--qc:#c8c2b4"><figcaption><b>勤练不辍</b><span>随品质</span><p>兵营训练速度 +20%</p></figcaption></figure>
+<figure class="cc" data-q="all" style="--qc:#c8c2b4"><figcaption><b>运筹帷幄</b><span>随品质</span><p>英雄技能的施法距离 +10%</p></figcaption></figure>
+<figure class="cc" data-q="all" style="--qc:#c8c2b4"><figcaption><b>防爆盔甲</b><span>随品质</span><p>全体单位的爆炸抗性 +50%～100%</p></figcaption></figure>
+<figure class="cc" data-q="all" style="--qc:#c8c2b4"><figcaption><b>火抗药水</b><span>随品质</span><p>全体单位的灼烧抗性 +50%～100%</p></figcaption></figure>
+<figure class="cc" data-q="all" style="--qc:#c8c2b4"><figcaption><b>越野训练</b><span>随品质</span><p>全体单位的恶劣地形移动惩罚抗性 +50%～100%</p></figcaption></figure>
+<figure class="cc" data-q="all" style="--qc:#c8c2b4"><figcaption><b>爆炸抗性</b><span>随品质</span><p>全体单位的爆炸抗性 +25%～50%、爆炸击退抗性 +40%～80%</p></figcaption></figure>
+<figure class="cc" data-q="all" style="--qc:#c8c2b4"><figcaption><b>淬火兵器</b><span>随品质</span><p>士兵的物理伤害 +15%～30%，英雄获得一半</p></figcaption></figure>
+<figure class="cc" data-q="all" style="--qc:#c8c2b4"><figcaption><b>淬火战甲</b><span>随品质</span><p>士兵的生命 +15%～30%，英雄获得一半</p></figcaption></figure>
+<figure class="cc" data-q="all" style="--qc:#c8c2b4"><figcaption><b>魔力晶石</b><span>随品质</span><p>士兵的法术伤害 +15%～30%，英雄获得一半</p></figcaption></figure>
+<figure class="cc" data-q="all" style="--qc:#c8c2b4"><figcaption><b>精巧机关</b><span>随品质</span><p>所有建筑的攻击速度 +15%～30%</p></figcaption></figure>
+<figure class="cc" data-q="all" style="--qc:#c8c2b4"><figcaption><b>寒潮</b><span>随品质</span><p>被冰霜减速的亡灵受到的伤害 +10%～20%，被冰冻的翻倍</p></figcaption></figure>
+<figure class="cc" data-q="all" style="--qc:#c8c2b4"><figcaption><b>霜刃</b><span>随品质</span><p>我方造成的寒冰伤害 +20%～40%</p></figcaption></figure>
+<figure class="cc" data-q="all" style="--qc:#c8c2b4"><figcaption><b>毒药炼制</b><span>随品质</span><p>我方造成的中毒伤害 +20%～40%</p></figcaption></figure>
+<figure class="cc" data-q="all" style="--qc:#c8c2b4"><figcaption><b>名声大噪</b><span>随品质</span><p>之后每波结算的家族声望 +10%～20%</p></figcaption></figure>
+<figure class="cc" data-q="all" style="--qc:#c8c2b4"><figcaption><b>坚壁</b><span>随品质</span><p>所有建筑的减伤 +20%～40%</p></figcaption></figure>
+<figure class="cc" data-q="all" style="--qc:#c8c2b4"><figcaption><b>快速补给</b><span>随品质</span><p>所有建筑的装填速度 +25%～50%</p></figcaption></figure>
+<figure class="cc" data-q="all" style="--qc:#c8c2b4"><figcaption><b>射术训练</b><span>随品质</span><p>远程士兵的射程 +5%～10%</p></figcaption></figure>
+<figure class="cc" data-q="all" style="--qc:#c8c2b4"><figcaption><b>烈焰</b><span>随品质</span><p>我方造成的火焰伤害 +20%～40%</p></figcaption></figure>
+<figure class="cc" data-q="all" style="--qc:#c8c2b4"><figcaption><b>圣光</b><span>随品质</span><p>我方造成的神圣伤害 +20%～40%</p></figcaption></figure>
+<figure class="cc" data-q="all" style="--qc:#c8c2b4"><figcaption><b>绝缘护符</b><span>随品质</span><p>全体单位的雷电抗性 +50%～100%</p></figcaption></figure>
+<figure class="cc" data-q="all" style="--qc:#c8c2b4"><figcaption><b>御光护符</b><span>随品质</span><p>全体单位的神圣抗性 +50%～100%</p></figcaption></figure>
+<figure class="cc" data-q="all" style="--qc:#c8c2b4"><figcaption><b>清醒</b><span>随品质</span><p>我方受到的晕眩时间缩短：持续时间 ÷ (1 + 40%～80%)</p></figcaption></figure>
+<figure class="cc" data-q="all" style="--qc:#c8c2b4"><figcaption><b>脱困</b><span>随品质</span><p>我方受到的定身时间缩短：持续时间 ÷ (1 + 40%～80%)</p></figcaption></figure>
+<figure class="cc" data-q="all" style="--qc:#c8c2b4"><figcaption><b>胆气</b><span>随品质</span><p>我方受到的恐惧时间缩短：持续时间 ÷ (1 + 40%～80%)</p></figcaption></figure>
+<figure class="cc" data-q="curse" style="--qc:#f08a7a"><figcaption><b>两极分化</b><span>诅咒</span><p>此后出现的优秀、精良数值卡变成普通品质，史诗数值卡变成传说品质</p></figcaption></figure>
+<figure class="cc" data-q="curse" style="--qc:#f08a7a"><figcaption><b>贪婪之誓</b><span>诅咒</span><p>击杀不再获得铜币；每波结算铜币 × (3 + 波次 × 0.1)</p></figcaption></figure>
+<figure class="cc" data-q="curse" style="--qc:#f08a7a"><figcaption><b>命运无常</b><span>诅咒</span><p>此后每波结束，幸运随机变化 −5～+5</p></figcaption></figure>
+<figure class="cc" data-q="curse" style="--qc:#f08a7a"><figcaption><b>夜行动物</b><span>诅咒</span><p>夜晚、深夜没有视野惩罚；白天我方攻击、装填、移动、冷却速度 −10%</p></figcaption></figure>
+<figure class="cc" data-q="curse" style="--qc:#f08a7a"><figcaption><b>欲扬先抑</b><span>诅咒 · 幸运卡包</span><p>幸运 −60，之后每波结束后幸运 +3</p></figcaption></figure>
+<figure class="cc" data-q="common" style="--qc:#c8c2b4"><figcaption><b>开拓者</b><span>普通</span><p>可建造半径 +1 格，和「领军者」「开拓英雄」合计最多 +8</p></figcaption></figure>
+<figure class="cc" data-q="common" style="--qc:#c8c2b4"><figcaption><b>征兵令</b><span>普通</span><p>兵营最大士兵数量 +10%，和「募兵令」「战争动员」合计最多 +100%</p></figcaption></figure>
+<figure class="cc" data-q="rare" style="--qc:#6aa0d0"><figcaption><b>募兵令</b><span>精良</span><p>兵营最大士兵数量 +20%，和「征兵令」「战争动员」合计最多 +100%</p></figcaption></figure>
+<figure class="cc" data-q="rare" style="--qc:#6aa0d0"><figcaption><b>算缗告缗</b><span>精良</span><p>立即获得一笔铜币，此后 6 波每波结束扣除这次所得的 20%</p></figcaption></figure>
+<figure class="cc" data-q="rare" style="--qc:#6aa0d0"><figcaption><b>领军者</b><span>精良</span><p>可建造半径 +2 格，和「开拓者」「开拓英雄」合计最多 +8</p></figcaption></figure>
+</div><button class="arr r" aria-label="向右">›</button></div>
+<!-- /gallery:cards -->
+</div></section>
+
 <section><div class="wrap">
   <h2>玩什么</h2>
   <p class="lead">三十年前亡灵爆发，王国只剩王都。你带着一队流民出北门，去打回一块能活下去的地。打下来的地归你：盖工坊、招精英、立家族，血脉和技能一代代传下去，再带着子孙去打下一块地。</p>
@@ -279,7 +713,7 @@ document.querySelectorAll('.rail-wrap').forEach(w=>{const r=w.querySelector('.ra
   w.querySelector('.arr.r').onclick=()=>r.scrollBy({left:r.clientWidth*.85});});
 document.querySelectorAll('.tabs').forEach(t=>t.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
   t.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));
-  const r=t.nextElementSibling.querySelector('.rail');r.querySelectorAll('.hc').forEach(c=>c.hidden=!!b.dataset.q&&c.dataset.q!==b.dataset.q);r.scrollLeft=0;}));
+  const r=t.nextElementSibling.querySelector('.rail');[...r.children].forEach(c=>c.hidden=!!b.dataset.q&&c.dataset.q!==b.dataset.q);r.scrollLeft=0;}));
 </script>
 </body>
 </html>
