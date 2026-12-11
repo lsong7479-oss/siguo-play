@@ -1,11 +1,11 @@
 {
  "ch": "test",
- "ver": "0.14.12.1a",
- "code": 381,
- "size": 30661651,
- "sha256": "1ac17d3af63c0eaf1f171075a38fe036dc145b84c865428239b0c59012b8d8f7",
+ "ver": "0.14.12.2",
+ "code": 382,
+ "size": 30672452,
+ "sha256": "3964e17854e3155dfce1d10425181f383c5363fa2a6440afa2fae2d06fc0984d",
  "minLoader": 1,
- "sig": "wsHrv+ofSoXtIU11tuU/+tRdVX95Ck/S7gr3tta9ASHuNG+VuDzCmCpQGE9lZfeYf8AvBkAtdLiGYHPMSpqyQA==",
- "note": "英雄新版美术（设置 → 画面与光影 → 美术资源 → 新版）：迈步动作更明显；坐骑按对角迈步；零式按机甲迈步；阿蒙森的雪橇犬迈步；斗神·萝拉换新图",
- "at": "2026-12-11 07:43 UTC"
+ "sig": "X3F1Iy+u9GkROiK9fntmaoDP8Y7vtO6W9XvPFoGs7Yw1JERf8xUNMBee0YIiAMWPJh5rOOVvZp3VyJCO/I4AxQ==",
+ "note": "0.14.11～0.14.12 的 12 座新建筑加入精铸（B / C 组与 100 级效果）；功能建筑（佛像、祭坛、战鼓楼、矿山、维修塔、瞭望塔等）满级后可以强化，维修塔强化另加维修量；护佑佛像替伤改为按等级 75%～95%；不朽城墙新增不朽城门；英雄新版美术接入局外图标与局内头像；商店魂晶图标缩小",
+ "at": "2026-12-11 08:39 UTC"
 }
