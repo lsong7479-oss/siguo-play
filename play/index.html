@@ -1018,8 +1018,9 @@ h4.sh .meta{font-family:var(--f-body);letter-spacing:0;margin-left:6px}
 .hdh img{width:48px;height:48px;object-fit:contain;image-rendering:pixelated}
 .hdh>div:not(.subtabs){display:grid;gap:2px;min-width:0}.hdh b{font-family:var(--f-display);font-weight:400;font-size:1.35rem;color:var(--brass-hi)}
 .hdh .hdn{display:flex;align-items:baseline;gap:6px;min-width:0;flex-wrap:nowrap}.hdh .hdn b{white-space:nowrap}.hdh .hdt{font-size:.78rem;white-space:nowrap;flex:none}
-:where(html[data-bp=port]) .hdh{grid-template-columns:36px minmax(0,1fr)}:where(html[data-bp=port]) .hdh img{width:36px;height:36px}:where(html[data-bp=port]) .hdh>.subtabs{grid-column:1/-1}   
+:where(html[data-bp=port]) .hdh{grid-template-columns:36px minmax(0,1fr) auto}:where(html[data-bp=port]) .hdh img{width:36px;height:36px}:where(html[data-bp=port]) .hdh>.subtabs{grid-column:auto}   
 .hdh .hstb{flex:none;border:0;background:none;color:var(--ink-dim,#8a8494);font-size:1.25rem;line-height:1;padding:0 4px;cursor:pointer}.hdh .hstb.on{color:#f0c060;text-shadow:0 0 6px rgba(240,192,96,.6)}
+.hdh{position:relative}.hdh>.subtabs{align-self:end;padding-top:22px}.hdh>.hdq{position:absolute;top:4px;right:6px}.hdh .hdlv{flex:none;white-space:nowrap;color:var(--ink-dim,#a9a0b3);font-size:.85rem}.hr .hnl{display:flex;align-items:baseline;gap:4px;min-width:0;overflow-x:auto;white-space:nowrap;scrollbar-width:none}.hr .hnl::-webkit-scrollbar{display:none}.hr .hnl b{overflow:visible;text-overflow:clip;flex:none}.hr .hlv{flex:none;color:var(--ink-dim,#a9a0b3);font-size:.78rem}
 .subtabs{display:flex;gap:6px}.subtabs .px{font-size:.9rem;padding:5px 12px}
 .hdb{flex:1 1 auto;min-height:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;touch-action:pan-y;padding:2px 4px 6px 2px;display:flex;flex-direction:column;gap:10px}
 .hdb>*{flex:none}
@@ -1033,7 +1034,7 @@ html.fkUp .statg{grid-template-columns:repeat(auto-fill,minmax(6.4em,1fr))}
 html.fkUp #stats{grid-template-columns:minmax(0,max-content)}html.fkUp #stats .wave{white-space:normal}   
 html.fkBig:where([data-bp=land]) #sel .top{grid-template-columns:minmax(0,1fr)}   
 html.fkUp .hr .hn b{white-space:normal;overflow-wrap:anywhere}   
-html.fkUp:where([data-bp=port]) .hdh{grid-template-columns:36px minmax(0,1fr)}html.fkUp:where([data-bp=port]) .hdh>.subtabs{grid-column:1/-1}   
+html.fkUp:where([data-bp=port]) .hdh{grid-template-columns:36px minmax(0,1fr) auto}html.fkUp:where([data-bp=port]) .hdh>.subtabs{grid-column:auto}   
 .hdb .actions{margin-top:2px}
 .skl.big{gap:10px;font-size:.85rem}.skl.big>div{padding:8px 10px;background:#16131b;box-shadow:inset 0 0 0 1px var(--iron)}.skl.big>div.no{opacity:.6}.skl.big>div.psv{box-shadow:inset 0 0 0 1px var(--brass)}
 .eqbox{margin:0}.eqwrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
@@ -1359,6 +1360,9 @@ img.wic.rc{width:24px;height:24px;margin:4px;background:none}
 button.px.opc.on{box-shadow:0 0 0 2px var(--rivet),inset 0 0 0 2px var(--oc,var(--brass-hi))}
 .oppop .meta{margin:8px 0 0}.oppop .emsg{margin:6px 0 0}.opf{display:flex;gap:6px;justify-content:flex-end;flex-wrap:wrap;margin-top:10px}
 .opfb em{font-style:normal;max-width:16em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
+:where(html[data-bp=port]) .opcs{display:grid;grid-template-columns:repeat(auto-fill,minmax(5.6em,1fr));gap:6px}:where(html[data-bp=port]) .opcs .px.sm.opc{min-height:36px;font-size:.86rem;padding:4px 6px;justify-content:center}
+:where(html[data-bp=port]) .px.sm.opfb{min-height:34px;font-size:.86rem;padding:4px 12px}:where(html[data-bp=port]) .opl .px.sm{min-height:32px;padding:3px 12px}:where(html[data-bp=port]) .opf .px{min-height:38px;min-width:5.6em}
 .optag{font-size:.7rem;padding:0 4px;color:#1a1208;background:var(--brass-hi);vertical-align:middle}
 .elsay{border-left:3px solid var(--brass-hi);padding:4px 8px;margin:4px 0;background:rgba(0,0,0,.28);color:#f0e0b0}
 
@@ -1514,8 +1518,10 @@ button.ftx-sc{cursor:pointer}button.ftx-sc:hover,button.ftx-sc:focus-visible{bac
 <script type="text/x-img" id="i:por:ashna">img/0a83cc1a94.webp</script>
 <script type="text/x-img" id="i:por:assassin">img/784d72c0ee.webp</script>
 <script type="text/x-img" id="i:por:assassin2">img/ee7cf195b2.webp</script>
+<script type="text/x-img" id="i:por:blindMonk">img/a4b5233af5.webp</script>
 <script type="text/x-img" id="i:por:camelKnight">img/8ec896c689.webp</script>
 <script type="text/x-img" id="i:por:caroline">img/f00bd58c17.webp</script>
+<script type="text/x-img" id="i:por:chronoMage">img/7560db263f.webp</script>
 <script type="text/x-img" id="i:por:chyao">img/b48c2e3261.webp</script>
 <script type="text/x-img" id="i:por:coilEngineer">img/d04aeeb5d4.webp</script>
 <script type="text/x-img" id="i:por:commodore">img/1ca52817d3.webp</script>
@@ -1539,6 +1545,7 @@ button.ftx-sc{cursor:pointer}button.ftx-sc:hover,button.ftx-sc:focus-visible{bac
 <script type="text/x-img" id="i:por:fane">img/61feed84e2.webp</script>
 <script type="text/x-img" id="i:por:farina">img/2d1dc08091.webp</script>
 <script type="text/x-img" id="i:por:faris2">img/ec50da53aa.webp</script>
+<script type="text/x-img" id="i:por:flameSword">img/0c963b25a0.webp</script>
 <script type="text/x-img" id="i:por:graveRaider">img/ad0dff3906.webp</script>
 <script type="text/x-img" id="i:por:graveRaider2">img/56eeaa0527.webp</script>
 <script type="text/x-img" id="i:por:gunslinger">img/ffe3cd6e9d.webp</script>
@@ -1566,6 +1573,7 @@ button.ftx-sc{cursor:pointer}button.ftx-sc:hover,button.ftx-sc:focus-visible{bac
 <script type="text/x-img" id="i:por:leng">img/0b6c14b66c.webp</script>
 <script type="text/x-img" id="i:por:lensMaster">img/9c67cd3c26.webp</script>
 <script type="text/x-img" id="i:por:lethe">img/e70b3c2760.webp</script>
+<script type="text/x-img" id="i:por:lightPope">img/6cbf9f86b6.webp</script>
 <script type="text/x-img" id="i:por:liko">img/04492f90ef.webp</script>
 <script type="text/x-img" id="i:por:lilian">img/d3aea31ced.webp</script>
 <script type="text/x-img" id="i:por:liyan">img/32a352d023.webp</script>
@@ -1573,6 +1581,7 @@ button.ftx-sc{cursor:pointer}button.ftx-sc:hover,button.ftx-sc:focus-visible{bac
 <script type="text/x-img" id="i:por:mammothKnight">img/a59a478d69.webp</script>
 <script type="text/x-img" id="i:por:marshall">img/f0ef6a5521.webp</script>
 <script type="text/x-img" id="i:por:mati">img/5d45c9be4a.webp</script>
+<script type="text/x-img" id="i:por:mechZero">img/dffc4dfb31.webp</script>
 <script type="text/x-img" id="i:por:merchant">img/8f6999b189.webp</script>
 <script type="text/x-img" id="i:por:merchant2">img/0f8289cbc4.webp</script>
 <script type="text/x-img" id="i:por:merlin">img/81b8224f1e.webp</script>
@@ -1583,6 +1592,7 @@ button.ftx-sc{cursor:pointer}button.ftx-sc:hover,button.ftx-sc:focus-visible{bac
 <script type="text/x-img" id="i:por:napoleon2">img/663938fe4a.webp</script>
 <script type="text/x-img" id="i:por:nightPrincess">img/c7dee7a9b0.webp</script>
 <script type="text/x-img" id="i:por:nightWatchman">img/90a0e62177.webp</script>
+<script type="text/x-img" id="i:por:obsVanguard">img/e3eab8a7e3.webp</script>
 <script type="text/x-img" id="i:por:omajin">img/d7319cf37d.webp</script>
 <script type="text/x-img" id="i:por:paladin">img/baa76af7fa.webp</script>
 <script type="text/x-img" id="i:por:paladin2">img/9c879fa2f1.webp</script>
@@ -1591,7 +1601,9 @@ button.ftx-sc{cursor:pointer}button.ftx-sc:hover,button.ftx-sc:focus-visible{bac
 <script type="text/x-img" id="i:por:poisoner2">img/4fd492a33b.webp</script>
 <script type="text/x-img" id="i:por:priest">img/0ef5cecff5.webp</script>
 <script type="text/x-img" id="i:por:priest2">img/28b3db4b1b.webp</script>
+<script type="text/x-img" id="i:por:purpleChancellor">img/86e64ae4a1.webp</script>
 <script type="text/x-img" id="i:por:redGeneral">img/6b7e55e60b.webp</script>
+<script type="text/x-img" id="i:por:redMarshal">img/ce951dcf2b.webp</script>
 <script type="text/x-img" id="i:por:robin">img/58d02b78a2.webp</script>
 <script type="text/x-img" id="i:por:robin2">img/ff74f7d00b.webp</script>
 <script type="text/x-img" id="i:por:robin3">img/499d3cc453.webp</script>
@@ -1599,6 +1611,7 @@ button.ftx-sc{cursor:pointer}button.ftx-sc:hover,button.ftx-sc:focus-visible{bac
 <script type="text/x-img" id="i:por:saintKnight2">img/c60bac9315.webp</script>
 <script type="text/x-img" id="i:por:saintKnight2W">img/a571a75348.webp</script>
 <script type="text/x-img" id="i:por:saintKnightW">img/ae2bce3c4e.webp</script>
+<script type="text/x-img" id="i:por:scourgeLord">img/73fe76674e.webp</script>
 <script type="text/x-img" id="i:por:scribe">img/2902729015.webp</script>
 <script type="text/x-img" id="i:por:shipwright">img/64941b90f0.webp</script>
 <script type="text/x-img" id="i:por:sk_aisArmor">img/d17ed7b720.webp</script>
@@ -1629,9 +1642,11 @@ button.ftx-sc{cursor:pointer}button.ftx-sc:hover,button.ftx-sc:focus-visible{bac
 <script type="text/x-img" id="i:por:sniper">img/379883c501.webp</script>
 <script type="text/x-img" id="i:por:sniper2">img/466e29e1eb.webp</script>
 <script type="text/x-img" id="i:por:spellBlade">img/dafdfa819f.webp</script>
+<script type="text/x-img" id="i:por:starSage">img/2b7bf87f59.webp</script>
 <script type="text/x-img" id="i:por:steelMaster">img/85c157eb51.webp</script>
 <script type="text/x-img" id="i:por:sule">img/19825d1b9f.webp</script>
 <script type="text/x-img" id="i:por:sunPrince">img/1811bd0c38.webp</script>
+<script type="text/x-img" id="i:por:swampWarlock">img/a476ce596e.webp</script>
 <script type="text/x-img" id="i:por:tamamo">img/93bd0d4775.webp</script>
 <script type="text/x-img" id="i:por:taoMaster">img/92809c66de.webp</script>
 <script type="text/x-img" id="i:por:theo">img/f2f733edc6.webp</script>
@@ -1639,6 +1654,7 @@ button.ftx-sc{cursor:pointer}button.ftx-sc:hover,button.ftx-sc:focus-visible{bac
 <script type="text/x-img" id="i:por:vanessa">img/956475c177.webp</script>
 <script type="text/x-img" id="i:por:versatile">img/1886532f3f.webp</script>
 <script type="text/x-img" id="i:por:versatile2">img/51fc9e07fe.webp</script>
+<script type="text/x-img" id="i:por:wallGuard">img/5c4d8b4734.webp</script>
 <script type="text/x-img" id="i:por:watt">img/7029d9edab.webp</script>
 <script type="text/x-img" id="i:por:wayne">img/8d98a00a1a.webp</script>
 <script type="text/x-img" id="i:por:weidemann">img/16217f22f1.webp</script>
@@ -1654,7 +1670,7 @@ button.ftx-sc{cursor:pointer}button.ftx-sc:hover,button.ftx-sc:focus-visible{bac
 <script type="text/x-img" id="i:wm:icons">img/5bd2d53e6a.png</script>
 <script type="text/x-img" id="i:ware">img/c1cd7e4e16.png</script>
 <script>
-(function(){var l='zh';try{l=localStorage.getItem('wlwc_lang')||'zh'}catch(e){}function s(u,cb){var e=document.createElement('script');e.src=u;e.onload=function(){cb&&cb()};e.onerror=function(){var d=document.createElement('div');d.style.cssText='position:fixed;left:0;right:0;top:40%;text-align:center;color:#fff;font:16px sans-serif;z-index:99999';d.textContent='游戏文件没下载完整，请刷新页面重试';document.body.appendChild(d)};document.body.appendChild(e)}if(l!=='zh')s("en.ec9f760d26.js",function(){s("g.5db2d27e97.js")});else s("g.5db2d27e97.js")})();
+(function(){var l='zh';try{l=localStorage.getItem('wlwc_lang')||'zh'}catch(e){}function s(u,cb){var e=document.createElement('script');e.src=u;e.onload=function(){cb&&cb()};e.onerror=function(){var d=document.createElement('div');d.style.cssText='position:fixed;left:0;right:0;top:40%;text-align:center;color:#fff;font:16px sans-serif;z-index:99999';d.textContent='游戏文件没下载完整，请刷新页面重试';document.body.appendChild(d)};document.body.appendChild(e)}if(l!=='zh')s("en.5cf805db95.js",function(){s("g.e1895b76f9.js")});else s("g.e1895b76f9.js")})();
 </script>
 
 

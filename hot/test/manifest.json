@@ -1,11 +1,11 @@
 {
  "ch": "test",
- "ver": "0.14.11.2e",
- "code": 373,
- "size": 29245787,
- "sha256": "0aae3456eae3df169c1a231fd9053eb77872591f64f908dc7fb37a772d863357",
+ "ver": "0.14.12.2",
+ "code": 378,
+ "size": 30267102,
+ "sha256": "5c3d47aaf816395c13a14b12588ed154e397668810a7f70719d44d750926dd5b",
  "minLoader": 1,
- "sig": "Mcekr55AVktQHDxI6o5aGnY3viTE7+bD4gRb1r0QubUxzFX+P8hWuqCDyQGD3g/IVlyPt7/lENEyMAC3Fb8PEg==",
- "note": "开拓地全景地图改为与游戏统一的 2.5D 画面：每种建筑有各自的造型，可缩放、拖动；建筑详情可一键升级到最高，产出显示小数；建造列表写明作用、产出和花费；升级花费改为线性增长、突破后翻倍，建材为主要瓶颈；入侵战暂时停用；商队改为弹窗、左右切换；设置 → 其它新增经营模式总开关。",
- "at": "2026-12-07 23:58 UTC"
+ "sig": "2s+k0fGCCLuX+f9c28QcncWMs3BnUSjc3FMa6OafeSQQB8GGJjDehfJaVaG0u6cYM+79qi6sJWDIVUuoAInw5Q==",
+ "note": "修复流沙陷阱、熔火岩浆每帧结算伤害（实际为设计的 60 倍）的问题；包含 0.14.12.1 的全部内容：不朽城墙科技修复、存档自动备份与恢复、开拓地消费税、熔岩寻路、建筑重画、神锻弹窗",
+ "at": "2026-12-11 04:06 UTC"
 }
