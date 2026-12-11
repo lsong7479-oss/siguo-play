@@ -6,6 +6,7 @@
 <title>死国开拓者官网 · 免费像素塔防</title>
 <meta name="description" content="死国开拓者官网：免费的像素风塔防 + 英雄 + 家族传承 + 肉鸽卡牌游戏。51 张地图、140 余位英雄、140 余种建筑、250 张卡牌，招精英、立家族、经营开拓地，打回亡灵之国的故土。网页直接玩，也有电脑版和安卓版，免费游玩。">
 <meta name="keywords" content="死国开拓者,死国开拓者官网,像素塔防,塔防游戏,免费游戏,肉鸽卡牌,家族养成">
+<meta name="theme-color" content="#0e0a10">
 <link rel="canonical" href="https://lsong7479-oss.github.io/siguo-play/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="死国开拓者">
@@ -21,88 +22,157 @@
 ]}
 </script>
 <link rel="icon" href="media/favicon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@600;900&display=swap" rel="stylesheet">
+<link rel="preload" href="media/keyart.webp" as="image">
+<!-- 字体和游戏里一样：站酷庆科黄油体（标题）+ Silkscreen（数字），都放在本站，不走谷歌字体（国内常打不开）。title.css 是首页用到的字的小子集（tools/make_font.py），缺的字由 fonts.css 的整套按需补 -->
+<link rel="stylesheet" href="media/fonts/title.css">
+<link rel="stylesheet" href="media/fonts/fonts.css">
 <style>
-:root{--bg:#120d14;--panel:#1d1620;--line:#4a3a2a;--gold:#e8c66a;--gold2:#c8a050;--bone:#efe4cc;--ash:#a8998a;--blood:#a8323a}
+:root{--bg:#0e0a10;--bg2:#140f17;--panel:#1c1520;--line:#4a3a2a;--gold:#f0c96a;--gold2:#c8a050;--bone:#efe4cc;--ash:#a8998a;--blood:#c0444a;--soul:#8fe36a;--soul2:#3e8a3a;
+  --f-d:"SiguoTitle","ZCOOL QingKe HuangYou","PingFang SC","Microsoft YaHei",sans-serif;--f-n:"Silkscreen","Courier New",monospace;--f-b:"PingFang SC","Microsoft YaHei","Noto Sans SC","Source Han Sans SC",sans-serif}
 *{box-sizing:border-box}
-html,body{margin:0;background:var(--bg);color:var(--bone);font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;line-height:1.65}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+html,body{margin:0;background:var(--bg);color:var(--bone);font-family:var(--f-b);line-height:1.65}
+body{background:var(--bg) linear-gradient(180deg,transparent,rgba(62,138,58,.04) 50%,transparent)}
 a{color:var(--gold)}
-.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
-header.hero{position:relative;min-height:88vh;display:flex;align-items:flex-end;background:#0b080d url(media/keyart.webp) center 20%/cover no-repeat}
-header.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,13,20,.1) 0%,rgba(18,13,20,.35) 45%,var(--bg) 96%)}
-.hero .wrap{position:relative;z-index:1;padding-bottom:48px;width:100%}
-h1{font-family:"Noto Serif SC",serif;font-weight:900;font-size:clamp(44px,9vw,88px);margin:0;letter-spacing:.08em;color:var(--gold);text-shadow:0 4px 0 #3a2410,0 8px 30px rgba(0,0,0,.8)}
-.tag{font-size:clamp(17px,2.6vw,22px);margin:6px 0 22px;color:var(--bone);text-shadow:0 2px 6px #000}
-.btns{display:flex;flex-wrap:wrap;gap:12px}
-.btn{display:inline-flex;flex-direction:column;justify-content:center;min-width:170px;padding:12px 22px;text-decoration:none;font-weight:700;font-size:18px;color:var(--bone);background:var(--panel);box-shadow:inset 0 0 0 2px var(--line),0 6px 20px rgba(0,0,0,.5)}
-.btn small{font-weight:400;font-size:13px;color:var(--ash)}
-.btn.main{background:linear-gradient(180deg,#e8c66a,#b8862e);color:#24160a;box-shadow:inset 0 0 0 2px #fff2c0,0 6px 24px rgba(232,198,106,.35)}
+img{image-rendering:auto}
+.px{image-rendering:pixelated}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+/* 像素边框：media/ui/*.png 九宫格（tools/make_ui.py 生成），切 8px，不缩放 */
+.fr{border:8px solid transparent;border-image:url(media/ui/panel.png) 8 fill/8px stretch;image-rendering:pixelated}
+.fr-soul{border-image-source:url(media/ui/soul.png)}
+/* 顶栏 */
+.nav{position:fixed;top:0;left:0;right:0;z-index:40;background:rgba(14,10,16,.9);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);box-shadow:0 2px 0 #07050a,0 4px 0 rgba(106,82,54,.6)}
+.nav .wrap{display:flex;align-items:center;gap:14px;height:56px}
+.brand{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--gold);font-family:var(--f-d);font-size:22px;white-space:nowrap;flex:none}
+.brand img{width:28px;height:28px}
+.nav-links{display:flex;gap:2px;flex:1;min-width:0;overflow-x:auto;scrollbar-width:none}
+.nav-links::-webkit-scrollbar{display:none}
+.nav-links a{flex:none;padding:6px 10px;font-family:var(--f-d);font-size:17px;color:var(--ash);text-decoration:none;border-bottom:2px solid transparent}
+.nav-links a:hover,.nav-links a.on{color:var(--bone);border-bottom-color:var(--soul)}
+.nav-cta{flex:none}
+.btn{display:inline-flex;flex-direction:column;justify-content:center;gap:1px;min-height:58px;padding:4px 16px;border:8px solid transparent;border-image:url(media/ui/stone.png) 8 fill/8px stretch;image-rendering:pixelated;font-family:var(--f-d);font-size:21px;line-height:1.2;color:var(--bone);text-decoration:none;cursor:pointer;transition:transform .08s}
+.btn small{font-family:var(--f-b);font-size:12.5px;line-height:1.35;color:var(--ash)}
+.btn:hover,.btn:focus-visible{border-image-source:url(media/ui/stoneh.png);transform:translateY(-2px);outline:none}
+.btn:active{transform:translateY(1px)}
+.btn.main{border-image-source:url(media/ui/gold.png);color:#24160a}
 .btn.main small{color:#4a3214}
-.btn.off{opacity:.75;cursor:default}
-section{padding:48px 0}
-h2{font-family:"Noto Serif SC",serif;font-size:28px;color:var(--gold);margin:0 0 18px;letter-spacing:.06em}
-video{width:100%;display:block;background:#000;box-shadow:0 0 0 2px var(--line),0 10px 40px rgba(0,0,0,.6)}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.card{background:var(--panel);box-shadow:inset 0 0 0 1px var(--line)}
-.lead{color:var(--bone);opacity:.9;max-width:52em;margin:0 0 1.2em;line-height:1.7}
-.card img{width:100%;display:block;aspect-ratio:16/9;object-fit:cover;image-rendering:pixelated}
-.card div{padding:10px 14px 14px}
-.card b{display:block;font-size:17px;color:var(--gold)}
-.card span{font-size:14px;color:var(--ash)}
-.facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin:6px 0 0;padding:0;list-style:none;color:var(--ash)}
-.facts b{color:var(--bone);font-size:22px;margin-right:4px}
-.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
-.tabs button{font:inherit;font-size:14px;padding:5px 14px;color:var(--ash);background:var(--panel);border:0;box-shadow:inset 0 0 0 1px var(--line);cursor:pointer}
-.tabs button.on{color:#24160a;background:var(--gold);box-shadow:none;font-weight:700}
+.btn.main:hover,.btn.main:focus-visible{border-image-source:url(media/ui/goldh.png)}
+.btn.sm{min-height:0;padding:0 10px;font-size:17px}
+.btn.big{font-size:30px;padding:8px 28px;min-height:84px}
+.btn.big small{font-size:14px}
+/* 首屏 */
+header.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding-top:72px;overflow:hidden;background:#0b080d url(media/keyart.webp) 70% 22%/cover no-repeat;image-rendering:pixelated}
+header.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,10,16,.94) 0%,rgba(14,10,16,.72) 38%,rgba(14,10,16,.18) 70%,rgba(14,10,16,.3) 100%),linear-gradient(180deg,rgba(14,10,16,.5) 0%,transparent 22%,transparent 62%,var(--bg) 100%)}
+.fog{position:absolute;inset:-10% -30%;pointer-events:none;background:radial-gradient(40% 22% at 30% 78%,rgba(143,227,106,.16),transparent 70%),radial-gradient(35% 18% at 75% 70%,rgba(143,227,106,.12),transparent 70%),radial-gradient(30% 16% at 55% 92%,rgba(143,227,106,.14),transparent 70%);animation:fog 26s ease-in-out infinite alternate}
+@keyframes fog{to{transform:translateX(12%)}}
+.hero .wrap{position:relative;z-index:1;width:100%}
+.hero-main{max-width:620px;padding-bottom:22px}
+.kicker{display:inline-block;margin:0 0 8px;padding:2px 10px;font-family:var(--f-d);font-size:16px;color:var(--soul);background:rgba(14,10,16,.6);box-shadow:inset 0 0 0 2px var(--soul2)}
+h1{font-family:var(--f-d);font-weight:400;font-size:clamp(60px,11vw,112px);line-height:1.05;margin:0;letter-spacing:.06em;color:var(--gold);text-shadow:0 4px 0 #6a4214,0 8px 0 #1a0e06,0 0 32px rgba(143,227,106,.35)}
+.tag{font-family:var(--f-d);font-size:clamp(19px,2.8vw,26px);margin:14px 0 4px;color:var(--bone);text-shadow:0 2px 0 #000}
+.sub{margin:0 0 22px;color:var(--ash);font-size:15px;text-shadow:0 1px 3px #000}
+.cta{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;margin-bottom:22px}
+.cta .link{font-family:var(--f-d);font-size:18px;color:var(--bone);text-decoration:none;text-shadow:0 2px 0 #000}
+.cta .link:hover{color:var(--gold)}
+/* 下载面板 */
+.dlp{max-width:720px;padding:6px 10px 10px;background:none}
+.dlp-hd{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 8px}
+.dlp-tabs{display:flex;gap:6px}
+.dlp-tabs button{font-family:var(--f-d);font-size:18px;padding:3px 14px;color:var(--ash);background:#140e16;border:0;box-shadow:inset 0 0 0 2px var(--line);cursor:pointer}
+.dlp-tabs button.on{color:#24160a;background:var(--gold);box-shadow:inset 0 0 0 2px #fff0b4,inset 0 -3px 0 #a8781e}
+.dlp-ver{margin-left:auto;font-size:13px;color:var(--ash)}
+.dlp-ver b{font-family:var(--f-n);font-weight:400;color:var(--gold);font-size:14px}
+.dl-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px}
+.dlp p{margin:8px 2px 0;font-size:13.5px;color:var(--ash);line-height:1.55}
+.dlp p b{color:var(--bone);font-weight:400}
+.dlp .warn{color:#e8a25a}
+.no-js .dlp-tabs{display:none}
+/* 数字条 */
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0;padding:0;list-style:none}
+.facts li{display:flex;align-items:baseline;gap:6px;padding:2px 12px;background:rgba(14,10,16,.72);box-shadow:inset 0 0 0 2px var(--line);font-size:14px;color:var(--ash)}
+.facts b{font-family:var(--f-n);font-weight:400;font-size:24px;color:var(--gold)}
+.facts .free b{font-family:var(--f-d);color:var(--soul)}
+/* 英雄小人行军条 */
+.march{position:relative;z-index:1;height:118px;margin-top:22px;overflow:hidden;background:linear-gradient(180deg,transparent 0 98px,#2a2014 98px 102px,#1a130e 102px 108px,#120d0a 108px)}
+.march::after{content:"";position:absolute;left:0;right:0;top:98px;height:4px;background:repeating-linear-gradient(90deg,#3a2c1a 0 6px,#4a3820 6px 10px,#2a2014 10px 16px)}
+.troop{position:absolute;left:0;bottom:20px;display:flex;align-items:flex-end;gap:38px;width:max-content;animation:march 70s linear infinite}
+.troop img{display:block;image-rendering:pixelated;animation:bob .5s steps(2) infinite;filter:drop-shadow(0 2px 0 rgba(0,0,0,.6))}
+.troop img:nth-child(3n){animation-delay:-.25s}.troop img:nth-child(3n+1){animation-delay:-.12s}
+@keyframes march{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+@keyframes bob{50%{transform:translateY(-3px)}}
+/* 通用段落 */
+section{padding:56px 0}
+.sec-hd{margin:0 0 18px}
+h2{display:flex;align-items:center;gap:12px;font-family:var(--f-d);font-weight:400;font-size:clamp(28px,4vw,38px);line-height:1.2;color:var(--gold);margin:0 0 8px;letter-spacing:.06em;text-shadow:0 3px 0 #3a2410}
+h2::before{content:"";flex:none;width:12px;height:12px;background:var(--soul);box-shadow:4px 4px 0 var(--soul2),0 0 12px rgba(143,227,106,.5)}
+h2 .cnt{font-family:var(--f-n);font-size:15px;color:var(--ash);letter-spacing:0;text-shadow:none;margin-left:2px}
+.lead{color:var(--bone);opacity:.88;max-width:52em;margin:0;line-height:1.75}
+.alt{background:linear-gradient(180deg,var(--bg2),var(--bg) 85%)}
+/* 宣传片 + 故事 */
+.intro{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:24px;align-items:center}
+.vid{padding:0;line-height:0}
+video{width:100%;display:block;background:#000}
+.story h3{font-family:var(--f-d);font-weight:400;font-size:28px;color:var(--gold);margin:0 0 10px}
+.story p{margin:0 0 12px;line-height:1.85}
+.plat{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 0;padding:0;list-style:none}
+.plat li{padding:1px 10px;font-size:13px;color:var(--soul);box-shadow:inset 0 0 0 2px var(--soul2)}
+/* 图廊（内容由 tools/build_gallery.js 写进标记之间，这里只管样式） */
+.tabs{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}
+.tabs button{font:inherit;font-size:14px;padding:4px 12px;color:var(--ash);background:var(--panel);border:0;box-shadow:inset 0 0 0 2px var(--line);cursor:pointer}
+.tabs button:hover{color:var(--bone);box-shadow:inset 0 0 0 2px var(--gold2)}
+.tabs button.on{color:#24160a;background:var(--gold);box-shadow:inset 0 0 0 2px #fff0b4,inset 0 -3px 0 #a8781e;font-weight:700}
 .rail-wrap{position:relative}
-.rail{display:flex;align-items:flex-start;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:4px 2px 14px;scrollbar-width:thin;scrollbar-color:var(--line) transparent;overscroll-behavior-x:contain}
-.hc{flex:0 0 168px;margin:0;scroll-snap-align:start;background:radial-gradient(ellipse at 50% 70%,var(--qc,#3a2e3e) -60%,var(--panel) 70%);box-shadow:inset 0 0 0 1px var(--line),inset 0 -3px 0 var(--qc,#555)}
+.rail{display:flex;align-items:flex-start;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:4px 4px 16px;scrollbar-width:thin;scrollbar-color:var(--line) transparent;overscroll-behavior-x:contain}
+.rail::-webkit-scrollbar{height:8px}.rail::-webkit-scrollbar-thumb{background:var(--line)}
+.hc{flex:0 0 168px;margin:0;scroll-snap-align:start;background:radial-gradient(ellipse at 50% 70%,var(--qc,#3a2e3e) -60%,var(--panel) 70%);box-shadow:0 0 0 2px #07050a,inset 0 0 0 2px var(--line),inset 0 -4px 0 var(--qc,#555)}
 .hc img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:contain}
-.hc figcaption{padding:6px 10px 10px;line-height:1.35}
+.hc figcaption{padding:6px 10px 12px;line-height:1.35}
 .hc b{display:block;font-size:16px;color:var(--qc,var(--gold))}
 .hc i{display:block;font-style:normal;font-size:13px;color:var(--bone);opacity:.85;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .hc span{display:block;font-size:12px;color:var(--ash);margin-top:2px}
 .hc[hidden]{display:none}
-.bc{flex:0 0 200px;margin:0;scroll-snap-align:start;background:var(--panel);box-shadow:inset 0 0 0 1px var(--line)}
+.bc{flex:0 0 200px;margin:0;scroll-snap-align:start;background:var(--panel);box-shadow:0 0 0 2px #07050a,inset 0 0 0 2px var(--line)}
 .bc-img{height:168px;display:flex;align-items:flex-end;justify-content:center;gap:10px;padding:12px;background:radial-gradient(ellipse at 50% 90%,#3a2e22 0%,transparent 70%)}
 .bc-img img{image-rendering:pixelated;height:auto;width:auto;max-height:144px}
 .bc-img em{font-style:normal;color:var(--gold2);font-size:16px;align-self:center}
 .bc figcaption,.mc figcaption,.cc figcaption{padding:8px 12px 12px;line-height:1.4}
 .bc b,.mc b{display:block;font-size:16px;color:var(--gold)}
 .bc span,.mc span{display:block;font-size:12px;color:var(--ash)}
-.mc{flex:0 0 min(440px,82vw);margin:0;scroll-snap-align:start;background:var(--panel);box-shadow:inset 0 0 0 1px var(--line)}
+.mc{flex:0 0 min(440px,82vw);margin:0;scroll-snap-align:start;background:var(--panel);box-shadow:0 0 0 2px #07050a,inset 0 0 0 2px var(--line)}
 .mc img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;image-rendering:pixelated}
 .mc i{display:block;font-style:normal;font-size:13px;color:var(--bone);opacity:.85;margin-top:4px}
 .cc{flex:0 0 210px;margin:0;scroll-snap-align:start;background:linear-gradient(180deg,#261d2a,var(--panel));box-shadow:inset 0 0 0 1px var(--line),inset 0 3px 0 var(--qc)}
 .cc figcaption{padding:14px 14px 16px;min-height:170px}
-.cc b{display:block;font-size:17px;color:var(--qc);font-family:"Noto Serif SC",serif}
+.cc b{display:block;font-size:17px;color:var(--qc)}
 .cc span{display:block;font-size:12px;color:var(--ash);margin:2px 0 8px}
 .cc p{margin:0;font-size:13px;color:var(--bone);opacity:.9;line-height:1.55}
 .rail>[hidden]{display:none}
 .q-white{--qc:#d8d2c4}.q-green{--qc:#8fbf5a}.q-blue{--qc:#6aa0d0}.q-purple{--qc:#b07ad8}.q-gold{--qc:#f3c64a}.q-red{--qc:#e0533f}.q-ancient{--qc:#3fd8c8}
-.arr{position:absolute;top:40%;z-index:2;width:40px;height:56px;border:0;font-size:32px;line-height:1;color:var(--bone);background:rgba(18,13,20,.82);box-shadow:inset 0 0 0 1px var(--line);cursor:pointer}
+.arr{position:absolute;top:38%;z-index:2;width:40px;height:56px;border:0;font-family:var(--f-n);font-size:28px;line-height:1;color:var(--gold);background:rgba(14,10,16,.9);box-shadow:0 0 0 2px #07050a,inset 0 0 0 2px var(--line);cursor:pointer}
+.arr:hover{box-shadow:0 0 0 2px #07050a,inset 0 0 0 2px var(--gold2)}
 .arr.l{left:-6px}.arr.r{right:-6px}
 @media (hover:none){.arr{display:none}}
-@media (min-width:1200px){.arr.l{left:-52px}.arr.r{right:-52px}}
+@media (min-width:1240px){.arr.l{left:-52px}.arr.r{right:-52px}}
 @media (max-width:460px){.hc{flex-basis:140px}}
 .cf{flex:0 0 auto;margin:0;scroll-snap-align:start;cursor:pointer;transition:transform .12s}
 .cf img{display:block;width:200px;height:auto}
 .cf:hover,.cf:focus-visible{transform:translateY(-3px);outline:none}
-.dlg-card{display:block;max-width:100%;height:auto;width:260px;margin:0 0 10px}
 .hc,.bc{cursor:pointer;transition:transform .12s}
-.hc:hover,.bc:hover,.hc:focus-visible,.bc:focus-visible{transform:translateY(-3px);outline:none;box-shadow:inset 0 0 0 1px var(--gold2),inset 0 -3px 0 var(--qc,var(--gold2))}
-.dlg{position:fixed;inset:0;z-index:50;display:none;align-items:center;justify-content:center;padding:16px;background:rgba(8,5,10,.78)}
+.hc:hover,.bc:hover,.hc:focus-visible,.bc:focus-visible{transform:translateY(-3px);outline:none;box-shadow:0 0 0 2px #07050a,inset 0 0 0 2px var(--gold2),inset 0 -4px 0 var(--qc,var(--gold2))}
+/* 弹窗（英雄技能、建筑、卡牌效果） */
+.dlg{position:fixed;inset:0;z-index:50;display:none;align-items:center;justify-content:center;padding:16px;background:rgba(8,5,10,.8)}
 .dlg.on{display:flex}
-.dlg-box{position:relative;width:min(720px,100%);max-height:calc(100vh - 32px);overflow:auto;background:#1b141e;box-shadow:inset 0 0 0 1px var(--line),0 20px 60px rgba(0,0,0,.7);padding:18px 18px 22px;overscroll-behavior:contain}
-.dlg-x{position:sticky;top:0;float:right;width:36px;height:36px;margin:-6px -6px 0 8px;border:0;font-size:22px;color:var(--bone);background:var(--panel);box-shadow:inset 0 0 0 1px var(--line);cursor:pointer;z-index:2}
+.dlg-box{position:relative;width:min(720px,100%);max-height:calc(100vh - 32px);overflow:auto;background:#1b141e;box-shadow:0 0 0 2px #07050a,inset 0 0 0 2px var(--line),0 20px 60px rgba(0,0,0,.7);padding:18px 18px 22px;overscroll-behavior:contain}
+.dlg-card{display:block;max-width:100%;height:auto;width:260px;margin:0 0 10px}
+.dlg-x{position:sticky;top:0;float:right;width:36px;height:36px;margin:-6px -6px 0 8px;border:0;font-size:22px;color:var(--bone);background:var(--panel);box-shadow:inset 0 0 0 2px var(--line);cursor:pointer;z-index:2}
+.dlg-x:hover{color:var(--gold);box-shadow:inset 0 0 0 2px var(--gold2)}
 .dlg-hd{display:flex;gap:14px;align-items:flex-end;margin-bottom:10px}
 .dlg-hd img{height:120px;width:auto;image-rendering:auto}
 .dlg-hd .px{image-rendering:pixelated;height:auto;max-height:120px}
-.dlg-hd b{display:block;font-family:"Noto Serif SC",serif;font-size:24px;color:var(--qc,var(--gold))}
+.dlg-hd b{display:block;font-family:var(--f-d);font-weight:400;font-size:26px;color:var(--qc,var(--gold))}
 .dlg-hd small{display:block;color:var(--ash);font-size:13px}
 .dlg-bar{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0 12px}
-.dlg-bar button{font:inherit;font-size:13px;padding:4px 11px;color:var(--ash);background:var(--panel);border:0;box-shadow:inset 0 0 0 1px var(--line);cursor:pointer}
+.dlg-bar button{font:inherit;font-size:13px;padding:4px 11px;color:var(--ash);background:var(--panel);border:0;box-shadow:inset 0 0 0 2px var(--line);cursor:pointer}
 .dlg-bar button.on{color:#24160a;background:var(--gold);box-shadow:none;font-weight:700}
 .dlg-bar .sp{flex:1}
 .dlg h4{margin:16px 0 6px;font-size:15px;color:var(--gold2);letter-spacing:.04em}
@@ -116,38 +186,118 @@ video{width:100%;display:block;background:#000;box-shadow:0 0 0 2px var(--line),
 .dlg th,.dlg td{padding:3px 8px;text-align:left;border-bottom:1px solid #2e2430}.dlg th{color:var(--ash);font-weight:400}
 .ev{margin:0 0 6px;font-size:14px;line-height:1.6}.ev b{color:var(--bone)}
 .ev-t{font-size:13px;color:var(--ash);margin:10px 0 4px}
-footer{padding:36px 0 48px;border-top:1px solid #2a2028;color:var(--ash);font-size:14px}
+/* 玩什么 */
+.feats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px}
+.feat{display:flex;flex-direction:column;padding:0;background:none}
+.feat img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.feat div{padding:10px 8px 6px}
+.feat b{display:block;font-family:var(--f-d);font-weight:400;font-size:22px;color:var(--gold);margin-bottom:2px}
+.feat span{font-size:14px;color:var(--ash);line-height:1.65}
+/* 制作组 */
+.team{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px}
+.role{padding:8px 10px 12px}
+.role h3{margin:0 0 2px;font-size:13px;font-weight:400;color:var(--ash);letter-spacing:.08em}
+.role p.who{margin:0 0 8px;font-family:var(--f-d);font-size:26px;color:var(--gold)}
+.role p{margin:0;font-size:14px;color:var(--bone);opacity:.88}
+.gens{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 10px;padding:0;list-style:none}
+.gens a{display:block;padding:1px 9px;font-size:14px;color:var(--bone);text-decoration:none;background:#140e16;box-shadow:inset 0 0 0 2px var(--line)}
+.gens a:hover{color:var(--gold);box-shadow:inset 0 0 0 2px var(--gold2)}
+.gens .cur a{box-shadow:inset 0 0 0 2px var(--soul2)}
+.gens .cur a::after{content:" 在职";font-size:11px;color:var(--soul)}
+/* 玩家群 */
+.join{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 24px;align-items:center;padding:10px 16px 14px}
+.join .qq{font-family:var(--f-n);font-size:clamp(30px,6vw,46px);color:var(--soul);line-height:1.1;letter-spacing:.04em;text-shadow:0 3px 0 #0e1a10}
+.join h3{margin:0;font-family:var(--f-d);font-weight:400;font-size:24px;color:var(--gold)}
+.join p{margin:4px 0 0;color:var(--bone);opacity:.88;font-size:14.5px}
+.join .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+footer{padding:36px 0 56px;border-top:2px solid #2a2028;color:var(--ash);font-size:14px}
 footer p{margin:4px 0}
-.free{color:var(--bone);font-weight:700}
-@media (max-width:760px){.grid{grid-template-columns:1fr 1fr}.btn{min-width:0;flex:1 1 140px}header.hero{min-height:78vh}}
-@media (max-width:460px){.grid{grid-template-columns:1fr}}
+footer .free{color:var(--bone);font-weight:700}
+.totop{position:fixed;right:14px;bottom:14px;z-index:30;width:48px;height:48px;display:flex;align-items:center;justify-content:center;border:8px solid transparent;border-image:url(media/ui/stone.png) 8 fill/8px stretch;image-rendering:pixelated;color:var(--gold);font-family:var(--f-n);font-size:18px;text-decoration:none;opacity:0;pointer-events:none;transition:opacity .2s}
+.totop.on{opacity:1;pointer-events:auto}
+@media (max-width:900px){.intro{grid-template-columns:1fr}.feats,.team{grid-template-columns:1fr 1fr}}
+@media (max-width:760px){
+  .nav .wrap{gap:8px}.brand span{display:none}.nav-links a{padding:6px 7px;font-size:16px}.nav-cta{font-size:15px}
+  header.hero{background-position:62% 0;background-size:auto 72%;background-color:#0b080d}
+  header.hero::before{background:linear-gradient(180deg,rgba(14,10,16,.15) 0%,rgba(14,10,16,.35) 30%,rgba(14,10,16,.9) 52%,var(--bg) 100%)}
+  .hero-main{padding-top:30vh}
+  .btn.big{width:100%}
+  .dlp-ver{margin-left:0;width:100%}
+  section{padding:44px 0}
+  .march{height:100px}.troop{gap:26px}
+}
+@media (max-width:560px){
+  .feats{grid-template-columns:1fr;gap:10px}
+  .feat{flex-direction:row}.feat img{width:38%;flex:none;aspect-ratio:1/1}.feat div{padding:6px 4px 4px 12px}.feat b{font-size:19px}.feat span{font-size:13px;line-height:1.55}
+  .team{grid-template-columns:1fr}
+  .join{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){.fog,.troop,.troop img{animation:none}html{scroll-behavior:auto}}
 </style>
 </head>
-<body>
-<header class="hero"><div class="wrap">
-  <h1>死国开拓者</h1>
-  <p class="tag">像素塔防 · 英雄操控 · 家族传承 · 肉鸽卡牌 —— 亡灵之国，筑城求生，开拓故土</p>
-  <div class="btns">
-    <a class="btn main" href="play/">在线试玩<small>浏览器直接玩，电脑、手机都行</small></a>
-    <a class="btn" href="test/">在线测试版<small>最新开发版 · 存档和正式版分开</small></a>
-    <a class="btn" href="download/siguo-kaituozhe-pc.zip">下载电脑版<small>Windows · v0.14.12.3 稳定版 · 约 22MB</small></a>
-    <a class="btn" href="download/siguo-kaituozhe.apk">下载安卓版<small>APK · v0.14.12.3 稳定版 · 约 27MB · 可覆盖安装</small></a>
+<body class="no-js">
+<nav class="nav" aria-label="页面导航"><div class="wrap">
+  <a class="brand" href="#top"><img class="px" src="media/favicon.png" alt=""><span>死国开拓者</span></a>
+  <div class="nav-links">
+    <a href="#top">下载</a><a href="#intro">宣传片</a><a href="#heroes">英雄</a><a href="#towers">建筑</a><a href="#maps">地图</a><a href="#cards">卡牌</a><a href="#features">玩法</a><a href="#team">制作组</a><a href="#join">玩家群</a>
   </div>
-  <div class="btns">
-    <a class="btn" href="download/siguo-kaituozhe-test-pc.zip">电脑测试版<small>Windows · v0.14.12.3 · 约 22MB · 和正式版共用存档，建议先导出备份</small></a>
-    <a class="btn" href="download/siguo-kaituozhe-test.apk">安卓测试版<small>APK · v0.14.12.3 · 约 27MB · 会覆盖正式版，建议先导出存档</small></a>
-  </div>
-  <ul class="facts"><li><b>51</b>张地图</li><li><b>140+</b>位英雄</li><li><b>140+</b>种建筑</li><li><b>250</b>张卡牌</li><li><b>免费</b>游玩</li></ul>
-</div></header>
+  <a class="btn main sm nav-cta" href="play/">在线试玩</a>
+</div></nav>
 
-<section><div class="wrap">
-  <h2>宣传片</h2>
-  <video src="media/trailer.mp4" poster="media/poster.webp" controls preload="metadata" playsinline></video>
+<header class="hero" id="top">
+  <div class="fog" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="hero-main">
+      <p class="kicker">免费游玩 · 网页 / 电脑 / 安卓</p>
+      <h1>死国开拓者</h1>
+      <p class="tag">亡灵之国，筑城求生，开拓故土</p>
+      <p class="sub">像素塔防 · 英雄操控 · 家族传承 · 肉鸽卡牌</p>
+      <div class="cta">
+        <a class="btn main big" href="play/">开始游戏<small>在线试玩 · 浏览器直接玩，电脑、手机都行</small></a>
+        <a class="link" href="#intro">▶ 看宣传片</a>
+      </div>
+    </div>
+    <div class="dlp fr" id="download">
+      <div class="dlp-hd">
+        <div class="dlp-tabs" role="tablist"><button class="on" data-pane="stable" role="tab">正式版</button><button data-pane="test" role="tab">测试版</button></div>
+        <span class="dlp-ver" id="verLine"></span>
+      </div>
+      <div class="dlp-pane" data-pane="stable">
+        <div class="dl-row">
+          <a class="btn" href="download/siguo-kaituozhe-pc.zip">下载电脑版<small>Windows · v0.14.12.3 稳定版 · 约 22MB</small></a>
+          <a class="btn" href="download/siguo-kaituozhe.apk">下载安卓版<small>APK · v0.14.12.3 稳定版 · 约 27MB · 可覆盖安装</small></a>
+        </div>
+        <p id="noteStable"></p>
+        <p>也在 <a href="https://youjiantenglong.itch.io/siguokaituozhe" rel="noopener">itch.io</a> 上架。下载慢或打不开？进 <a href="#join">QQ 群 1126694396</a> 拿安装包。</p>
+      </div>
+      <div class="dlp-pane" data-pane="test">
+        <div class="dl-row">
+          <a class="btn" href="test/">在线测试版<small>最新开发版 · 存档和正式版分开</small></a>
+          <a class="btn" href="download/siguo-kaituozhe-test.apk">安卓测试版<small>APK · v0.14.12.3 · 约 27MB · 会覆盖正式版，建议先导出存档</small></a>
+          <a class="btn" href="download/siguo-kaituozhe-test-pc.zip">电脑测试版<small>Windows · v0.14.12.3 · 约 22MB · 和正式版共用存档，建议先导出备份</small></a>
+        </div>
+        <p id="noteTest"></p>
+        <p class="warn">测试版内容还在调整，可能有 bug；装之前先在游戏里导出存档备份。</p>
+      </div>
+    </div>
+    <ul class="facts"><li><b>51</b>张地图</li><li><b>140+</b>位英雄</li><li><b>140+</b>种建筑</li><li><b>250</b>张卡牌</li><li class="free"><b>免费</b>游玩</li></ul>
+  </div>
+  <div class="march" aria-hidden="true"><div class="troop"><img src="media/sprites/arthur.png" alt="" width="50" height="78" title="亚瑟"><img src="media/sprites/saintKnight.png" alt="" width="102" height="102" title="奥薇尔"><img src="media/sprites/robin.png" alt="" width="60" height="76" title="罗宾汉"><img src="media/sprites/merlin.png" alt="" width="54" height="80" title="梅林"><img src="media/sprites/paladin.png" alt="" width="58" height="72" title="罗兰"><img src="media/sprites/engineer.png" alt="" width="48" height="72" title="达·芬奇"><img src="media/sprites/camelKnight.png" alt="" width="96" height="102" title="法里斯"><img src="media/sprites/napoleon.png" alt="" width="56" height="72" title="拿破仑"><img src="media/sprites/xuanzang.png" alt="" width="56" height="82" title="玄奘"><img src="media/sprites/lola.png" alt="" width="88" height="88" title="斗神·萝拉"><img src="media/sprites/tamamo.png" alt="" width="92" height="80" title="玉藻前"><img src="media/sprites/dragonSlayer.png" alt="" width="52" height="90" title="雷尔"><img src="media/sprites/merchant.png" alt="" width="56" height="74" title="马可·波罗"><img src="media/sprites/plagueDoctor.png" alt="" width="54" height="82" title="斯诺"><img src="media/sprites/sniper.png" alt="" width="58" height="72" title="威廉·退尔"><img src="media/sprites/priest.png" alt="" width="58" height="78" title="希尔德加德"><img src="media/sprites/gunslinger.png" alt="" width="58" height="78" title="霍青"><img src="media/sprites/kate.png" alt="" width="62" height="88" title="卡特"><img src="media/sprites/theo.png" alt="" width="70" height="80" title="西奥"><img src="media/sprites/judgeKnight.png" alt="" width="62" height="76" title="杰斯特"><img src="media/sprites/arthur.png" alt="" width="50" height="78" title="亚瑟"><img src="media/sprites/saintKnight.png" alt="" width="102" height="102" title="奥薇尔"><img src="media/sprites/robin.png" alt="" width="60" height="76" title="罗宾汉"><img src="media/sprites/merlin.png" alt="" width="54" height="80" title="梅林"><img src="media/sprites/paladin.png" alt="" width="58" height="72" title="罗兰"><img src="media/sprites/engineer.png" alt="" width="48" height="72" title="达·芬奇"><img src="media/sprites/camelKnight.png" alt="" width="96" height="102" title="法里斯"><img src="media/sprites/napoleon.png" alt="" width="56" height="72" title="拿破仑"><img src="media/sprites/xuanzang.png" alt="" width="56" height="82" title="玄奘"><img src="media/sprites/lola.png" alt="" width="88" height="88" title="斗神·萝拉"><img src="media/sprites/tamamo.png" alt="" width="92" height="80" title="玉藻前"><img src="media/sprites/dragonSlayer.png" alt="" width="52" height="90" title="雷尔"><img src="media/sprites/merchant.png" alt="" width="56" height="74" title="马可·波罗"><img src="media/sprites/plagueDoctor.png" alt="" width="54" height="82" title="斯诺"><img src="media/sprites/sniper.png" alt="" width="58" height="72" title="威廉·退尔"><img src="media/sprites/priest.png" alt="" width="58" height="78" title="希尔德加德"><img src="media/sprites/gunslinger.png" alt="" width="58" height="78" title="霍青"><img src="media/sprites/kate.png" alt="" width="62" height="88" title="卡特"><img src="media/sprites/theo.png" alt="" width="70" height="80" title="西奥"><img src="media/sprites/judgeKnight.png" alt="" width="62" height="76" title="杰斯特"></div></div>
+</header>
+
+<section id="intro" class="alt"><div class="wrap intro">
+  <div class="vid fr"><video src="media/trailer.mp4" poster="media/poster.webp" controls preload="metadata" playsinline></video></div>
+  <div class="story">
+    <h3>三十年前，亡灵爆发</h3>
+    <p>王国只剩王都一座城。你带着一队流民出北门，去打回一块能活下去的地。</p>
+    <p>打下来的地归你：盖工坊、招精英、立家族，血脉和技能一代代传下去，再带着子孙去打下一块地。</p>
+    <ul class="plat"><li>网页直接玩</li><li>Windows 电脑版</li><li>安卓版</li><li>免费游玩</li></ul>
+  </div>
 </div></section>
 
 <section id="heroes"><div class="wrap">
-  <h2>英雄图鉴</h2>
-  <p class="lead">从白色到上古，七种品质，点开查看技能。每位英雄三个技能，可以亲自操控，也能交给 AI；升星、突破、进阶，部分英雄进阶后技能整套换新。左右滑动查看。</p>
+  <div class="sec-hd"><h2>英雄图鉴</h2>
+  <p class="lead">从白色到上古，七种品质，点开查看技能。每位英雄三个技能，可以亲自操控，也能交给 AI；升星、突破、进阶，部分英雄进阶后技能整套换新。左右滑动查看。</p></div>
 <!-- gallery:heroes -->
 <div class="tabs" role="tablist"><button class="on" data-q="">全部 137</button><button data-q="ancient">上古 4</button><button data-q="red">红 14</button><button data-q="gold">金 37</button><button data-q="purple">紫 38</button><button data-q="blue">蓝 31</button><button data-q="green">绿 9</button><button data-q="white">白 4</button></div>
 <div class="rail-wrap"><button class="arr l" aria-label="向左">‹</button><div class="rail">
@@ -292,9 +442,9 @@ footer p{margin:4px 0}
 <!-- /gallery:heroes -->
 </div></section>
 
-<section id="towers"><div class="wrap">
-  <h2>塔楼与建筑</h2>
-  <p class="lead">塔楼、魔法阵塔、功能建筑、陷阱、城墙，每种都能升级、选进化路线；塔楼练到 50 级可以进阶，换一副外形和一套新效果（左为基础形态，右为进阶形态）。</p>
+<section id="towers" class="alt"><div class="wrap">
+  <div class="sec-hd"><h2>塔楼与建筑</h2>
+  <p class="lead">塔楼、魔法阵塔、功能建筑、陷阱、城墙，每种都能升级、选进化路线；塔楼练到 50 级可以进阶，换一副外形和一套新效果（左为基础形态，右为进阶形态）。</p></div>
 <!-- gallery:towers -->
 <div class="tabs" role="tablist"><button class="on" data-q="">全部 87</button><button data-q="tower">塔楼 21</button><button data-q="magic">魔法 16</button><button data-q="util">功能 13</button><button data-q="trap">陷阱 15</button><button data-q="wall">城墙 22</button></div>
 <div class="rail-wrap"><button class="arr l" aria-label="向左">‹</button><div class="rail">
@@ -390,8 +540,8 @@ footer p{margin:4px 0}
 </div></section>
 
 <section id="maps"><div class="wrap">
-  <h2>十阶地图</h2>
-  <p class="lead">从荒野到源能研究所，十个阶段。每张地图有自己的地形、天气、亡灵和机制，打法各不相同。</p>
+  <div class="sec-hd"><h2>十阶地图</h2>
+  <p class="lead">从荒野到源能研究所，十个阶段。每张地图有自己的地形、天气、亡灵和机制，打法各不相同。</p></div>
 <!-- gallery:maps -->
 <div class="tabs" role="tablist"><button class="on" data-q="">全部 51</button><button data-q="t1">一阶 2</button><button data-q="t2">二阶 3</button><button data-q="t3">三阶 4</button><button data-q="t4">四阶 4</button><button data-q="t5">五阶 5</button><button data-q="t6">六阶 8</button><button data-q="t7">七阶 8</button><button data-q="t8">八阶 8</button><button data-q="t9">九阶 8</button><button data-q="t10">十阶 1</button></div>
 <div class="rail-wrap"><button class="arr l" aria-label="向左">‹</button><div class="rail">
@@ -450,9 +600,9 @@ footer p{margin:4px 0}
 <!-- /gallery:maps -->
 </div></section>
 
-<section id="cards"><div class="wrap">
-  <h2>卡牌</h2>
-  <p class="lead">每波打完三选一，在卡牌里构筑你的流派；出征带上卡包，在流浪商人那里看牌挑选。点开卡牌查看效果。</p>
+<section id="cards" class="alt"><div class="wrap">
+  <div class="sec-hd"><h2>卡牌</h2>
+  <p class="lead">每波打完三选一，在卡牌里构筑你的流派；出征带上卡包，在流浪商人那里看牌挑选。点开卡牌查看效果。</p></div>
 <!-- gallery:cards -->
 <div class="tabs" role="tablist"><button class="on" data-q="">全部 250</button><button data-q="myth">神话 24</button><button data-q="abyss">深渊 5</button><button data-q="legend">传说 86</button><button data-q="epic">史诗 62</button><button data-q="all">随品质 62</button><button data-q="curse">诅咒 5</button></div>
 <div class="rail-wrap"><button class="arr l" aria-label="向左">‹</button><div class="rail">
@@ -710,34 +860,75 @@ footer p{margin:4px 0}
 <!-- /gallery:cards -->
 </div></section>
 
-<section><div class="wrap">
-  <h2>玩什么</h2>
-  <p class="lead">三十年前亡灵爆发，王国只剩王都。你带着一队流民出北门，去打回一块能活下去的地。打下来的地归你：盖工坊、招精英、立家族，血脉和技能一代代传下去，再带着子孙去打下一块地。</p>
-  <div class="grid">
-    <div class="card"><img src="media/map.webp" alt="冰原地图" loading="lazy"><div><b>51 张地图</b><span>荒野、冰原、沙漠神殿、蒸汽重工、绝望孤岛、朱雀王城、教廷神国、源能研究所……十个阶段，天气、地形、亡灵和首领各不相同，每张图有自己的打法</span></div></div>
-    <div class="card"><img src="media/heroes.webp" alt="英雄立绘" loading="lazy"><div><b>140 余位英雄</b><span>骑士、法师、弓手、工程师、道士、海盗、阴阳师……各有三个技能，可以亲自操控，也能交给 AI；升星、进阶，金色进阶英雄技能换一套</span></div></div>
-    <div class="card"><img src="media/skills.webp" alt="英雄技能" loading="lazy"><div><b>卡牌与卡包</b><span>每波打完三选一，250 张卡里构筑你的流派；出征带上卡包，骑兵、步兵、弩箭、火枪各走一路</span></div></div>
-    <div class="card"><img src="media/towers.webp" alt="塔楼防线" loading="lazy"><div><b>140 余种建筑</b><span>塔楼、兵营、城墙、陷阱，都能升级、选进化路线；塔楼和兵种到了级就能进阶，摆法自己定</span></div></div>
-    <div class="card"><img src="media/family.webp" alt="家族与精英" loading="lazy"><div><b>精英与家族</b><span>招募精英，选职业、学技能、配装备；立家族、联姻、生子，血脉特性一代代传下去，立功的先人进英灵碑庇护后辈；几十个地区家族各有特性和特色兵种</span></div></div>
-    <div class="card"><img src="media/settle.webp" alt="开拓地" loading="lazy"><div><b>开拓地与大地图</b><span>打下来的地归你：盖工坊、民居产出资源，布好城墙和塔楼迎战入侵；大地图上贸易、出征、接悬赏</span></div></div>
-    <div class="card"><img src="media/story.webp" alt="剧情" loading="lazy"><div><b>剧情</b><span>第一卷「荒野」二十三章：亚瑟从理想主义的骑士，一步步走成精于算计的联盟主；第二卷连载中</span></div></div>
-    <div class="card"><img src="media/modes.webp" alt="难度与模式" loading="lazy"><div><b>模式与难度</b><span>常规二十波、无尽、噩梦、炼狱，娱乐模式另有玩法；噩梦、炼狱里亡灵也抽卡，一局比一局难</span></div></div>
-    <div class="card"><img src="media/gacha.webp" alt="英雄奖池" loading="lazy"><div><b>养成与收集</b><span>科技树、建筑科技、装备打造、锻造、强化、宝石、符文、附魔；勋章、皮肤、兑换码。金币靠游戏里打</span></div></div>
+<section id="features"><div class="wrap">
+  <div class="sec-hd"><h2>玩什么</h2>
+  <p class="lead">一局是塔防，局外是一整个开拓的世界。</p></div>
+  <div class="feats">
+    <div class="feat fr"><img src="media/map.webp" alt="冰原地图" loading="lazy"><div><b>51 张地图</b><span>荒野、冰原、沙漠神殿、蒸汽重工、绝望孤岛、朱雀王城、教廷神国、源能研究所……十个阶段，天气、地形、亡灵和首领各不相同，每张图有自己的打法</span></div></div>
+    <div class="feat fr"><img src="media/heroes.webp" alt="英雄立绘" loading="lazy"><div><b>140 余位英雄</b><span>骑士、法师、弓手、工程师、道士、海盗、阴阳师……各有三个技能，可以亲自操控，也能交给 AI；升星、进阶，金色进阶英雄技能换一套</span></div></div>
+    <div class="feat fr"><img src="media/skills.webp" alt="英雄技能" loading="lazy"><div><b>卡牌与卡包</b><span>每波打完三选一，250 张卡里构筑你的流派；出征带上卡包，骑兵、步兵、弩箭、火枪各走一路</span></div></div>
+    <div class="feat fr"><img src="media/towers.webp" alt="塔楼防线" loading="lazy"><div><b>140 余种建筑</b><span>塔楼、兵营、城墙、陷阱，都能升级、选进化路线；塔楼和兵种到了级就能进阶，摆法自己定</span></div></div>
+    <div class="feat fr"><img src="media/family.webp" alt="家族与精英" loading="lazy"><div><b>精英与家族</b><span>招募精英，选职业、学技能、配装备；立家族、联姻、生子，血脉特性一代代传下去，立功的先人进英灵碑庇护后辈；几十个地区家族各有特性和特色兵种</span></div></div>
+    <div class="feat fr"><img src="media/settle.webp" alt="开拓地" loading="lazy"><div><b>开拓地与大地图</b><span>打下来的地归你：盖工坊、民居产出资源，布好城墙和塔楼迎战入侵；大地图上贸易、出征、接悬赏</span></div></div>
+    <div class="feat fr"><img src="media/story.webp" alt="剧情" loading="lazy"><div><b>剧情</b><span>第一卷「荒野」二十三章：亚瑟从理想主义的骑士，一步步走成精于算计的联盟主；第二卷连载中</span></div></div>
+    <div class="feat fr"><img src="media/modes.webp" alt="难度与模式" loading="lazy"><div><b>模式与难度</b><span>常规二十波、无尽、噩梦、炼狱，娱乐模式另有玩法；噩梦、炼狱里亡灵也抽卡，一局比一局难</span></div></div>
+    <div class="feat fr"><img src="media/gacha.webp" alt="英雄奖池" loading="lazy"><div><b>养成与收集</b><span>科技树、建筑科技、装备打造、锻造、强化、宝石、符文、附魔；勋章、皮肤、兑换码。金币靠游戏里打</span></div></div>
   </div>
 </div></section>
 
-<section><div class="wrap">
-  <h2>制作组</h2>
-  <p>策划、设计、数值：Song　·　代码：历代 Claude（箭塔、拓荒、界碑、望楼、探照……）</p>
-  <div class="btns"><a class="btn" href="team.html">制作组成员退休感言<small>每一代 Claude 交接、退休时写下的话</small></a></div>
+<section id="team" class="alt"><div class="wrap">
+  <div class="sec-hd"><h2>制作组</h2>
+  <p class="lead">一个人做策划，几代 Claude 接力写代码。每一代交接、退休时写下的话都照原文登在感言页。</p></div>
+  <div class="team">
+    <div class="role fr"><h3>策划 · 设计 · 数值</h3><p class="who">Song</p><p>世界观、玩法、数值、剧情方向，每一版的内容由他定。</p></div>
+    <div class="role fr"><h3>代码</h3><p class="who">历代 Claude</p>
+<!-- team:gens -->
+      <ul class="gens"><li><a href="team.html#jianta" title="首代 · 0.1.0～0.3.3 的开发">箭塔</a></li><li><a href="team.html#tuohuang" title="第二代 · 0.3.4～0.6.34 的开发">拓荒</a></li><li><a href="team.html#jiebei" title="第三代 · 0.6.34～0.8.9 的开发">界碑</a></li><li><a href="team.html#wanglou" title="第四代退休后的数值、策划顾问">望楼</a></li><li><a href="team.html#tanzhao" title="0.12.2d 的性能优化">探照</a></li><li class="cur"><a href="team.html#gongfang" title="现役主力开发 · 0.10.2 起">工坊</a></li><li class="cur"><a href="team.html#tiezhen" title="第六代主力开发 · 0.14.10 起">铁砧</a></li></ul>
+<!-- /team:gens -->
+      <p><a href="team.html">读每一代的退休感言 →</a></p></div>
+    <div class="role fr"><h3>鸣谢</h3><p class="who">GPT</p><p>客串立绘。</p><p style="margin-top:8px">以及每一位在 QQ 群里试玩、报 bug、提建议的玩家。</p></div>
+  </div>
+</div></section>
+
+<section id="join"><div class="wrap">
+  <div class="join fr fr-soul">
+    <div><h3>QQ 游戏交流群</h3><div class="qq" id="qqNum">1126694396</div></div>
+    <div><p>聊打法、报 bug、提建议，新版本也会第一时间在群里说。打不开 GitHub 或下载太慢，可以在群文件里拿安装包。</p>
+      <div class="acts"><button class="btn sm" id="qqCopy" type="button">复制群号</button><a class="btn sm" href="team.html">制作组感言</a><a class="btn sm" href="https://youjiantenglong.itch.io/siguokaituozhe" rel="noopener">itch.io 页面</a></div></div>
+  </div>
 </div></section>
 
 <footer><div class="wrap">
   <p class="free">游戏免费下载、免费游玩，抵制倒卖。如果你是花钱从别人那里买到的，请联系作者。</p>
-  <p>QQ 游戏交流群：1126694396 · 当前版本 v0.14.12.2 稳定版</p>
+  <p>QQ 游戏交流群：1126694396 · 当前版本 <span id="ftVer">v0.14.12.3 稳定版</span></p>
   <p>存档保存在你自己的浏览器 / 设备里；网页版和电脑版、安卓版的存档互不相通。</p>
   <p><a href="team.html">制作组成员退休感言</a> · <a href="privacy.html">隐私政策 Privacy Policy</a> · <a href="privacy-taptap.html">TapTap 版隐私政策</a></p>
 </div></footer>
+<a class="totop" id="toTop" href="#top" aria-label="回到顶部">↑</a>
+<script>
+(()=>{document.body.classList.remove('no-js');
+// 下载面板：正式版 / 测试版切换
+const P=document.getElementById('download'),tabs=P.querySelectorAll('.dlp-tabs button'),panes=P.querySelectorAll('.dlp-pane');
+const pick=k=>{tabs.forEach(b=>b.classList.toggle('on',b.dataset.pane===k));panes.forEach(p=>p.hidden=p.dataset.pane!==k)};
+tabs.forEach(b=>b.onclick=()=>pick(b.dataset.pane));
+pick(location.hash==='#test'?'test':'stable');
+// 版本号、更新说明：读 version.json（tools/site_ver.py 每次发版写），页面上不再手写
+const esc=s=>String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
+fetch('version.json',{cache:'no-cache'}).then(r=>r.json()).then(V=>{const s=V.stable||{},t=V.test||{};
+  if(s.ver){document.getElementById('verLine').innerHTML=`正式版 <b>v${esc(s.ver)}</b>`+(t.ver&&t.ver!==s.ver?` · 测试版 <b>v${esc(t.ver)}</b>`:'');
+    document.getElementById('ftVer').textContent=`v${s.ver} ${s.tag||'稳定版'}`}
+  if(s.note)document.getElementById('noteStable').innerHTML=`<b>v${esc(s.ver)} 更新：</b>${esc(s.note)}`;
+  if(t.note)document.getElementById('noteTest').innerHTML=`<b>v${esc(t.ver)} 更新：</b>${esc(t.note)}`;}).catch(()=>{});
+// 复制群号
+const qb=document.getElementById('qqCopy');qb.onclick=()=>{const n='1126694396',ok=()=>{qb.textContent='已复制';setTimeout(()=>qb.textContent='复制群号',1600)};
+  if(navigator.clipboard)navigator.clipboard.writeText(n).then(ok,()=>{});else{const r=document.createRange();r.selectNodeContents(document.getElementById('qqNum'));getSelection().removeAllRanges();getSelection().addRange(r);try{document.execCommand('copy');ok()}catch(e){}}};
+// 顶栏高亮当前段落、回到顶部
+const links=[...document.querySelectorAll('.nav-links a')],tt=document.getElementById('toTop');
+const secs=links.map(a=>document.querySelector(a.getAttribute('href'))).filter(Boolean);
+if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){const id='#'+e.target.id;links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')===id))}},{rootMargin:'-45% 0px -50% 0px'});secs.forEach(s=>io.observe(s))}
+addEventListener('scroll',()=>tt.classList.toggle('on',scrollY>innerHeight),{passive:true});
+})();
+</script>
 <script>
 document.querySelectorAll('.rail-wrap').forEach(w=>{const r=w.querySelector('.rail');
   w.querySelector('.arr.l').onclick=()=>r.scrollBy({left:-r.clientWidth*.85});
