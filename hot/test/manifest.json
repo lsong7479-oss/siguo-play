@@ -1,11 +1,11 @@
 {
  "ch": "test",
- "ver": "0.14.12.1b",
- "code": 384,
- "size": 30672844,
- "sha256": "9782690b4d50d85ed71b57bc14b8acdde0c0f60f07886947e452c966bc5bbfd1",
+ "ver": "0.14.12.2",
+ "code": 386,
+ "size": 33159574,
+ "sha256": "224188c1da5d8362fc074361aade9341bdddcc58a6cb0cdba56d40cc8362cfd2",
  "minLoader": 1,
- "sig": "aSMkPzwoAgLULVViyfe97k9ZLHB19CwjBn5iFTMMSxhAEq17FPKUHPkFqfJH0+BcoINdL9/OF7kEH1MdORyamg==",
- "note": "0.14.11～0.14.12 的 12 座新建筑加入精铸；功能建筑满级后可以强化，维修塔强化另加维修量；护佑佛像替伤改为按等级 75%～95%；不朽城墙新增不朽城门；剧情对白不再以「波」计时，去掉角色预告和游戏提示，修复后期英雄立绘；扫荡：通关高难度可扫荡低难度，简单～困难 1 轮、噩梦～深渊 2 轮、梦魇 3 轮；英雄新版美术接入局外图标与局内头像；存档备份到公共目录暂时停用",
- "at": "2026-12-11 15:55 UTC"
+ "sig": "osEf1wIa3M9LD1kSPhdHy5JouO70wQvOUCyFYCyat8bif8M9biSQ0E5XR2LQbAFkrbaAQh4yarjuPybjX0ir7g==",
+ "note": "王牌塔楼第二批 8 种；卡包改为先看牌再付钱、按卡定价，调整 14 张卡；兵种、精英、建筑、城墙新版美术（设置→声音与画面→美术资源）；骑兵改为跑打；精铸 100 级去重；气球类载具不再手持火枪",
+ "at": "2026-12-11 19:32 UTC"
 }
