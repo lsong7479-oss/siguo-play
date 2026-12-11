@@ -1,11 +1,11 @@
 {
  "ch": "stable",
- "ver": "0.14.11.2e",
- "code": 372,
- "size": 29245787,
- "sha256": "0190a4c1557e2801cdac1424f3dc2f6cdfdab95bde7ad94a2cde555502bbc763",
+ "ver": "0.14.12",
+ "code": 375,
+ "size": 30236910,
+ "sha256": "7fcb9771499bcdbbf0bbedc266f5dcff63e7e7ff0dfd23a699ed200a197f61d4",
  "minLoader": 1,
- "sig": "3aEJ0cJKrTbMPMvaHPY5i/rqpF8D6wCqEpZXVhiSLUuOUKK8ZOkSp8zJGWuCySlRSWY0bCPNmcoEFJCGHAy7wQ==",
- "note": "开拓地全景地图改为与游戏统一的 2.5D 画面：每种建筑有各自的造型，可缩放、拖动；建筑详情可一键升级到最高，产出显示小数；建造列表写明作用、产出和花费；升级花费改为线性增长、突破后翻倍，建材为主要瓶颈；入侵战暂时停用；商队改为弹窗、左右切换；设置 → 其它新增经营模式总开关。",
- "at": "2026-12-07 23:40 UTC"
+ "sig": "2x6dqA4sKz5TLI1DM09wNuPt47fU9Q6U/+GyqVqqBWSH38zSBMl8PuZNVxyNoaoGA/UhdR2cgONAo2k0hwLDiQ==",
+ "note": "新英雄 12 位；新塔楼、陷阱、地形、城墙、圣火军营等新建筑；黑幕改为地图外 8 格场外带；三阶科技王牌编制；亡灵同屏软上限；四阶以上塔楼加强、王牌塔楼平衡；限伤与治疗抵消规则统一；家族兵种全部换上专属形象；黄虎改为隐藏英雄",
+ "at": "2026-12-11 00:09 UTC"
 }
