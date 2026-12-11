@@ -1,11 +1,11 @@
 {
  "ch": "test",
- "ver": "0.14.12.1",
- "code": 380,
- "size": 30659058,
- "sha256": "2bc490f19ddb72c86239c637ae57bee83c5ef2ff486a94b4f98c4af538bc3bc5",
+ "ver": "0.14.12.1a",
+ "code": 381,
+ "size": 30661651,
+ "sha256": "1ac17d3af63c0eaf1f171075a38fe036dc145b84c865428239b0c59012b8d8f7",
  "minLoader": 1,
- "sig": "g7ydM1QoE21n8zUbIY2yrIm6vRb06Fi5R20iJOBp74EvaL34vm6onkVvDoAlGkcH3JDEsE+0RoCf1rIjcWpGig==",
- "note": "修复加载时内存过高导致的闪退；安卓 10 以上自动备份存档到「文档/死国开拓者/存档备份」，清除数据后可恢复；设置中可切换英雄新版美术（默认旧版）；修复不朽城墙科技打不开、流沙陷阱与熔火岩浆伤害异常；开拓地消费税改为提高产出即可满足需求；亡灵按智能程度绕开熔岩；圣火军营、圣火祭坛与新塔楼塔身重画；神锻、线圈强化改为弹窗选择次数；赤曜工厂平衡调整",
- "at": "2026-12-11 07:02 UTC"
+ "sig": "wsHrv+ofSoXtIU11tuU/+tRdVX95Ck/S7gr3tta9ASHuNG+VuDzCmCpQGE9lZfeYf8AvBkAtdLiGYHPMSpqyQA==",
+ "note": "英雄新版美术（设置 → 画面与光影 → 美术资源 → 新版）：迈步动作更明显；坐骑按对角迈步；零式按机甲迈步；阿蒙森的雪橇犬迈步；斗神·萝拉换新图",
+ "at": "2026-12-11 07:43 UTC"
 }
