@@ -1,11 +1,11 @@
 {
  "ch": "test",
- "ver": "0.14.12.1",
- "code": 377,
- "size": 30267094,
- "sha256": "4383928f03eb8330ed78bd53a62fb98ccf3862c696b3c212143a67c33404f7eb",
+ "ver": "0.14.12.2",
+ "code": 378,
+ "size": 30267102,
+ "sha256": "5c3d47aaf816395c13a14b12588ed154e397668810a7f70719d44d750926dd5b",
  "minLoader": 1,
- "sig": "2qT+RHP0ZtRD89LVmHA16S5QqtGkHkZ7sYr2SRqQ26MsuLOhSyYSfxla0GmYEBfFbWQclK01LinlK9lzKP5/dQ==",
- "note": "不朽城墙科技打不开的问题已修复；安卓 10 以上自动备份存档到「文档/死国开拓者/存档备份」，清除数据后可恢复；开拓地消费税改为提高产出即可满足需求；亡灵按智能程度绕开熔岩；圣火军营、圣火祭坛与新塔楼塔身重画；神锻、线圈强化改为弹窗选择次数；源能研究所剩余亡灵计数卡波修复",
- "at": "2026-12-11 03:35 UTC"
+ "sig": "2s+k0fGCCLuX+f9c28QcncWMs3BnUSjc3FMa6OafeSQQB8GGJjDehfJaVaG0u6cYM+79qi6sJWDIVUuoAInw5Q==",
+ "note": "修复流沙陷阱、熔火岩浆每帧结算伤害（实际为设计的 60 倍）的问题；包含 0.14.12.1 的全部内容：不朽城墙科技修复、存档自动备份与恢复、开拓地消费税、熔岩寻路、建筑重画、神锻弹窗",
+ "at": "2026-12-11 04:06 UTC"
 }
