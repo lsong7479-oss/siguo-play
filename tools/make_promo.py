@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # 官网宣传图（玩法区三张 + 横版分享图）：直接用游戏仓库里的新版美术合成，不用截图
 #   media/promo/heroes.webp  新版英雄小人列队（art/gemini/英雄/GPT小人，有 art/新版/英雄小人 的优先）
-#   media/promo/cards.webp   三张游戏内卡面扇形摆开（media/cards/<id>.webp，tools/export_cards.py 截的）
+#   media/promo/cards.webp   三张卡牌扇形摆开，画成官网图廊同款竖版卡（小卡图 media/cards/art/，tools/card_art.py 裁的）
 #   media/promo/towers.webp  新版建筑一排（media/towers/*.webp，tools/export_towers.py 导的）
 #   media/share.jpg          横版分享图 1200 × 630（首屏主视觉 + 标题字），给 og:image
 # 玩法区的图是 16:9，手机上居中裁成正方形，所以要紧的内容都放在中间
