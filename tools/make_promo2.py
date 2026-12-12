@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # 官网玩法区另外六张图（地图、开拓地与大地图、剧情、模式与难度、精英与家族、养成与收集）：用游戏仓库和官网现有的游戏素材合成，不用截图
 #   media/promo/map.webp     12 张地图的局内画面拼成一墙（官网地图图廊 media/maps/，tools/export_maps.py 在游戏里截的），每张取中间放大，左下标地图名
-#   media/promo/settle.webp  大地图：游戏里大地图的底图和图标（游戏仓库 art/worldmap/preview_nat.png），取王国一带
+#   media/promo/settle.webp  大地图：游戏的新版大地图（art/gemini/大地图/成品 的底图和图标，国名地名、商路照游戏的叠法），取王国一带
 #   media/promo/story.webp   剧情对话：亚瑟、罗宾汉的立绘（art/portraits/）+ 第一卷亚瑟的一句原台词（src/data/story_n1_say.js），底图是荒野地图
 #   media/promo/modes.webp   常规、无尽、噩梦、炼狱四栏，底图是四张地图的局内画面
 #   media/promo/family.webp  一家人：新版精英小人（art/gemini/兵种/成品 的 el_ 男版、elf_ 女版、孩子、婴儿）
@@ -47,11 +47,43 @@ def maps():
     return vignette(im, 0.35)
 
 
-# —— 开拓地与大地图：游戏的大地图 ——
+# —— 开拓地与大地图：游戏的新版大地图（12-12 铁R1 新版美术：art/gemini/大地图/成品 的 2 倍自然色底图 + 96 × 96 斜俯视图标，
+#     国名地名、商路照 ui/worldmap.js 的新版画法用代码叠：图标按 48 摆、top = y − 48 + 3；陆路浅金实线；地名 data/wm_names.js）
+WMV = os.path.join(GAME, 'art', 'gemini', '大地图', '成品')
+
+
+def wm_data():   # 用 node 读游戏的 data/worldmap.js、data/wm_names.js
+    import subprocess
+    js = ("global.CFG={};const fs=require('fs');for(const f of ['worldmap.js','wm_names.js'])eval(fs.readFileSync(process.argv[1]+'/'+f,'utf8'));"
+          "const M=CFG.worldMap;process.stdout.write(JSON.stringify({W:M.W,H:M.H,regions:M.regions,roads:M.roads||[],names:CFG.worldMapNames||[]}))")
+    return json.loads(subprocess.check_output(['node', '-e', js, os.path.join(GAME, 'src', 'data')]))
+
+
 def settle():
-    im = Image.open(os.path.join(GAME, 'art', 'worldmap', 'preview_nat.png')).convert('RGB')
-    im = im.crop((470, 80, 470 + 1152, 80 + 648)).resize((W, H), Image.LANCZOS)
-    return vignette(im, 0.45)
+    D = wm_data(); base = Image.open(os.path.join(WMV, 'base_nat_2x.webp')).convert('RGBA'); k = base.size[0] / D['W']
+    x0, y0, cw = 500, 120, 1100; ch = cw * H / W   # 王国一带（底图像素）
+    im = base.crop((int(x0 * k), int(y0 * k), int((x0 + cw) * k), int((y0 + ch) * k))); P = lambda x, y: ((x - x0) * k, (y - y0) * k)
+    d = ImageDraw.Draw(im); R = D['regions']
+    for a, b in D['roads']:   # 陆路：同 wmOverlay 的弯法，两头离地区中心 14 像素以内不画
+        A, B = R.get(a), R.get(b)
+        if not A or not B: continue
+        dx, dy = B['x'] - A['x'], B['y'] - A['y']; n = math.hypot(dx, dy) or 1; bend = 5 if (len(a) + len(b)) % 2 else -5; pts = []
+        for t in [i / 24 for i in range(25)]:
+            sv = math.sin(t * math.pi) * bend; x = A['x'] + dx * t - dy / n * sv; y = A['y'] + dy * t + dx / n * sv
+            if math.hypot(x - A['x'], y - A['y']) < 14 or math.hypot(x - B['x'], y - B['y']) < 14: continue
+            pts.append(P(x, y))
+        if len(pts) > 1: d.line(pts, fill=(226, 196, 138, 210), width=max(2, round(2.4 * k)), joint='curve')
+    for t, x, y, sz, kind in D['names']:
+        f = ImageFont.truetype(BODY, max(10, round(sz * k * (1.0 if kind == 'n' else 0.95))))
+        if kind == 'n': t = ' '.join(t)
+        tw = d.textlength(t, font=f); px, py = P(x, y)
+        d.text((px - tw / 2, py - f.size / 2), t, font=f, fill=(58, 42, 28, 110 if kind == 'n' else 215))
+    ic = Image.open(os.path.join(WMV, 'icons96.png')).convert('RGBA'); s48 = round(48 * k)
+    for r in sorted(R.values(), key=lambda r: r['y']):
+        if 'i' not in r: continue
+        cell = ic.crop((r['i'] * 96, 0, r['i'] * 96 + 96, 96)).resize((s48, s48), Image.LANCZOS)
+        px, py = P(r['x'] - 24, r['y'] - 48 + 3); im.alpha_composite(cell, (int(px), int(py)))
+    return vignette(im.resize((W, H), Image.LANCZOS).convert('RGB'), 0.4)
 
 
 # —— 剧情：立绘 + 一句原台词 ——
