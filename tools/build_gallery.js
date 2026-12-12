@@ -108,7 +108,14 @@ if (fs.existsSync(cdf)) {
   const cnt = {}; for (const c of L) cnt[grp(c)] = (cnt[grp(c)] || 0) + 1;
   const ord = ['myth', 'abyss', 'saint', 'legend', 'epic', 'rare', 'fine', 'common', 'all', 'curse'];
   L.sort((a, b) => ord.indexOf(grp(a)) - ord.indexOf(grp(b)));
-  const items = L.map(c => `<figure class="cf" data-q="${grp(c)}" data-c="${c.id}" tabindex="0" role="button"><img src="${c.img}${ver(c.img)}" alt="${esc(c.name)}" loading="lazy"></figure>`).join('\n');
+  // 定尺寸卡牌：小卡牌图（tools/card_art.py 从卡面截图裁的）+ 品质、种类、卡名、说明（说明太长由样式截到 4 行，点开看全文）
+  const bgf = path.join(SITE, 'media', 'cards', 'art', 'bg.json'), BG = fs.existsSync(bgf) ? JSON.parse(fs.readFileSync(bgf, 'utf8')) : {};
+  const catN = (C.cardRules && C.cardRules.catName) || {}, kind = c => catN[(C.cardCat || {})[c.id] || 'other'] || '';
+  const plain = s => String(s || '').replace(/<[^>]*>/g, '');
+  const items = L.map(c => {
+    const art = 'media/cards/art/' + c.id + '.webp', tg = [c.qn].concat(c.tags.filter(t => t === '唯一'));
+    return `<figure class="cf" data-q="${grp(c)}" data-c="${c.id}" tabindex="0" role="button" style="--qc:${esc(c.color)};--bg:${esc(BG[c.id] || '#2a2030')}"><div class="cf-top"><span class="cf-q">${esc(tg.join(' · '))}</span><span class="cf-k">${esc(c.pk ? c.pk.replace('卡包', '') : kind(c))}</span></div><img class="cf-art" src="${art}${ver(art)}" alt="" loading="lazy" width="84" height="122"><b class="cf-n">${esc(c.name)}</b><p class="cf-d">${esc(plain(c.eff))}</p></figure>`;
+  }).join('\n');
   html = writeBetween(html, 'cards', rail(tabRow(L.length, ord.filter(g => cnt[g] >= 5).map(g => [g, qn(g), cnt[g]])), items));
   out.cards = L.length;
 }
