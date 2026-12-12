@@ -11,7 +11,7 @@ SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FD = os.path.join(SITE, 'media', 'fonts')
 PATS = [r'<h1>(.*?)</h1>', r'<h2>(.*?)</h2>', r'class="tag">(.*?)<', r'class="kicker">(.*?)<', r'<h3>(.*?)</h3>',
         r'class="who">(.*?)<', r'<b>([^<]*)</b><span>', r'class="btn[^"]*"[^>]*>([^<]*)<', r'<a href="#\w+">([^<]+)</a>',
-        r'role="tab">(.*?)<', r'class="link"[^>]*>(.*?)<', r'class="brand"[^>]*>.*?<span>(.*?)</span>']
+        r'role="tab">(.*?)<', r'class="nav-sch"[^>]*>.*?<span>(.*?)</span>', r'class="link"[^>]*>(.*?)<', r'class="brand"[^>]*>.*?<span>(.*?)</span>']
 s = open(os.path.join(SITE, 'index.html'), encoding='utf-8').read()
 chars = set(html.unescape(''.join(''.join(re.findall(p, s, re.S)) for p in PATS)))
 chars |= set('0123456789+·，、：；！？（）「」……—→↑▶ ') | set('已复制正式版测试版更新读取中失败')
