@@ -1,11 +1,11 @@
 {
  "ch": "stable",
- "ver": "0.14.12.3",
- "code": 388,
- "size": 33552010,
- "sha256": "b5d625ece5618e2e2433630b5b1f2f3a295f2aa4b18e3d26754b8b40900c3b3e",
+ "ver": "0.14.12.4",
+ "code": 391,
+ "size": 50601220,
+ "sha256": "7e4597d486dde798a1a17781f80a2b67518c7369f3f2b34001ee28b50487513f",
  "minLoader": 1,
- "sig": "RLE6XQySiiDc1Of3Vpnu0tveVN1WWb7z1nm51AaWz0+0bwiA4reB6voTH3TI3jZZh4Zd7g5QuzlkmwTCR0Ytuw==",
- "note": "新版美术：塔楼皮肤换新图；兵种、精英照旧拿武器，武器柄对齐到手上；城门换新图；火箭匣改成整体倾斜；宝石商人可一键购买；兵营皮肤士兵换色修正；英灵碑新刻一代",
- "at": "2026-12-11 21:45 UTC"
+ "sig": "FxSouNzGklLP+zZK/XcX+UqoQ5EKNzfx3/VtXL0inlH0arXbCfRyCsgdjSNCXolwH5MfIFAmezI4w0k+rPEQTg==",
+ "note": "新版美术默认开启（兵种、亡灵、建筑、城墙、大地图、图标、技能、界面样式）；新音乐音效（可切换）；新游戏图标；七阶补章玄钢山城、熔岩深渊、冰刺之地；经济大改；装备强化与突破特效；反伤统一接口修复玄钢第 20 波卡死；商队暂时封存；圣堂墓园剧情亡灵 ×5 改 ×3；九阶、十阶亡灵生命回调；英文翻译补齐；维护礼包 500 魂晶。",
+ "at": "2026-12-12 10:06 UTC"
 }
