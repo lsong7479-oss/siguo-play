@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>死国开拓者 · 荒野分析攻略</title>
+<meta name="description" content="《死国开拓者》荒野分析：荒野亡灵、精英与首领的属性，20 波出怪节奏，各类亡灵的克制方法，强化卡与亡灵卡的选卡策略。">
+<link rel="canonical" href="https://lsong7479-oss.github.io/siguo-play/guide-wilds.html">
+<link rel="icon" href="media/favicon.png?v=3">
+<link rel="apple-touch-icon" href="media/apple-touch-icon.png?v=3">
+<meta property="og:title" content="死国开拓者 · 荒野分析攻略">
+<meta property="og:description" content="荒野亡灵属性、出怪节奏、克制方法和选卡策略，一页看完。">
+<meta property="og:image" content="https://lsong7479-oss.github.io/siguo-play/media/share.jpg">
+<style>
+:root{--bg:#120d14;--panel:#1d1620;--line:#4a3a2a;--gold:#e8c66a;--bone:#efe4cc;--ash:#a8998a}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--bone);font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;line-height:1.8}
+a{color:var(--gold)}
+.wrap{max-width:820px;margin:0 auto;padding:32px 16px 56px}
+h1{font-family:"Noto Serif SC",serif;color:var(--gold);font-size:30px;margin:0 0 6px;letter-spacing:.04em}
+.lead{color:var(--ash);margin:0 0 18px}
+.nav{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 28px}
+.nav a{padding:4px 12px;text-decoration:none;box-shadow:inset 0 0 0 1px var(--line);background:var(--panel)}
+article{background:var(--panel);box-shadow:inset 0 0 0 1px var(--line);padding:18px 22px 12px;margin:0 0 22px;scroll-margin-top:12px}
+article h2{font-family:"Noto Serif SC",serif;color:var(--gold);font-size:24px;margin:0 0 8px;letter-spacing:.06em}
+article h3{font-size:17px;color:var(--gold);margin:20px 0 6px}
+ul,ol{padding-left:22px;margin:6px 0 12px}
+li{margin:4px 0}
+p{margin:8px 0}
+b{color:var(--gold);font-weight:600}
+.tbl{overflow-x:auto;margin:8px 0 14px}
+table{border-collapse:collapse;width:100%;font-size:15px;min-width:420px}
+th,td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}
+th{background:#2a2030;color:var(--gold);font-weight:600;white-space:nowrap}
+figure{margin:14px 0;text-align:center}
+figure img{max-width:100%;height:auto;image-rendering:auto;box-shadow:0 0 0 1px var(--line)}
+figure.tall img{max-height:760px;width:auto}
+figcaption{color:var(--ash);font-size:14px;margin-top:6px}
+.note{color:var(--ash);font-size:14px}
+footer{color:var(--ash);font-size:14px;margin-top:32px}
+@media (max-width:520px){article{padding:14px 14px 8px}h1{font-size:26px}figure.tall img{max-height:none;width:100%}}
+.guides{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.guides a,.guides span{padding:4px 12px;text-decoration:none;box-shadow:inset 0 0 0 1px var(--line);background:var(--panel)}
+.guides span{color:var(--bone);background:#2a2030}
+.guides em{color:var(--ash);font-style:normal;align-self:center}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="nav"><a href="./">返回官网</a><a href="play/">在线试玩</a></div>
+<div class="guides"><em>攻略目录</em><a href="guide.html">新手开荒</a><span>荒野分析</span></div>
+<h1>荒野分析攻略</h1>
+<p class="lead">按 v0.14.12.4f 整理。亡灵属性、波次和卡牌数值来自游戏数据表；打法沿用<a href="guide.html">新手开荒攻略</a>里作者 Song 的路线（火炮塔、投石塔、火炮手加大盾卫，或火球塔加旋风塔）。标「建议」的内容是整理者的推荐，以实战为准。</p>
+<div class="nav"><a href="#map">地图概况</a><a href="#stats">亡灵属性</a><a href="#waves">出怪节奏</a><a href="#counter">克制方法</a><a href="#cards">选卡策略</a><a href="#hard">噩梦以上</a></div>
+
+<article id="map"><h2>地图概况</h2>
+<p>荒野是第一阶的第一张地图：四面都是墓地，亡灵沿土路进攻主堡。常规模式 20 波，第 20 波是首领波。</p>
+<figure><img src="media/maps/wild.webp" alt="荒野地图" loading="lazy"><figcaption>荒野地图</figcaption></figure>
+<ul>
+<li><b>进攻方向逐步增加</b>：第 1～3 波只从 1 路来，第 4～8 波 2 路，第 9～15 波 3 路，第 16～20 波 4 路。城墙要四面围全，不要只守一侧。</li>
+<li><b>天气</b>：晴天 40%、阴天 20%、雾天 17%、雨天 15%、雷暴 8%。阴天视野降到 90%，雨天、雷暴 80%，雾天 70%；雨天和雷暴火焰伤害只有 70%，灼烧时间也会缩短，法术路线的火球塔在这两种天气会弱一些。雷暴天每 3～7 秒随机落雷。</li>
+<li><b>昼夜</b>：每 3 波换一个时段，夜晚视野 75%，深夜 70%。瞭望塔视野 13 格，可以补上雾天和深夜的视野。</li>
+</ul>
+</article>
+
+<article id="stats"><h2>亡灵属性</h2>
+<figure><img src="media/guide/wilds-undead.webp" alt="荒野常见亡灵属性" loading="lazy"><figcaption>荒野常见的 8 种亡灵（游戏素材绘制）</figcaption></figure>
+<figure><img src="media/guide/wilds-elites.webp" alt="荒野精英与首领属性" loading="lazy"><figcaption>荒野的 3 种精英和首领（游戏素材绘制）</figcaption></figure>
+<h3>看懂几项属性</h3>
+<ul>
+<li><b>防御</b>：伤害 = (攻击 − 防御 × 0.5) × 攻击 ÷ (攻击 + 防御)。单发伤害越高，防御的影响越小。以大法师的 10 点防御为例，箭塔一箭 20 伤害只能打出 10 点；火炮塔一发 90 伤害，又自带 10 点物理穿透，基本不受防御影响。</li>
+<li><b>荒野亡灵没有法术防御</b>：火球塔、旋风塔、梅林的技能都按全额伤害结算。</li>
+<li><b>偏斜</b>：物理攻击打偏斜的亡灵，有对应概率只造成一半伤害。骷髅 5%、食尸鬼 10%、吸血鬼 15%、吸血鬼男爵 20%。法术攻击不会被偏斜，加命中可以降低偏斜概率。</li>
+<li><b>远程亡灵先打士兵</b>：骷髅弓手优先射守军，其次射塔。站在城墙上的火炮手是它们的首要目标。</li>
+<li><b>亡灵逐波成长</b>：每波生命和伤害都会提高，第 11 波起成长更快。前 7 波有新手减免，第 1 波生命按 80%、伤害按 85% 算，到第 8 波恢复全额。</li>
+<li><b>难度倍率</b>见<a href="guide.html#run">新手开荒攻略</a>。困难的亡灵生命 ×1.25，噩梦 ×1.8，炼狱 ×2.4，深渊 ×3。</li>
+</ul>
+</article>
+
+<article id="waves"><h2>出怪节奏</h2>
+<figure><img src="media/guide/wilds-waves.webp" alt="荒野 20 波出怪表" loading="lazy"><figcaption>荒野 20 波出怪表（游戏数据表生成）</figcaption></figure>
+<ul>
+<li><b>第 1～6 波</b>：僵尸、骷髅、骷髅弓手，第 3 波起加入食尸鬼。数量少，是攒钱、建矿山和兵营的时期。</li>
+<li><b>第 5 波</b>：第一只精英骷髅法师。</li>
+<li><b>第 7 波</b>：巨魔和吸血鬼加入，第 9 波起加入骷髅骑兵。这是第一个难点，城墙和兵营要在第 7 波前到位。</li>
+<li><b>第 10 波</b>：精英骷髅骑兵队长。</li>
+<li><b>第 14 波</b>：出怪改成大编组，骷髅神射手加入，僵尸数量翻倍。这是第二个难点。</li>
+<li><b>第 15 波</b>：精英吸血鬼男爵。</li>
+<li><b>第 16～20 波</b>：4 路进攻，巨魔和骷髅骑兵数量翻倍。</li>
+<li><b>第 20 波</b>：首领亡灵大法师。</li>
+</ul>
+</article>
+
+<article id="counter"><h2>克制方法</h2>
+<h3>常见亡灵</h3>
+<div class="tbl"><table>
+<tr><th>亡灵</th><th>威胁</th><th>应对</th></tr>
+<tr><td>僵尸</td><td>数量最多，血厚走得慢，替后排挡伤害</td><td>火炮塔、投石塔、火炮手的范围伤害；梅林暴雪把它们聚在一起减速</td></tr>
+<tr><td>骷髅</td><td>近战伤害比僵尸高</td><td>和僵尸一起用范围伤害清掉</td></tr>
+<tr><td>食尸鬼</td><td>移速 2.4，第 3 波起出现，最先冲到城下</td><td>城墙挡住；大盾卫会吸引 3 格内的亡灵攻击它；法术不会被它偏斜</td></tr>
+<tr><td>骷髅弓手</td><td>射程 5 格，先射士兵</td><td>火炮手射程 6.5 格、火炮塔 8 格、投石塔 10 格，都比它远，站在墙后就能先手</td></tr>
+<tr><td>巨魔</td><td>生命 600、防御 4，每秒回 0.6% 生命，打建筑伤害翻倍</td><td>集中高单发火力快速打死，拖得越久回得越多；城墙升生命，换神圣墙后战斗中会回血</td></tr>
+<tr><td>吸血鬼</td><td>吸血 25%，偏斜 15%</td><td>范围伤害一起打掉；法术攻击不吃偏斜</td></tr>
+<tr><td>骷髅骑兵</td><td>移速 2.6，冲锋第一击伤害 ×2</td><td>城墙吃下第一击；大盾卫格挡 70%，适合在门口挡骑兵</td></tr>
+<tr><td>骷髅神射手</td><td>射程 8 格，伤害 32，暴击 +20%，第 14 波起出现</td><td>投石塔射程 10 格可以压制；火炮塔 8 格和它持平，靠瞭望塔的射程 +10% 反超</td></tr>
+</table></div>
+<h3>精英与首领</h3>
+<ul>
+<li><b>骷髅法师（第 5 波）</b>：射程 6 格，每 12 秒召唤 3 个骷髅。优先集火，拖得越久召唤越多。火炮手射程 6.5 格，比它远。</li>
+<li><b>骷髅骑兵队长（第 10 波）</b>：冲锋第一击 ×2.5，格挡 33%，4 格内亡灵移速 +20%。它会带着身边的亡灵一起冲，城门和城墙要提前升级，门口放大盾卫。</li>
+<li><b>吸血鬼男爵（第 15 波）</b>：生命 1500，吸血 50%，偏斜 20%，4 格内亡灵吸血 +20%。打不出持续伤害时它会越打越健康，要用火炮塔、火炮手的高单发伤害集火。</li>
+<li><b>亡灵大法师（第 20 波首领）</b>：生命 8000、防御 10、射程 7 格。每 15 秒召唤 6 个骷髅和 2 个骷髅弓手；每 20 秒蓄力 1.2 秒放死亡新星，5 格内 60 点法术伤害。
+  <ul>
+  <li>看到蓄力就让英雄退出 5 格。</li>
+  <li>梅林的龙卷风卷不动它，龙卷风改用来吹散召唤出来的骷髅。</li>
+  <li>防御 10 对低单发伤害影响很大，主力输出交给火炮塔和火炮手；法术路线可以补激光塔打首领。</li>
+  </ul></li>
+</ul>
+</article>
+
+<article id="cards"><h2>选卡策略</h2>
+<h3>规则</h3>
+<ul>
+<li>每波打完三选一。普通波品质随机，精英波（第 5、10、15 波）至少史诗，首领波至少传说。</li>
+<li>品质出现概率：普通 30、优秀 25、精良 20、史诗 15、传说 5（权重）。同一张卡品质越高数值越大，例如「精制弹丸」普通 +25%，传说 +50%。</li>
+<li>卡池分类权重：塔楼、士兵、英雄、通用各 20，经济、其他各 10。</li>
+<li>同一项百分比加成超过 100% 后逐段打折（100%～200% 按 85%，200%～300% 按 70%，以此类推），所以同一属性不要无限叠，可以分到伤害、攻速、穿透等不同属性上。</li>
+<li>「破军之星」「武曲之星」这类带「独立乘区」的卡不参与相加，单独相乘，收益不打折。</li>
+</ul>
+<h3>前期（第 1～6 波）：经济和兵力（建议）</h3>
+<ul>
+<li><b>盐铁税</b>：此后每波额外给铜币，越早拿收益越高。</li>
+<li><b>猎魔赏金</b>：击杀铜币 +10%～20%。</li>
+<li><b>征兵令、募兵令、战争动员</b>：兵营士兵上限 +10%、+20%、+30%，三张合计最多 +100%。火炮手越多输出越高。</li>
+<li><b>精打细算</b>（史诗）/ <b>持筹握算</b>（传说）：所有铜币花费 −10% / −20%。</li>
+</ul>
+<h3>物理路线（火炮塔、投石塔、火炮手）（建议）</h3>
+<ul>
+<li><b>精制弹丸</b>：炮弹伤害 +25%～50%，火炮塔和投石塔都吃。</li>
+<li><b>精制火药</b>：建筑爆炸伤害和爆炸范围。</li>
+<li><b>淬火兵器</b>：士兵物理伤害 +15%～30%。</li>
+<li><b>破阵之矢</b>（传说）：远程物理单位物理穿透 +30%，火炮手吃。</li>
+<li><b>矢坠如雨</b>（传说）：远程物理士兵装填速度、攻击速度 +50%，火炮手每发都要装填，收益很大。</li>
+<li><b>高爆炸药</b>、<b>破片子弹</b>（传说）：爆炸伤害 +50%、范围 +20%；炮弹命中后再分裂 3 枚 30% 伤害的破片。</li>
+<li><b>王牌部队</b>（传说）：士兵生命、伤害 +50%，训练速度 −50%，兵营已经铺满时再拿。</li>
+<li><b>破军之星</b>（神话）：全军物理伤害 +77%，独立乘区，见到就拿。</li>
+</ul>
+<h3>法术路线（火球塔、旋风塔）（建议）</h3>
+<ul>
+<li><b>魔力之阵</b>：魔法建筑伤害 +25%～50%。<b>奥术阵座</b>（传说）：魔法建筑伤害 +50%、装填速度 +50%。</li>
+<li><b>烈焰</b>：火焰伤害 +20%～40%。<b>灼焰</b>（史诗）：火焰伤害 +50%，独立乘区。</li>
+<li>荒野亡灵没有法术防御，法术穿透类卡在荒野收益不高，可以往后放。</li>
+</ul>
+<h3>精英波和首领波（建议）</h3>
+<ul>
+<li><b>斩首行动</b>（传说）：对精英、小首领、首领伤害 +30%，独立乘区，第 15 波拿到正好用在第 20 波首领身上。</li>
+<li><b>屯田令</b>（史诗）：每波额外给 士兵数量 × 0.4 × (波次 × 0.5 + 1) 铜币，兵营多的打法收益高。</li>
+<li><b>天降横财</b>（传说）：现有铜币翻倍，留着钱时拿收益最大。</li>
+</ul>
+<h3>英雄和防守（建议）</h3>
+<ul>
+<li><b>时间秒表</b>：英雄技能冷却速度 +10%～20%，梅林的暴雪、抗拒火环转得更快。</li>
+<li><b>城墙加固</b>：城墙生命 +25%～50%，第 7 波巨魔出现后很实用。</li>
+<li><b>精确瞄准</b>：精准和命中都加，命中可以降低吸血鬼、男爵的偏斜概率。</li>
+</ul>
+</article>
+
+<article id="hard"><h2>噩梦以上</h2>
+<ul>
+<li><b>40 波两轮</b>：第 20 波和第 40 波都是首领波。第 21～40 波换成第二轮编组，从第 20 波的规模起步，到第 40 波各组数量接近翻倍。第 21 波起精英随机出现：每波 35% 概率出精英，每 5 波精英更多。</li>
+<li><b>亡灵也抽卡</b>：每波打完，玩家选完自己的卡之后，亡灵再拿一张。噩梦由玩家从 3 张亡灵卡里挑一张给亡灵；炼狱由亡灵自己挑；深渊 3 张全部生效（主卡全额，另外两张效果减半）。</li>
+</ul>
+<h3>噩梦挑亡灵卡（建议）</h3>
+<ul>
+<li><b>尽量别给</b>：尸潮来袭（组数增加）、精英卫队、死而复生、血月降临、再生之躯、攻城武器（打建筑伤害）。</li>
+<li><b>物理路线别给</b>：骨铠强化（物理减伤）、盔甲强化（物理防御）、防爆骨甲（爆炸抗性）。</li>
+<li><b>法术路线别给</b>：骨袍强化（法术减伤）、法力之盾、抗火骨油。</li>
+<li><b>带帕拉塞尔苏斯时别给</b>：抗毒骨油。</li>
+<li><b>相对安全</b>：和自己路线无关的抗性，例如物理路线给抗寒骨油、绝缘骨甲、抗火骨油。</li>
+</ul>
+</article>
+
+<footer><p>上一篇：<a href="guide.html">新手开荒攻略</a> · <a href="./">返回官网</a> · 有问题进 QQ 群 1126694396 交流。</p></footer>
+</div>
+</body>
+</html>
