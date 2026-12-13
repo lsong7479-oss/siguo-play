@@ -193,7 +193,7 @@ def routes(A, C, path):
             d.text((x + 14, y + 58), e[1], font=f(17), fill=MUT)
             if i < 2 and ev[i + 1] is not None:
                 cx, cy = x + cw - 13, y + rh // 2; d.polygon([(cx - 5, cy - 9), (cx + 6, cy), (cx - 5, cy + 9)], fill=GOLD)
-    d.text((W - 20, H - 40), '神机营、步兵营、火炮塔、矿山、瞭望塔一阶和投石塔一二阶按作者打法；其余为建议路线，可按地图调整。三阶需要这座建筑局内升到 Lv5 并强化 3 次', font=f(16), fill=MUT, anchor='ra')
+    d.text((W - 20, H - 40), '旋风塔、瞭望塔二阶和投石塔三阶为建议路线，其余按作者打法，可按地图调整。三阶需要这座建筑局内升到 Lv5 并强化 3 次', font=f(16), fill=MUT, anchor='ra')
     im.save(path, 'WEBP', quality=90); print(path, im.size)
 
 if __name__ == '__main__':
