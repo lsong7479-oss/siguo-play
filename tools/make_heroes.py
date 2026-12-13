@@ -13,7 +13,8 @@ FONT = '/usr/share/fonts/truetype/wqy/wqy-zenhei.ttc'
 BG, PLATE, IRON = (18, 16, 24), (28, 24, 36), (63, 56, 73)
 BRASS, BRASS_HI, BONE, ASH = (211, 155, 58), (243, 212, 124), (236, 228, 208), (163, 155, 176)
 GREEN, WHITE_Q = (120, 196, 120), (214, 210, 222)
-QCOL = {'白': WHITE_Q, '绿': GREEN}
+BLUE_Q = (110, 160, 232)
+QCOL = {'白': WHITE_Q, '绿': GREEN, '蓝': BLUE_Q}
 
 def f(n): return ImageFont.truetype(FONT, n)
 
@@ -48,20 +49,20 @@ def save(S, name):
 # ---------- 1 作者阵容 ----------
 LINEUP = [
     ('1 号位', 'merlin', '梅林', '法师', '白', '开局上阵', '暴雪减速、龙卷风吹散、火环推开'),
-    ('2 号位', 'engineer', '达·芬奇', '工程师', '白', '英雄支援后开局上阵', '超频加塔楼射速，范围维修补城墙'),
-    ('3 号位', 'robin', '罗宾汉', '弓箭手', '白', '主堡 Lv3 上阵', '远程补伤害'),
-    ('4 号位', None, '作者未指定', '', '', '主堡 Lv5 上阵', '建议：亚瑟（羁绊）\n或马可·波罗（经济）'),
+    ('2 号位', 'merchant', '马可·波罗', '商人', '绿', '英雄支援后开局上阵', '降建造费、多铜币、多结算资源'),
+    ('3 号位', 'engineer', '达·芬奇', '工程师', '白', '主堡 Lv3 上阵', '超频加塔楼射速，范围维修补城墙'),
+    ('4 号位', 'poisoner', '帕拉塞尔苏斯', '绝命毒师', '绿', '主堡 Lv5 上阵', '5 星后全军攻击叠毒'),
 ]
 
 def lineup():
     CW, CH, gap = 300, 560, 22
     W = 4 * CW + 5 * gap; H = 110 + CH + 40
     S = Image.new('RGB', (W, H), BG); d = ImageDraw.Draw(S)
-    title(d, W, '作者 Song 的前期阵容', '点了科技「英雄支援」后最多 4 位英雄上阵')
+    title(d, W, '作者 Song 的前期阵容', '点了科技「英雄支援」后最多 4 位英雄上阵；三阶火炮流可用高星拿破仑换梅林')
     for i, (slot, hid, name, cls, q, when, use) in enumerate(LINEUP):
         x = gap + i * (CW + gap); y = 100
         frame(d, [x, y, x + CW, y + CH], BRASS if i == 0 else IRON, 3 if i == 0 else 2)
-        d.text((x + CW // 2, y + 26), slot, font=f(22), fill=BRASS_HI if i < 3 else ASH, anchor='mm')
+        d.text((x + CW // 2, y + 26), slot, font=f(22), fill=BRASS_HI, anchor='mm')
         if hid:
             p = portrait(hid, 320); S.paste(p, (x + (CW - p.width) // 2, y + 50), p)
             d.text((x + CW // 2, y + 392), name, font=f(28), fill=BONE, anchor='mm')
@@ -74,11 +75,14 @@ def lineup():
         d.text((x + CW // 2, y + 462), when, font=f(17), fill=BRASS, anchor='mm')
         yy = y + 492
         for ln in [l for part in use.split('\n') for l in wrap(d, part, f(17), CW - 36)]: d.text((x + CW // 2, yy), ln, font=f(17), fill=BONE, anchor='mm'); yy += 24
-    # 帕拉替换罗宾汉
-    x3 = gap + 2 * (CW + gap)
-    p = portrait('poisoner', 120); px = x3 + CW - p.width - 10; py = 100 + 40
-    d.rounded_rectangle([px - 6, py - 4, px + p.width + 6, py + p.height + 30], 8, fill=(20, 34, 22), outline=GREEN, width=2)
-    S.paste(p, (px, py), p); d.text((px + p.width // 2, py + p.height + 13), '帕拉替换', font=f(15), fill=GREEN, anchor='mm')
+    # 角标：1 号位三阶可换拿破仑；4 号位招募前先放罗宾汉
+    def badge(slot, hid, label, col, bg):
+        xs = gap + slot * (CW + gap)
+        p = portrait(hid, 120); px = xs + CW - p.width - 10; py = 100 + 40
+        d.rounded_rectangle([px - 6, py - 4, px + p.width + 6, py + p.height + 30], 8, fill=bg, outline=col, width=2)
+        S.paste(p, (px, py), p); d.text((px + p.width // 2, py + p.height + 13), label, font=f(14), fill=col, anchor='mm')
+    badge(0, 'napoleon', '三阶换拿破仑', BLUE_Q, (18, 26, 40))
+    badge(3, 'robin', '招募前罗宾汉', WHITE_Q, (30, 30, 34))
     return save(S, 'heroes-lineup')
 
 # ---------- 2 培养路线 ----------
