@@ -1,11 +1,11 @@
 {
  "ch": "test",
- "ver": "0.14.12.4b",
- "code": 395,
- "size": 42702312,
- "sha256": "1cddf45fc3855d3d72de24d0b3abc6496dad366ca70a6054caed64adef61c170",
+ "ver": "0.14.12.4e",
+ "code": 397,
+ "size": 43213082,
+ "sha256": "b38b8c6d0f46199dda0d3b80b09822d5d3a33d8742c88c332b326c4a517ea81d",
  "minLoader": 1,
- "sig": "04oGWPFCPmLeG3dFLk4YzE15IlLY3dirTXozi2/TcebGhw1FTyj/Zf/F1f7Q8SRl5k9jXLMJI4V9xbv+NWeM/g==",
- "note": "扫荡吃征战月卡和 VIP、次数 9 / 18、征战月卡送 2 次，限定资源扫荡减半；资源图标按四级加颜色边框；装备打造的材料和核心大幅下调；英雄进阶银币、金币下调；英雄列表品质按进阶形态显示；王都保卫战第 1 波开打才扣次数；结阵的兵会去指定驻守点；战神勋章可以补打升级；新手序章先关闭；兑换码可发自选英雄之魄；新护甲图标、剧情精英新立绘、塔顶武器 2.5D；界面新样式去渐变、弹窗回旧样式；新版美术无损压缩，安装包变小。",
- "at": "2026-12-12 20:22 UTC"
+ "sig": "d2xLxwXZ+RH4LJRHVKm04eocjzfJlV6VCkEhswtIryJTqi62D48WA1+/vkTjf+MiZb94vCTkynWxfij7OiTpTA==",
+ "note": "建筑进阶异常价按统一规则下调（赤血兵营、精械工厂、防空重炮、火箭阵地、海神炮台）；婚宴、宴会不再要谷物和肉，婚配花费按新阶倍率；设置「特效资源：新版」接入 GPT 战斗特效；英雄立绘修正；排列和筛选按钮加宽",
+ "at": "2026-12-13 08:25 UTC"
 }
