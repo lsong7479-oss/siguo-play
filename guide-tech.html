@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>死国开拓者 · 科技攻略</title>
+<meta name="description" content="《死国开拓者》科技攻略：通关一到三阶地区能研究的科技，每项的作用、价值和点的先后顺序。">
+<link rel="canonical" href="https://lsong7479-oss.github.io/siguo-play/guide-tech.html">
+<link rel="icon" href="media/favicon.png?v=3">
+<link rel="apple-touch-icon" href="media/apple-touch-icon.png?v=3">
+<meta property="og:title" content="死国开拓者 · 科技攻略">
+<meta property="og:description" content="通用、英雄、建筑、训练科技的作用和优先级，一页看完。">
+<meta property="og:image" content="https://lsong7479-oss.github.io/siguo-play/media/share.jpg">
+<style>
+:root{--bg:#120d14;--panel:#1d1620;--line:#4a3a2a;--gold:#e8c66a;--bone:#efe4cc;--ash:#a8998a}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--bone);font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;line-height:1.8}
+a{color:var(--gold)}
+.wrap{max-width:820px;margin:0 auto;padding:32px 16px 56px}
+h1{font-family:"Noto Serif SC",serif;color:var(--gold);font-size:30px;margin:0 0 6px;letter-spacing:.04em}
+.lead{color:var(--ash);margin:0 0 18px}
+.nav{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 28px}
+.nav a{padding:4px 12px;text-decoration:none;box-shadow:inset 0 0 0 1px var(--line);background:var(--panel)}
+article{background:var(--panel);box-shadow:inset 0 0 0 1px var(--line);padding:18px 22px 12px;margin:0 0 22px;scroll-margin-top:12px}
+article h2{font-family:"Noto Serif SC",serif;color:var(--gold);font-size:24px;margin:0 0 8px;letter-spacing:.06em}
+article h3{font-size:17px;color:var(--gold);margin:20px 0 6px}
+ul,ol{padding-left:22px;margin:6px 0 12px}
+li{margin:4px 0}
+p{margin:8px 0}
+b{color:var(--gold);font-weight:600}
+.tbl{overflow-x:auto;margin:8px 0 14px}
+table{border-collapse:collapse;width:100%;font-size:15px;min-width:420px}
+th,td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}
+th{background:#2a2030;color:var(--gold);font-weight:600;white-space:nowrap}
+figure{margin:14px 0;text-align:center}
+figure img{max-width:100%;height:auto;image-rendering:auto;box-shadow:0 0 0 1px var(--line)}
+figure.tall img{max-height:760px;width:auto}
+figcaption{color:var(--ash);font-size:14px;margin-top:6px}
+.note{color:var(--ash);font-size:14px}
+footer{color:var(--ash);font-size:14px;margin-top:32px}
+@media (max-width:520px){article{padding:14px 14px 8px}h1{font-size:26px}figure.tall img{max-height:none;width:100%}}
+.guides{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.guides a,.guides span{padding:4px 12px;text-decoration:none;box-shadow:inset 0 0 0 1px var(--line);background:var(--panel)}
+.guides span{color:var(--bone);background:#2a2030}
+.guides em{color:var(--ash);font-style:normal;align-self:center}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="nav"><a href="./">返回官网</a><a href="play/">在线试玩</a></div>
+<div class="guides"><em>攻略目录</em><a href="guide.html">新手开荒</a><a href="guide-wilds.html">荒野分析</a><a href="guide-buildings.html">建筑</a><span>科技</span></div>
+<h1>科技攻略</h1>
+<p class="lead">按 v0.14.12.4f 整理。讲通关一到三阶地区能研究的科技：通用、英雄、建筑、训练四类逐项列出，陷阱、野战简列，精英、生产只讲要点。效果、等级上限和价位来自游戏数据表。标「必点」的是作者 Song 的打法里点名要点的科技；「优先」「可点」「按需」是整理者的建议，以实战为准。</p>
+<div class="nav"><a href="#sum">先看结论</a><a href="#how">怎么研究</a><a href="#route">作者的点法</a><a href="#general">通用</a><a href="#hero">英雄</a><a href="#building">建筑</a><a href="#training">训练</a><a href="#others">其余四类</a><a href="#order">推荐顺序</a></div>
+
+<article id="sum"><h2>先看结论</h2>
+<ul>
+<li><b>作者的点法分五步</b>：经济（赏金猎人、赚钱能手）→ 英雄（英雄征召 5 级、英雄支援）→ 本命王牌 → 兵营扩编（上限 20 座）→ 训练和建筑里加伤害的科技。主要科技点满后，再去刷噩梦、炼狱和深渊。</li>
+<li><b>伤害科技按路线点</b>：物理路线点建筑的火药、投石两组，训练点「物理远程」（火炮手）和士兵生命（大盾卫）；法术路线点建筑的魔法一组。弓弩一组和近战、法术、骑兵训练，主力打法用不上。</li>
+<li><b>价位「很高」的科技要想清楚再点</b>：英雄支援、多重选择、战争动员、精英编制，一级的花费相当于普通科技好几级。英雄支援是作者路线必点；其余三项建议在主要科技点满之后再点。</li>
+<li><b>点错了不用重来</b>：研究过的科技都可以单独停用，科技页也有一键停用、启用。停用不退资源。</li>
+</ul>
+</article>
+
+<article id="how"><h2>科技怎么研究</h2>
+<ul>
+<li><b>花费</b>：每级花科研点和银币，在营地的科技页研究。科技分 8 页：训练、精英、建筑、陷阱、英雄、通用、野战、生产。</li>
+<li><b>等级上限随进度提高</b>：很多科技通关一阶地区只能点到 5 级，通关三阶地区后能点到 9 或 10 级。少数科技要通关二阶、三阶地区才出现，例如战争动员、至极速度、王牌编制。</li>
+<li><b>价位</b>：每级基础花费 20 科研点、50 银币，再乘价位倍数：很低 ×0.25、低 ×0.5、中 ×1、高 ×2、很高 ×4。高阶才开放的等级还要乘阶数倍数（二阶 ×1.5、三阶 ×2），同一段里每级也逐渐变贵。英雄体魄、英雄战技、精英体魄单独计价，前几级便宜，越往后越贵。</li>
+<li><b>前置</b>：不少科技要先把前一项点到 3 级或 5 级才开放，下面的表里按前置顺序排列。</li>
+<li><b>加成怎么算</b>：同一类加成之间相加。例如建筑伤害里，重装弹药、火药改良、投石改良等和卡牌的建筑伤害加在一起；射速、装填也是各自相加。</li>
+</ul>
+</article>
+
+<article id="route"><h2>作者的点法</h2>
+<figure><img src="media/guide/tech-route.webp" alt="科技优先级路线图：经济、英雄、本命王牌、兵营扩编、伤害科技五步" loading="lazy" width="1646" height="610"><figcaption>作者 Song 的点科技顺序。花费按通关一阶时的上限计算</figcaption></figure>
+<ol>
+<li><b>经济</b>：先点「赏金猎人」到 9 级（击杀赏金 +50%），再点「赚钱能手」到 5 级（每波结算铜币 +100%，矿山收入不算）。两项合计 360 科研点、900 银币，点满后可稳定通过困难。</li>
+<li><b>英雄</b>：「英雄征召」点满 5 级（复活速度 +100%），再点「英雄支援」（出战英雄 +1，2 号位英雄开局就上阵，3、4 号位随主堡升到 Lv3、Lv5 上阵）。合计 155 科研点、390 银币，英雄支援一项就占 90 科研点。</li>
+<li><b>本命王牌</b>：攒英雄支援期间有多余的科技点，就先点「本命王牌」。开局选一种王牌塔楼作为本命王牌，每波结束攒 0.1 卡值（三阶满级 0.15），满 1 抽一次只给它的本命强化（伤害、攻速、生命和专属强化）。王牌塔楼来自传说卡「王牌建筑」。</li>
+<li><b>兵营扩编</b>：点到一阶满级 5 级，兵营上限从 10 座提到 20 座，按 16 座神机营、4 座步兵营或 12/8 摆。通关三阶后还能点到 10 级，上限 25 座。</li>
+<li><b>伤害科技</b>：训练和建筑里加伤害的科技。物理路线是建筑的「重装弹药」「火药改良」「投石改良」「投石强化」，训练的「武器改装」（火炮手伤害）；法术路线是「奥术研究」「魔力源泉」。</li>
+</ol>
+</article>
+
+<article id="general"><h2>通用科技</h2>
+<p>经济和卡牌都在这一页。经济两项是作者路线第一步；启动资金、多重选择是整理者建议优先点的。</p>
+<figure class="tall"><img src="media/guide/tech-general.webp" alt="通用科技卡片：铜币、建造、卡牌、家族四组" loading="lazy" width="1290" height="1304"><figcaption>通用科技一览。金框为作者路线必点，绿框为建议优先</figcaption></figure>
+<h3>铜币</h3>
+<div class="tbl"><table>
+<tr><th>科技</th><th>满级效果</th><th>价位</th><th>建议</th></tr>
+<tr><td>赚钱能手<br><span class="note">5 级</span></td><td>每波结算铜币 +100%(矿山收入不算)</td><td>中</td><td><b>必点</b>。经济第二项。每波结算铜币翻倍（矿山收入不算），和赏金猎人一起点满后可稳定通过困难</td></tr>
+<tr><td>投资复利<br><span class="note">1 级</span></td><td>每波结束获得现有铜币的 3%，单波最多 1000</td><td>中</td><td>可点。赚钱能手满级后开放。手里常存铜币时收益明显</td></tr>
+<tr><td>赏金猎人<br><span class="note">9 级</span></td><td>击杀赏金 +50%</td><td>中</td><td><b>必点</b>。经济第一项。击杀赏金直接多拿铜币，作者路线最先点满</td></tr>
+<tr><td>狩魔猎人<br><span class="note">5 级</span></td><td>击杀精英、首领的铜币 +200%</td><td>低</td><td>可点。赏金猎人 3 级后开放。精英波、首领波多拿钱</td></tr>
+<tr><td>回收达人<br><span class="note">5 级</span></td><td>建筑被摧毁时返还投入的 30%</td><td>低</td><td>按需。建筑被拆时返还铜币。守得住时用不上</td></tr>
+<tr><td>回收专家<br><span class="note">1 级</span></td><td>建筑被摧毁时再返还 20%；主动拆除(陷阱除外)按剩余生命比例返还，不低于 50%</td><td>低</td><td>按需。同上，换阵型频繁时才有用</td></tr>
+<tr><td>启动资金<br><span class="note">9 级</span></td><td>初始铜币 +100%</td><td>中</td><td><b>优先</b>。开局铜币翻倍，前几波更快造出矿山和兵营</td></tr>
+<tr><td>家资显赫<br><span class="note">通关三阶开放，5 级</span></td><td>初始铜币 +300，不吃「启动资金」的加成</td><td>中</td><td>可点。启动资金满级后开放，开局再多 300 铜币</td></tr>
+</table></div>
+<h3>建造</h3>
+<div class="tbl"><table>
+<tr><th>科技</th><th>满级效果</th><th>价位</th><th>建议</th></tr>
+<tr><td>偷工减料<br><span class="note">1 级</span></td><td>建造成本 −20%、建筑生命上限 −20%；可以停用</td><td>低</td><td>按需。省钱但建筑变脆。可以随时停用，按关卡开关</td></tr>
+<tr><td>记忆图纸<br><span class="note">9 级</span></td><td>局内可携带建筑种类 +9</td><td>高</td><td>可点。每局可带建筑种类，基础 8 种。主力打法 7 种已够用，想多带备用建筑再点</td></tr>
+<tr><td>过目不忘<br><span class="note">通关三阶开放，3 级</span></td><td>局内可携带建筑种类 +6</td><td>高</td><td>按需。记忆图纸满级后开放</td></tr>
+<tr><td>开拓领地<br><span class="note">通关二阶开放，3 级</span></td><td>可建造半径 +3 格</td><td>高</td><td>可点。可建造范围更大，铺两圈城墙更宽松</td></tr>
+</table></div>
+<h3>卡牌</h3>
+<div class="tbl"><table>
+<tr><th>科技</th><th>满级效果</th><th>价位</th><th>建议</th></tr>
+<tr><td>幸运护佑<br><span class="note">9 级</span></td><td>初始幸运 +50</td><td>中</td><td>可点。幸运越高越容易出高品质强化卡</td></tr>
+<tr><td>多重选择<br><span class="note">1 级</span></td><td>每次选卡的可选卡牌 +1</td><td>很高</td><td><b>优先</b>。每次选卡多一张可选。价位很高，但每波都受益</td></tr>
+<tr><td>卡牌锦囊<br><span class="note">3 级</span></td><td>出征可携带的卡包 +4</td><td>高</td><td>按需。多重选择之后开放，出征多带卡包</td></tr>
+<tr><td>天眷<br><span class="note">一阶 3 级，三阶 5 级</span></td><td>局内从卡牌获得的幸运 +20%（三阶满级 +30%）</td><td>中</td><td>按需。幸运类卡牌加成，构筑偏幸运时再点</td></tr>
+<tr><td>运筹帷幄<br><span class="note">5 级</span></td><td>初始刷新卡牌次数 +5</td><td>中</td><td>可点。开局多 5 次刷新，找关键卡更容易</td></tr>
+<tr><td>未雨绸缪<br><span class="note">1 级</span></td><td>每 5 波刷新卡牌次数 +1</td><td>中</td><td>可点。每 5 波多 1 次刷新，长局有用</td></tr>
+<tr><td>厄运抗性<br><span class="note">一阶 3 级，三阶 5 级</span></td><td>降低幸运的效果 −20%（三阶满级 −30%）</td><td>低</td><td>按需。减轻降低幸运的效果，遇到相关亡灵卡再点</td></tr>
+</table></div>
+<h3>家族</h3>
+<div class="tbl"><table>
+<tr><th>科技</th><th>满级效果</th><th>价位</th><th>建议</th></tr>
+<tr><td>科技外援<br><span class="note">通关三阶开放，1 级</span></td><td>出征可携带的家族科技数量 +1(基础 3 项)</td><td>高</td><td>按需。家族科技解锁后再看</td></tr>
+</table></div>
+</article>
+
+<article id="hero"><h2>英雄科技</h2>
+<p>英雄征召和英雄支援是作者路线第二步。之后建议先加伤害和冷却（超人力量、躯体过载），英雄被秒得多再补生存。</p>
+<figure class="tall"><img src="media/guide/tech-hero.webp" alt="英雄科技卡片：上阵、攻击、生存、体魄四组" loading="lazy" width="972" height="1164"><figcaption>英雄科技一览</figcaption></figure>
+<h3>上阵</h3>
+<div class="tbl"><table>
+<tr><th>科技</th><th>满级效果</th><th>价位</th><th>建议</th></tr>
+<tr><td>英雄征召<br><span class="note">5 级</span></td><td>英雄复活速度 +100%</td><td>低</td><td><b>必点</b>。作者路线第二步，先点满 5 级。英雄阵亡后回来得快，也是英雄支援的前置</td></tr>
+<tr><td>英雄支援<br><span class="note">1 级</span></td><td>出战英雄 +1：2 号位开局就上阵，3、4 号位随主堡升到 Lv3、Lv5 上阵</td><td>很高</td><td><b>必点</b>。英雄征召满级后立即点。多一名英雄开局上阵，前期压力明显减轻</td></tr>
+</table></div>
+<h3>攻击</h3>
+<div class="tbl"><table>
+<tr><th>科技</th><th>满级效果</th><th>价位</th><th>建议</th></tr>
+<tr><td>超人力量<br><span class="note">一阶 5 级，三阶 9 级</span></td><td>英雄伤害 +30%（三阶满级 +50%）</td><td>高</td><td><b>优先</b>。英雄伤害，梅林、达芬奇、罗宾汉都吃</td></tr>
+<tr><td>躯体过载<br><span class="note">10 级</span></td><td>英雄技能冷却速度 +20%</td><td>高</td><td><b>优先</b>。技能冷却更快，靠技能输出的英雄收益高</td></tr>
+<tr><td>狂暴意志<br><span class="note">1 级</span></td><td>英雄所有技能都在冷却时，全部冷却 −15 秒(吃冷却速度加成)，之后冷却 60 秒</td><td>中</td><td>按需。躯体过载 5 级后开放</td></tr>
+<tr><td>至极手速<br><span class="note">一阶 5 级，三阶 9 级</span></td><td>英雄普通攻击速度 +30%（三阶满级 +50%）</td><td>中</td><td>可点。普攻为主的英雄收益高</td></tr>
+<tr><td>无影之手<br><span class="note">1 级</span></td><td>英雄周围 3 格内亡灵超过 5 个时，普攻速度 +100%，持续 5 秒，冷却 90 秒</td><td>低</td><td>按需。至极手速 5 级后开放，近身作战的英雄才用得上</td></tr>
+<tr><td>英雄战技<br><span class="note">一阶 20 级，三阶 40 级</span></td><td>英雄的基础物攻、法攻 +4%（三阶满级 +8%）(和锻造神兵等基础攻击加成相加；精英不吃)；初始 10 级，每通关一阶地区上限 +10 级</td><td>独立</td><td>可点。加英雄基础攻击。按单独的曲线计价，前几级便宜，越往后越贵</td></tr>
+</table></div>
+<h3>生存</h3>
+<div class="tbl"><table>
+<tr><th>科技</th><th>满级效果</th><th>价位</th><th>建议</th></tr>
+<tr><td>锻体之术<br><span class="note">一阶 5 级，三阶 9 级</span></td><td>英雄生命上限 +30%（三阶满级 +50%）</td><td>高</td><td>可点。英雄更耐打，前排英雄优先</td></tr>
+<tr><td>不屈意志<br><span class="note">1 级</span></td><td>英雄濒死时 5 秒内保持 1 点生命，之后冷却 60 秒</td><td>高</td><td>可点。锻体之术 5 级后开放，防英雄被秒</td></tr>
+<tr><td>精钢之躯<br><span class="note">一阶 5 级，三阶 9 级</span></td><td>英雄自身的物理防御、法术防御 +30%（三阶满级 +50%），不算装备</td><td>中</td><td>可点。英雄自身双防</td></tr>
+<tr><td>躯体硬化<br><span class="note">一阶 5 级，三阶 9 级</span></td><td>英雄物理减伤 +30%（三阶满级 +50%）</td><td>中</td><td>可点。英雄物理减伤</td></tr>
+<tr><td>御魔屏障<br><span class="note">一阶 5 级，三阶 9 级</span></td><td>英雄法术减伤 +30%（三阶满级 +50%）</td><td>中</td><td>可点。英雄法术减伤，法术亡灵多的地图优先</td></tr>
+<tr><td>再生秘法<br><span class="note">一阶 5 级，三阶 9 级</span></td><td>英雄每秒回复 3%（三阶满级 5%） 最大生命</td><td>低</td><td>可点。英雄持续回血</td></tr>
+<tr><td>金刚不坏<br><span class="note">1 级</span></td><td>英雄生命低于 50% 时，物理减伤、法术减伤 +50%，持续 10 秒，冷却 30 秒</td><td>中</td><td>按需。两项减伤都 5 级后开放</td></tr>
+</table></div>
+<h3>体魄</h3>
+<div class="tbl"><table>
+<tr><th>科技</th><th>满级效果</th><th>价位</th><th>建议</th></tr>
+<tr><td>英雄体魄<br><span class="note">一阶 10 级，三阶 30 级</span></td><td>英雄的独立生命 +10%（三阶满级 +45%）(和别的生命加成相乘)；每通关一阶地区解锁 10 级，每满 10 级之后每级多加 0.5%</td><td>独立</td><td>可点。和其他生命加成相乘。前几级便宜，越往后越贵</td></tr>
+</table></div>
+</article>
+
+<article id="building"><h2>建筑科技</h2>
+<p>本命王牌是作者路线第三步，建筑伤害科技在第五步。物理路线点火药（火炮塔）、投石两组；法术路线点魔法一组。通用一组的射速、装填、弹匣两条路线都吃。</p>
+<figure class="tall"><img src="media/guide/tech-building.webp" alt="建筑科技卡片：通用、火药、弓弩、投石、魔法、城防、矿山、王牌" loading="lazy" width="1290" height="1536"><figcaption>建筑科技一览</figcaption></figure>
+<ul>
+<li><b>哪些建筑属于哪类</b>：火药类有火炮塔、火枪塔、喷火塔、防空火炮和地雷；投石类是投石塔；魔法类有火球塔、旋风塔、冰球塔、土刺塔、雷电塔、激光塔；弓弩类有箭塔、弩炮塔。</li>
+<li><b>重装弹药</b>：伤害 +20% 的同时射速 −9%。伤害、射速各自相加，所以其他伤害加成越高，它多出的伤害占比越小。前期是净赚；后期卡牌伤害堆得很高时，建议停用对比一下。</li>
+</ul>
+<h3>通用</h3>
+<div class="tbl"><table>
+<tr><th>科技</th><th>满级效果</th><th>价位</th><th>建议</th></tr>
+<tr><td>多槽弹匣<br><span class="note">5 级</span></td><td>建筑弹匣容量 +100%</td><td>低</td><td><b>优先</b>。弹匣翻倍，换弹次数减半</td></tr>
+<tr><td>自动装填<br><span class="note">9 级</span></td><td>建筑装填速度 +20%</td><td>中</td><td><b>优先</b>。建筑装填 +20%，弹匣打空后停火更短</td></tr>
+<tr><td>快速射击<br><span class="note">9 级</span></td><td>建筑射击速度 +20%</td><td>中</td><td><b>优先</b>。建筑射速 +20%，所有塔都吃</td></tr>
+<tr><td>精准打击<br><span class="note">9 级</span></td><td>建筑射击精度 +50%</td><td>低</td><td><b>优先</b>。提高命中，价位低；投石塔打远处容易偏，建议点</td></tr>
+<tr><td>致命打击<br><span class="note">9 级</span></td><td>建筑暴击率 +20%</td><td>中</td><td><b>优先</b>。建筑暴击，精准打击 3 级后开放</td></tr>
+<tr><td>至极速度<br><span class="note">通关三阶开放，5 级</span></td><td>建筑攻击速度 +10%、装填速度 +10%</td><td>高</td><td><b>优先</b>。通关三阶后开放，射速、装填各再 +10%</td></tr>
+<tr><td>备用弹匣<br><span class="note">通关三阶开放，1 级</span></td><td>建筑弹匣打空时立刻补满，冷却 20 秒</td><td>高</td><td>可点。通关三阶后开放</td></tr>
+<tr><td>重装弹药<br><span class="note">9 级</span></td><td>建筑伤害 +20%，射击速度 −9%</td><td>高</td><td><b>必点</b>。建筑伤害主项，伤害 +20%、射速 −9%。前期净赚；后期伤害加成堆得很高时收益变小，可以停用对比</td></tr>
+<tr><td>瞭望透镜<br><span class="note">一阶 3 级，三阶 5 级</span></td><td>所有建筑的视野范围 +6%（三阶满级 +10%）</td><td>低</td><td>按需。建筑视野，有瞭望塔时可不点</td></tr>
+</table></div>
+<h3>火药</h3>
+<div class="tbl"><table>
+<tr><th>科技</th><th>满级效果</th><th>价位</th><th>建议</th></tr>
+<tr><td>火药改良<br><span class="note">4 级</span></td><td>火药类建筑(含主堡)与火药类陷阱的伤害 +50%</td><td>中</td><td><b>必点</b>。物理路线必点。火炮塔伤害 +50%，主堡也吃</td></tr>
+<tr><td>冲药改良<br><span class="note">5 级</span></td><td>火药类建筑(含主堡)射程 +30%</td><td>中</td><td><b>优先</b>。火炮塔射程更远</td></tr>
+<tr><td>爆炸火药<br><span class="note">5 级</span></td><td>火药类建筑与地雷类陷阱的爆炸范围 +30%</td><td>中</td><td><b>优先</b>。火炮塔爆炸范围更大，清群更快</td></tr>
+</table></div>
+<h3>弓弩</h3>
+<div class="tbl"><table>
+<tr><th>科技</th><th>满级效果</th><th>价位</th><th>建议</th></tr>
+<tr><td>弩箭改良<br><span class="note">4 级</span></td><td>弓弩类建筑(含主堡上的箭塔)伤害 +50%</td><td>中</td><td>按需。弓弩类（箭塔、弩炮塔等）专用，主力打法不用</td></tr>
+<tr><td>弩机改良<br><span class="note">一阶 5 级，三阶 10 级</span></td><td>弓弩类建筑攻击速度 +10%（三阶满级 +20%）</td><td>中</td><td>按需。同上</td></tr>
+<tr><td>筋弦改良<br><span class="note">5 级</span></td><td>弓弩类建筑射程 +30%</td><td>中</td><td>按需。同上</td></tr>
+<tr><td>棱刺箭矢<br><span class="note">通关三阶开放，3 级</span></td><td>弓弩类建筑的伤害有 30% 概率附带流血，每秒造成这一击 20% 的伤害，持续 3 秒</td><td>中</td><td>按需。同上</td></tr>
+<tr><td>箭弦工艺<br><span class="note">通关三阶开放，3 级</span></td><td>弓弩类建筑弹速 +50%，物理穿透 +3，最大穿透数 +1</td><td>中</td><td>按需。同上</td></tr>
+</table></div>
+<h3>投石</h3>
+<div class="tbl"><table>
+<tr><th>科技</th><th>满级效果</th><th>价位</th><th>建议</th></tr>
+<tr><td>投石改良<br><span class="note">5 级</span></td><td>投石类建筑射程 +30%、伤害 +30%</td><td>中</td><td><b>必点</b>。物理路线必点。投石塔射程、伤害各 +30%</td></tr>
+<tr><td>投石强化<br><span class="note">5 级</span></td><td>投石类建筑伤害 +30%</td><td>中</td><td><b>必点</b>。物理路线必点。投石塔伤害再 +30%</td></tr>
+<tr><td>投臂改造<br><span class="note">通关三阶开放，3 级</span></td><td>投石类建筑弹速 +50%；命中后 30% 概率晕眩 1 秒</td><td>中</td><td><b>优先</b>。通关三阶后开放，弹速快了更容易打中</td></tr>
+</table></div>
+<h3>魔法</h3>
+<div class="tbl"><table>
+<tr><th>科技</th><th>满级效果</th><th>价位</th><th>建议</th></tr>
+<tr><td>奥术研究<br><span class="note">5 级</span></td><td>魔法建筑伤害 +30%</td><td>中</td><td><b>必点</b>。法术路线必点。魔法塔伤害 +30%</td></tr>
+<tr><td>秘法之源<br><span class="note">通关三阶开放，3 级</span></td><td>魔法建筑的法术穿透 +3</td><td>中</td><td>可点。通关三阶后开放，法术穿透</td></tr>
+<tr><td>法阵延展<br><span class="note">5 级</span></td><td>魔法塔射程 +30%</td><td>中</td><td><b>优先</b>。法术路线，魔法塔射程</td></tr>
+<tr><td>魔力源泉<br><span class="note">5 级</span></td><td>魔法塔装填速度 +30%</td><td>中</td><td><b>必点</b>。法术路线必点。魔法塔装填 +30%</td></tr>
+<tr><td>魔法秘罐<br><span class="note">5 级</span></td><td>魔法塔弹匣上限 +100%</td><td>低</td><td><b>优先</b>。法术路线，魔法塔弹匣翻倍</td></tr>
+</table></div>
+<h3>城防</h3>
+<div class="tbl"><table>
+<tr><th>科技</th><th>满级效果</th><th>价位</th><th>建议</th></tr>
+<tr><td>城墙加固<br><span class="note">9 级</span></td><td>所有建筑生命上限 +50%，城墙类 +100%</td><td>高</td><td><b>优先</b>。两条路线都受益，城墙更扛得住</td></tr>
+<tr><td>城墙硬化<br><span class="note">5 级</span></td><td>城墙和城门的防御 +6</td><td>中</td><td>可点。城墙、城门防御</td></tr>
+<tr><td>城体抬高<br><span class="note">5 级</span></td><td>站在城墙上的射程、视野、施法距离加成 +60%(25% → 40%)</td><td>低</td><td>可点。火炮手登墙时射程更远</td></tr>
+<tr><td>城门加固<br><span class="note">3 级</span></td><td>城门生命惩罚减轻 100%(−40% → 没有惩罚)</td><td>很低</td><td>可点。价位很低，3 级点满</td></tr>
+<tr><td>城防维护<br><span class="note">4 级</span></td><td>每波结束建筑额外回复 4% 最大生命(基础 1%)</td><td>低</td><td>可点。每波结束建筑多回血</td></tr>
+<tr><td>维修技术<br><span class="note">通关三阶开放，5 级</span></td><td>对建筑的治疗效果：维修、回复、每波结束的回复 +30%</td><td>中</td><td>可点。通关三阶后开放，配合修理塔</td></tr>
+</table></div>
+<h3>矿山</h3>
+<div class="tbl"><table>
+<tr><th>科技</th><th>满级效果</th><th>价位</th><th>建议</th></tr>
+<tr><td>矿石开采<br><span class="note">5 级</span></td><td>矿山可建数量 +10</td><td>中</td><td><b>优先</b>。作者阵型主堡四周铺矿山，经济更稳</td></tr>
+<tr><td>矿石采掘<br><span class="note">5 级</span></td><td>矿山每波收入 +60%</td><td>中</td><td><b>优先</b>。矿山每波收入 +60%</td></tr>
+</table></div>
+<h3>王牌</h3>
+<div class="tbl"><table>
+<tr><th>科技</th><th>满级效果</th><th>价位</th><th>建议</th></tr>
+<tr><td>本命王牌<br><span class="note">一阶 1 级，三阶 2 级</span></td><td>开局选一种王牌塔楼作为本命王牌；每波结束积攒 0.1（三阶满级 0.15） 卡值，满 1 抽一次本命强化(只出伤害 / 攻速 / 生命 / 专属强化和专属超强化，都给本命王牌)</td><td>中</td><td><b>必点</b>。作者路线第三步。英雄征召期间有多余科技点就先点</td></tr>
+</table></div>
+</article>
+
+<article id="training"><h2>训练科技</h2>
+<p>兵营扩编是作者路线第四步，武器改装在第五步。神机营的火炮手是物理远程士兵，吃「物理远程」一组；步兵营的大盾卫持盾挡线，吃生命、防御和格挡。火炮塔的「火药改良」只加建筑，不加火炮手。</p>
+<figure class="tall"><img src="media/guide/tech-training.webp" alt="训练科技卡片：兵营、物理远程、通用训练、物理近战、法术、骑兵、编制" loading="lazy" width="1290" height="1454"><figcaption>训练科技一览</figcaption></figure>
+<h3>兵营</h3>
+<div class="tbl"><table>
+<tr><th>科技</th><th>满级效果</th><th>价位</th><th>建议</th></tr>
+<tr><td>民兵训练<br><span class="note">5 级</span></td><td>一阶兵营(民兵训练营、筑城军营、克略骑营)的训练速度 +30%</td><td>很低</td><td>按需。一阶兵营训练速度。只作为后两项的前置</td></tr>
+<tr><td>征召训练<br><span class="note">5 级</span></td><td>二阶兵营(征召训练营)的训练速度 +30%</td><td>很低</td><td>按需。二阶兵营训练速度。点到 3 级解锁标准训练</td></tr>
+<tr><td>标准训练<br><span class="note">5 级</span></td><td>三阶兵营(骑兵营、神机营、步兵营、教堂、机械营、法师塔、元素塔)的训练速度 +30%</td><td>低</td><td>可点。神机营、步兵营都是三阶兵营，补兵更快</td></tr>
+<tr><td>兵营扩编<br><span class="note">一阶 5 级，三阶 10 级</span></td><td>兵营数量上限 +10（三阶满级 +15）</td><td>高</td><td><b>必点</b>。作者路线第四步。一阶满级兵营上限 20 座，按 16/4 或 12/8 摆神机营和步兵营</td></tr>
+<tr><td>战争动员<br><span class="note">通关三阶开放，1 级</span></td><td>所有兵营驻军上限 +1</td><td>很高</td><td><b>优先</b>。通关三阶后开放。20 座兵营合计多 20 名士兵</td></tr>
+</table></div>
+<h3>物理远程</h3>
+<div class="tbl"><table>
+<tr><th>科技</th><th>满级效果</th><th>价位</th><th>建议</th></tr>
+<tr><td>装填训练<br><span class="note">一阶 5 级，三阶 10 级</span></td><td>远程士兵装填速度 +10%（三阶满级 +20%）</td><td>中</td><td><b>优先</b>。火炮手装填速度</td></tr>
+<tr><td>射击训练<br><span class="note">一阶 5 级，三阶 9 级</span></td><td>物理远程士兵精度 +30%（三阶满级 +50%），精准值 +12%</td><td>低</td><td><b>优先</b>。火炮手命中，价位低</td></tr>
+<tr><td>精准训练<br><span class="note">一阶 5 级，三阶 9 级</span></td><td>物理远程士兵的暴击值 +12%（三阶满级 +20%）</td><td>中</td><td>可点。火炮手暴击，射击训练 3 级后开放</td></tr>
+<tr><td>武器改装<br><span class="note">一阶 5 级，三阶 9 级</span></td><td>物理远程士兵造成伤害 +30%（三阶满级 +50%）</td><td>高</td><td><b>必点</b>。火炮手伤害，物理路线训练类首选</td></tr>
+<tr><td>射速训练<br><span class="note">一阶 5 级，三阶 10 级</span></td><td>物理远程士兵攻击速度 +10%（三阶满级 +20%）</td><td>中</td><td><b>优先</b>。火炮手攻击速度</td></tr>
+<tr><td>致残弹头<br><span class="note">一阶 5 级，三阶 9 级</span></td><td>物理远程士兵的暴击伤害倍率 +30%（三阶满级 +50%）(默认 150% → 180%)</td><td>中</td><td>可点。配合精准训练</td></tr>
+<tr><td>穿透弹药<br><span class="note">5 级</span></td><td>远程士兵物理穿透 +6</td><td>中</td><td><b>优先</b>。物理穿透 +6，后期亡灵防御高时明显</td></tr>
+</table></div>
+<h3>通用训练</h3>
+<div class="tbl"><table>
+<tr><th>科技</th><th>满级效果</th><th>价位</th><th>建议</th></tr>
+<tr><td>跑步训练<br><span class="note">一阶 5 级，三阶 9 级</span></td><td>士兵移动速度 +30%（三阶满级 +50%）</td><td>低</td><td>按需。移动速度，士兵多数时间驻守，收益小</td></tr>
+<tr><td>越野训练<br><span class="note">5 级</span></td><td>士兵地形减速 −60%</td><td>很低</td><td>按需。地形减速多的地图再点</td></tr>
+<tr><td>偏斜训练<br><span class="note">5 级</span></td><td>士兵偏斜率 +12%，敏捷系兵种 +30%</td><td>低</td><td>按需。偏斜率，敏捷系兵种收益高</td></tr>
+<tr><td>抗击训练<br><span class="note">一阶 5 级，三阶 9 级</span></td><td>士兵生命上限 +30%（三阶满级 +50%）</td><td>高</td><td><b>优先</b>。士兵生命，大盾卫挡线更稳，火炮手也吃</td></tr>
+<tr><td>防守训练<br><span class="note">5 级</span></td><td>持盾士兵格挡防御 +30%</td><td>低</td><td>可点。大盾卫持盾，格挡防御 +30%</td></tr>
+<tr><td>护甲训练<br><span class="note">一阶 5 级，三阶 9 级</span></td><td>士兵物理防御 +6（三阶满级 +10）</td><td>中</td><td>可点。士兵物理防御</td></tr>
+<tr><td>抗魔训练<br><span class="note">一阶 5 级，三阶 9 级</span></td><td>士兵法术防御 +12（三阶满级 +20）</td><td>中</td><td>可点。士兵法术防御，法术亡灵多的地图优先</td></tr>
+<tr><td>抵抗训练<br><span class="note">5 级</span></td><td>士兵的控制抗性 +10%：受到的控制时间 ÷ (1 + 抗性)，和卡牌「心如止水」相加</td><td>低</td><td>按需。控制抗性，被控多的地图再点</td></tr>
+</table></div>
+<h3>物理近战</h3>
+<div class="tbl"><table>
+<tr><th>科技</th><th>满级效果</th><th>价位</th><th>建议</th></tr>
+<tr><td>力量训练<br><span class="note">一阶 5 级，三阶 9 级</span></td><td>士兵近战伤害 +30%（三阶满级 +50%）</td><td>高</td><td>可点。大盾卫近战伤害。步兵营以挡线为主，排在生命之后</td></tr>
+<tr><td>劲力训练<br><span class="note">5 级</span></td><td>近战士兵物理穿透 +6</td><td>中</td><td>按需。近战输出向，主力打法排在后面</td></tr>
+<tr><td>要害训练<br><span class="note">一阶 5 级，三阶 9 级</span></td><td>士兵近战的暴击值 +12%（三阶满级 +20%）</td><td>中</td><td>按需。同上</td></tr>
+<tr><td>武器训练<br><span class="note">一阶 5 级，三阶 10 级</span></td><td>士兵近战攻击速度 +10%（三阶满级 +20%）</td><td>中</td><td>按需。同上</td></tr>
+<tr><td>武技训练<br><span class="note">5 级</span></td><td>士兵近战攻击破格挡的概率 +30%</td><td>低</td><td>按需。同上</td></tr>
+</table></div>
+<h3>编制</h3>
+<div class="tbl"><table>
+<tr><th>科技</th><th>满级效果</th><th>价位</th><th>建议</th></tr>
+<tr><td>王牌编制<br><span class="note">通关三阶开放，1 级</span></td><td>兵营士兵每名占 2 个驻军，生命 ×200%，攻击速度、装填速度、技能冷却速度 ×2，训练时间 ×2</td><td>高</td><td>按需。单兵翻倍、名额减半，总量基本不变，训练还会变慢，按需试用</td></tr>
+</table></div>
+<h3>法术</h3>
+<div class="tbl"><table>
+<tr><th>科技</th><th>满级效果</th><th>价位</th><th>建议</th></tr>
+<tr><td>法术训练<br><span class="note">5 级</span></td><td>士兵造成的法术伤害 +30%</td><td>中</td><td>按需。只对法术伤害的士兵（法师营、教堂等）有效，主力打法不用</td></tr>
+<tr><td>破魔训练<br><span class="note">5 级</span></td><td>士兵的法术穿透 +5</td><td>中</td><td>按需。同上</td></tr>
+<tr><td>施法训练<br><span class="note">5 级</span></td><td>魔法士兵的施法速度 +30%</td><td>中</td><td>按需。同上</td></tr>
+</table></div>
+<h3>骑兵</h3>
+<div class="tbl"><table>
+<tr><th>科技</th><th>满级效果</th><th>价位</th><th>建议</th></tr>
+<tr><td>战马训练<br><span class="note">通关二阶开放，5 级</span></td><td>骑兵移动速度 +25%；冲锋伤害倍率 +0.25</td><td>中</td><td>按需。骑兵营专用</td></tr>
+<tr><td>骑乘训练<br><span class="note">通关二阶开放，5 级</span></td><td>骑兵转向速度 +25%</td><td>低</td><td>按需。骑兵营专用</td></tr>
+</table></div>
+</article>
+
+<article id="others"><h2>陷阱、野战、精英、生产</h2>
+<p>主力打法不用陷阱，野战科技只对特定地图有用，这两页可以后放。</p>
+<h3>陷阱</h3>
+<div class="tbl"><table>
+<tr><th>科技</th><th>满级效果</th><th>价位</th><th>建议</th></tr>
+<tr><td>快速布置<br><span class="note">10 级</span></td><td>陷阱恢复速度 +20%</td><td>低</td><td>按需。主力打法不用陷阱</td></tr>
+<tr><td>尖刺改良<br><span class="note">9 级</span></td><td>尖刺陷阱伤害 +50%</td><td>低</td><td>按需。同上</td></tr>
+<tr><td>锋锐地刺<br><span class="note">3 级</span></td><td>尖刺造成伤害时有 40% 概率附带流血，每秒造成这一击 50% 的伤害，持续 3 秒</td><td>低</td><td>按需。同上</td></tr>
+<tr><td>兽夹改良<br><span class="note">9 级</span></td><td>捕兽夹、魔法黏胶的控制时长 +100%</td><td>低</td><td>按需。捕兽夹开局自带，想用控制陷阱时再点</td></tr>
+<tr><td>成本改良<br><span class="note">5 级</span></td><td>陷阱造价 −30%</td><td>很低</td><td>按需。同上</td></tr>
+</table></div>
+<h3>野战</h3>
+<div class="tbl"><table>
+<tr><th>科技</th><th>满级效果</th><th>价位</th><th>建议</th></tr>
+<tr><td>战地医院<br><span class="note">5 级</span></td><td>每波结束英雄、士兵额外回复 20% 最大生命(基础 20%)；在城内每秒另回 5%</td><td>中</td><td>可点。每波结束英雄、士兵多回 20% 生命，城内还持续回血</td></tr>
+<tr><td>保暖衣物<br><span class="note">5 级</span></td><td>冰原移速惩罚、冰霜减速 −60%</td><td>很低</td><td>按需。冰原地图再点，价位很低</td></tr>
+<tr><td>涉水训练<br><span class="note">5 级</span></td><td>黄沙海岸浅滩、深海的移速惩罚 ÷ (1 + 60%)，和场景卡「水性训练」相加</td><td>很低</td><td>按需。黄沙海岸地图再点，价位很低</td></tr>
+<tr><td>防潮火药<br><span class="note">5 级</span></td><td>雨天、雷暴下的火焰伤害 70% → 100%</td><td>很低</td><td>按需。雨天、雷暴地图用火焰伤害时再点，价位很低</td></tr>
+<tr><td>沙漠适应<br><span class="note">5 级</span></td><td>沙尘暴的视野惩罚 −60%</td><td>很低</td><td>按需。有沙尘暴的地图再点，价位很低</td></tr>
+</table></div>
+<h3>精英</h3>
+<p>精英科技管训练所、精英编制和精英属性，要等训练所、精英系统开放后才用得上（参见<a href="guide.html#res">新手攻略的解锁表</a>）。开放后建议先点「精英编制」（每局可上阵的精英 +3，价位很高）和「精英训练」，再点精英体魄、武艺、甲胄。</p>
+<h3>生产</h3>
+<p>生产科技提高开拓地的税收、建材、科研点、设计点和原料产出，以及道路、马车、水运等运力；通关三阶后还能解锁工会、驿站、码头、税务所、伐木场等开拓地建筑。开拓地开始稳定产出后，建议先点「科研中心」「设计中心」「建材择选」，产出的资源又能用来点战斗科技。</p>
+</article>
+
+<article id="order"><h2>推荐顺序</h2>
+<h3>作者路线（必点）</h3>
+<ol>
+<li>赏金猎人 9 级 → 赚钱能手 5 级，稳过困难。</li>
+<li>英雄征召 5 级 → 英雄支援；有余就点本命王牌。</li>
+<li>兵营扩编一阶满级，上限 20 座。</li>
+<li>伤害科技：物理路线重装弹药、火药改良、投石改良、投石强化、武器改装；法术路线奥术研究、魔力源泉。</li>
+</ol>
+<h3>之后（建议）</h3>
+<ol>
+<li>建筑射速、装填、弹匣、命中：快速射击、自动装填、多槽弹匣、精准打击。</li>
+<li>火炮手和大盾卫：射速训练、装填训练、射击训练、抗击训练。</li>
+<li>经济补强：矿石开采、矿石采掘（矿山上限 20 座、收入 +60%），启动资金。</li>
+<li>城墙加固，配合神圣墙。</li>
+<li>英雄：超人力量、躯体过载。</li>
+<li>多重选择。</li>
+<li>通关三阶后：战争动员、至极速度、投臂改造，把伤害类科技继续点到 9 级。</li>
+</ol>
+</article>
+
+<footer><p>上一篇：<a href="guide-buildings.html">建筑攻略</a> · <a href="./">返回官网</a> · 有问题进 QQ 群 1126694396 交流。</p></footer>
+</div>
+</body>
+</html>
