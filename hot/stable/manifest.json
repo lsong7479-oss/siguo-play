@@ -1,11 +1,11 @@
 {
  "ch": "stable",
- "ver": "0.14.12.4f",
- "code": 398,
- "size": 44058417,
- "sha256": "c8b69b16365bf8cd21fa7f033dd014fb32bb00a6d39a162645d1d509a7f4bf86",
+ "ver": "0.14.12.4g",
+ "code": 400,
+ "size": 44128380,
+ "sha256": "679855ad9eda50344e103afdbba969cd44dcae6267150a2473ab69a2db3cceda",
  "minLoader": 1,
- "sig": "J4ewW+PZIXuEvZ6f7gKeEh5R3kHlqQwiZZJFTGnO/7Dvm3Lo0A4FCowaghxFMIrJUW9avxYlKsD/3Gzt0/Pgpw==",
- "note": "精英立绘衣服换新贴图；宝石一键升级品质、仓库装备页一键出售；新版特效：旧版不再叠在上面、爆炸淡入淡出并延长、几颗叠在一起不再串；毒瓶等大量落地的卡顿分散到几帧；经营模式建筑产量与税收显示改为实际到手的数",
- "at": "2026-12-13 09:59 UTC"
+ "sig": "XmyZY5Gsz5GAAkRdZF5Gfl+uoG4fz6Vo3IkmlhKKiVYfBfjBFk/XD+HKreubggdhTxth3rsApdrE/WPusDvH9g==",
+ "note": "开拓地之间可以调配食物、衣物、家具、首饰等成品，调配要先造驿站或码头；城里的「皮衣」改叫「华服」，局外的加工品也改了名字，和城里的商品分开。经营模式交给玩家的资源按简易模式折算。建筑页一直显示进阶项。剧情里的精英按剧情设定的长相出场，公爵和国王换上专门的立绘。九阶、十阶亡灵难度回调一半，不老神王生命提到 50 万。源能王城的亡灵电能塔不会再把士兵一直电得动不了。炼毒炮塔结算更省。",
+ "at": "2026-12-13 17:49 UTC"
 }
