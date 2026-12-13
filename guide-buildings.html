@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>死国开拓者 · 建筑攻略（一到三阶）</title>
+<meta name="description" content="《死国开拓者》建筑攻略：一到三阶地区可研发的 36 种建筑的属性、一二三阶进化怎么选、培养价值与培养顺序。">
+<link rel="canonical" href="https://lsong7479-oss.github.io/siguo-play/guide-buildings.html">
+<link rel="icon" href="media/favicon.png?v=3">
+<link rel="apple-touch-icon" href="media/apple-touch-icon.png?v=3">
+<meta property="og:title" content="死国开拓者 · 建筑攻略（一到三阶）">
+<meta property="og:description" content="一到三阶的建筑属性、进化选择和培养优先级，一页看完。">
+<meta property="og:image" content="https://lsong7479-oss.github.io/siguo-play/media/share.jpg">
+<style>
+:root{--bg:#120d14;--panel:#1d1620;--line:#4a3a2a;--gold:#e8c66a;--bone:#efe4cc;--ash:#a8998a}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--bone);font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;line-height:1.8}
+a{color:var(--gold)}
+.wrap{max-width:820px;margin:0 auto;padding:32px 16px 56px}
+h1{font-family:"Noto Serif SC",serif;color:var(--gold);font-size:30px;margin:0 0 6px;letter-spacing:.04em}
+.lead{color:var(--ash);margin:0 0 18px}
+.nav{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 28px}
+.nav a{padding:4px 12px;text-decoration:none;box-shadow:inset 0 0 0 1px var(--line);background:var(--panel)}
+article{background:var(--panel);box-shadow:inset 0 0 0 1px var(--line);padding:18px 22px 12px;margin:0 0 22px;scroll-margin-top:12px}
+article h2{font-family:"Noto Serif SC",serif;color:var(--gold);font-size:24px;margin:0 0 8px;letter-spacing:.06em}
+article h3{font-size:17px;color:var(--gold);margin:20px 0 6px}
+ul,ol{padding-left:22px;margin:6px 0 12px}
+li{margin:4px 0}
+p{margin:8px 0}
+b{color:var(--gold);font-weight:600}
+.tbl{overflow-x:auto;margin:8px 0 14px}
+table{border-collapse:collapse;width:100%;font-size:15px;min-width:420px}
+th,td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}
+th{background:#2a2030;color:var(--gold);font-weight:600;white-space:nowrap}
+figure{margin:14px 0;text-align:center}
+figure img{max-width:100%;height:auto;image-rendering:auto;box-shadow:0 0 0 1px var(--line)}
+figure.tall img{max-height:760px;width:auto}
+figcaption{color:var(--ash);font-size:14px;margin-top:6px}
+.note{color:var(--ash);font-size:14px}
+footer{color:var(--ash);font-size:14px;margin-top:32px}
+@media (max-width:520px){article{padding:14px 14px 8px}h1{font-size:26px}figure.tall img{max-height:none;width:100%}}
+.guides{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.guides a,.guides span{padding:4px 12px;text-decoration:none;box-shadow:inset 0 0 0 1px var(--line);background:var(--panel)}
+.guides span{color:var(--bone);background:#2a2030}
+.guides em{color:var(--ash);font-style:normal;align-self:center}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="nav"><a href="./">返回官网</a><a href="play/">在线试玩</a></div>
+<div class="guides"><em>攻略目录</em><a href="guide.html">新手开荒</a><a href="guide-wilds.html">荒野分析</a><span>建筑</span></div>
+<h1>建筑攻略（一到三阶）</h1>
+<p class="lead">按 v0.14.12.4f 整理。只讲一到三阶地区就能研发的 36 种建筑：开局自带 4 种，开局就能研发 27 种，通关任意二阶地区后的炼毒塔，通关三阶地区后的教堂、机械营、防空火炮、聚魔法阵。属性和进化数值来自游戏数据表；打法沿用<a href="guide.html">新手开荒攻略</a>里作者 Song 的路线。标「建议」的内容是整理者的推荐，以实战为准。</p>
+<div class="nav"><a href="#sum">先看结论</a><a href="#grow">怎么培养</a><a href="#core">主力建筑</a><a href="#magic">法术路线</a><a href="#others">其余建筑</a><a href="#order">培养顺序</a></div>
+
+<article id="sum"><h2>先看结论</h2>
+<ul>
+<li><b>主力打法只用 7 种</b>：神机营、步兵营、火炮塔、投石塔、瞭望塔、矿山、城墙（研发神圣墙后换神圣墙）。每局最多带 8 种建筑，城门总是自带，这 7 种之外还空 1 格。</li>
+<li><b>法术路线</b>：火炮塔、投石塔换成火球塔、旋风塔；打首领补激光塔，提高输出补雷电塔。瞭望塔对魔法塔无效，法术路线可以不带。</li>
+<li><b>资源先投主力</b>：研发、局外经验、基础加成、进化都先给这几种，其余建筑研发出来备用即可。</li>
+</ul>
+<figure><img src="media/guide/build-routes.webp" alt="主力建筑进化路线" loading="lazy"><figcaption>主力建筑进化路线（游戏素材绘制；矿山按作者打法，其余为建议）</figcaption></figure>
+</article>
+
+<article id="grow"><h2>建筑怎么培养</h2>
+<p>一座建筑变强分五个环节，前四个在营地「建筑」页，最后一个在局内。</p>
+<ol>
+<li><b>研发</b>：花设计点和银币解锁。开局就能研发的建筑要 100、200 或 400 设计点（银币为设计点的 2.5 倍）；炼毒塔 600 设计点，三阶地区的教堂、机械营、防空火炮、聚魔法阵各 800 设计点。</li>
+<li><b>局外等级</b>：每局结算时，把这一局的经验分给用过的建筑。等级上限一开始是 10 级，每通关一阶地区 +10。等级本身不加属性，只决定基础加成最多能升到几级。</li>
+<li><b>基础加成</b>：花设计点和银币逐级升，不能超过局外等级。塔楼有锻造（攻击）、加固（生命）、校准（命中）、要害（暴击）；兵营有武备（士兵攻击）、体魄（士兵生命）；城墙有加固（生命）、坚硬（防御）。攻击类 1～10 级每级 +3%，生命类每级 +2%，11 级起每级再多一点。第 1 级只要 10 设计点 + 25 银币，之后逐级小幅上涨，营地有「一键升级」。</li>
+<li><b>进化</b>：分一阶、二阶、三阶，每阶 3 个左右的选项。每个选项单独花钱解锁，每阶同时只能带 1 个；标了前置的二阶，要带着对应的一阶才生效。二阶、三阶不需要通关对应地区，研发了建筑就能买。三阶要这座建筑在局内升到 Lv5 并强化 3 次（显示 Lv8）才生效，每座单独算。
+  <div class="tbl"><table>
+  <tr><th>进化价（每个选项）</th><th>一阶</th><th>二阶</th><th>三阶</th></tr>
+  <tr><td>开局可研发的建筑</td><td>600 设计点 + 1500 银币</td><td>900 + 2250</td><td>1200 + 3000</td></tr>
+  <tr><td>二阶地区的建筑（炼毒塔）</td><td>900 + 2250</td><td>1200 + 3000</td><td>1500 + 3750</td></tr>
+  <tr><td>三阶地区的建筑</td><td>1200 + 3000</td><td>1500 + 3750</td><td>1800 + 4500</td></tr>
+  </table></div></li>
+<li><b>局内升级</b>：花铜币从 Lv1 升到 Lv5。塔楼 Lv5 伤害 ×2.5、生命 ×2.2、射程 +1 格，四次升级合计花掉造价的 3.4 倍；Lv5 之后还能强化，每次攻击 +6%、生命 +5%。兵营 Lv1～5 驻军上限 2～6 名，士兵属性 ×1～×1.45，训练速度最多 +40%。城墙、神圣墙 Lv5 生命是 Lv1 的 6.2 倍。</li>
+</ol>
+<p class="note">更往后的塔楼进阶要建筑局外等级 50 和地区物资，不在本篇范围。</p>
+</article>
+
+<article id="core"><h2>主力建筑</h2>
+<figure><img src="media/guide/build-camps.webp" alt="兵营一览" loading="lazy"><figcaption>兵营一览（游戏素材绘制，金框为主力）</figcaption></figure>
+<h3>神机营（火炮手）</h3>
+<ul>
+<li><b>属性</b>：造价 240，生命 700，驻军 2～6 名。火炮手生命 260、防御 4.2，炮击伤害 90，射程 6.5 格，1 格范围，物理穿透 6，每发装填 4.5 秒。</li>
+<li><b>进化（建议）</b>：一阶「抛射轰炸」（火炮手伤害 +30%，改为越过建筑的抛射，射程 +40%，偏移 +50%）；二阶「喷射火药」（射程 +1 格，伤害 +30%）；三阶「压缩火药」（伤害 +50%，独立乘区；命中附带灼烧；炮弹爆炸半径 +0.75 格）。三个都加在火炮手身上，正好对上全火炮手的编制。</li>
+<li><b>培养价值：最高</b>。主力输出，局外经验和基础加成第一个给它；基础加成升士兵攻击。</li>
+</ul>
+<h3>步兵营（大盾卫）</h3>
+<ul>
+<li><b>属性</b>：大盾卫生命 550、防御 10.5，格挡 70%，3 格内的亡灵优先攻击它，几乎不会被打出僵直。</li>
+<li><b>进化（建议）</b>：一阶「方阵训练」（周围 4 格内每有 1 名士兵，减伤 +5%，最多 25%）；二阶「拦截禁令」（大盾卫结成圆阵，替身边的守军挡下远程弹道，圆阵外 1 格的亡灵减速 50%，阵里的大盾卫减伤效果 +50%）；三阶「重盾屏障」（替 3 格内的队友承受伤害，格挡时获得 15% 最大生命的护盾）。</li>
+<li><b>培养价值：高</b>。只占 2～8 座，任务是替火炮手扛伤害；基础加成先升士兵生命，再升士兵攻击。</li>
+</ul>
+<figure><img src="media/guide/build-towers.webp" alt="物理塔楼一览" loading="lazy"><figcaption>物理塔楼一览（游戏素材绘制，金框为主力）</figcaption></figure>
+<h3>火炮塔</h3>
+<ul>
+<li><b>属性</b>：造价 200，生命 440，伤害 90，射程 8 格，1.4 格范围，物理穿透 10，弹匣 5 发，装填 5 秒。</li>
+<li><b>进化（建议）</b>：一阶「高爆弹」（伤害 +25%，爆炸范围 +40%）；二阶「连发弹匣」（弹匣 +5，攻速 +25%）；三阶「机电装置」（每 15 秒有 10 秒攻速 ×2.5，平均下来攻速约翻倍），想要更大的爆炸范围就换「力大砖飞」（爆炸半径 +0.5 格，爆炸伤害 +50%）。</li>
+<li><b>另一条线</b>：燃烧弹 → 高燃汽油 → 火焰蔓延，靠火坑打持续伤害，适合怪多血薄的波次（建议）。</li>
+<li><b>培养价值：最高</b>（物理路线）。外圈主力。</li>
+</ul>
+<h3>投石塔</h3>
+<ul>
+<li><b>属性</b>：造价 160，生命 390，伤害 70，射程 10 格，最小射程 3 格，1.4 格范围。抛射越过建筑，越远越难打准；每发都要装填 4.5 秒，Lv4 起弹匣 +1。</li>
+<li><b>进化（建议）</b>：一阶「破片」（落地崩出 6 块碎石，各 30% 伤害）；二阶「弹射碎石」（再崩出 3 块弹射投石，各 50% 伤害，每块落地又崩出 6 块碎石）；三阶「天火巨石」（爆炸范围内另加这一发 25% 的火焰法术伤害，并留下火坑）。打不准的情况明显时，三阶换「校准镜头」（视野 +5 格，目标在视野一半以内时命中不偏）。</li>
+<li><b>培养价值：高</b>。射程最远，放内圈隔着城墙打。</li>
+</ul>
+<h3>瞭望塔</h3>
+<ul>
+<li><b>属性</b>：造价 60，生命 250，视野 13 格。周围 9×9 格内的塔射程 +10%、精度 +10%、命中 +5，魔法塔不受影响，多座不叠加；可驻扎 2 名远程士兵，射程、视野 +50%。</li>
+<li><b>进化（建议）</b>：一阶「鹰巢」（射程、精度加成从 10% 提到 20%，命中 +10，视野 +3 格）；需要更大覆盖就选「烽火台」（光环 11×11，光环内的塔伤害 +10%）。二阶：腐化之地起有隐身幽灵，选「照明」（照出 5 格内普通隐身的亡灵）；没有隐身亡灵的图选「弱点洞悉」（5 格内建筑暴击率 +10%）。没有三阶进化。</li>
+<li><b>培养价值：中高</b>。便宜，放在内城四角给火炮塔、投石塔加射程。</li>
+</ul>
+<h3>矿山</h3>
+<ul>
+<li><b>属性</b>：造价 120，生命 320。每波结束额外给铜币，Lv1～5 为 20 / 30 / 40 / 50 / 60，Lv5 后每强化 1 次 +10；最多 10 座，科技「矿石开采」每级 +2 座。</li>
+<li><b>进化</b>：一阶「盾构机械」、二阶「钢铁盾构」，每座矿山每波稳定多拿 20 铜币。没有三阶进化。</li>
+<li><b>补充（建议）</b>：「矿道发掘」「地质勘探」按轮加成，一轮 20 波，每轮各 +20%。矿山升满并刷无尽波次时，第 21 波起百分比加成会超过盾构的固定加成。</li>
+<li><b>培养价值：高</b>（经济）。熟悉之后先造矿山发育，再造兵营、围城墙、上塔楼。</li>
+</ul>
+<figure><img src="media/guide/build-walls.webp" alt="城墙与陷阱一览" loading="lazy"><figcaption>城墙与陷阱一览（游戏素材绘制，金框为主力）</figcaption></figure>
+<h3>城墙与神圣墙</h3>
+<ul>
+<li><b>城墙</b>：每格 12 铜币，生命 400，防御 2。前期用它。</li>
+<li><b>神圣墙</b>：每格 40 铜币，生命 320（城墙的 80%），战斗中每秒回复 1% 最大生命，受到伤害后 3 秒内回复速度降低 80%。研发后换上。</li>
+<li><b>进化（建议）</b>：两种墙的进化分开买。一阶都选「紧急加厚」（生命 +20%，独立乘区；神圣墙的回复按最大生命算，也跟着涨）。二阶：普通城墙选「控制成本」（造价和升级费用 −20%）省钱；神圣墙选「神圣庇佑」（受伤后的回复惩罚从 −80% 降到 −50%）。三阶神圣墙选「免疫屏障」（每 5 秒获得 3 秒 90% 免伤）；墙后塔楼掉血多时换「圣光领域」（每秒给 3×3 范围内的建筑回复 1% 最大生命，城墙 5 级后 5×5）。普通城墙没有三阶进化。</li>
+<li><b>培养价值：高</b>。基础加成升生命。</li>
+</ul>
+</article>
+
+<article id="magic"><h2>法术路线</h2>
+<figure><img src="media/guide/build-magic.webp" alt="魔法塔与功能建筑一览" loading="lazy"><figcaption>魔法塔与功能建筑一览（游戏素材绘制，金框为主力）</figcaption></figure>
+<h3>火球塔</h3>
+<ul>
+<li><b>属性</b>：造价 180，生命 420，伤害 46，射程 7 格，1.3 格范围法术伤害，灼烧并留下火坑。</li>
+<li><b>进化（建议）</b>：一阶「燃烧」→ 二阶「火海」（火坑 3.5 格、持续 8 秒，每秒这一发 30% 的火焰伤害；灼烧每秒 30%，持续 4 秒）。另一条「爆裂」→「爆炎」偏单点爆发。没有三阶进化。</li>
+<li><b>培养价值：最高</b>（法术路线）。外圈主力。雨天、雷暴火焰伤害只有 70%。</li>
+</ul>
+<h3>旋风塔</h3>
+<ul>
+<li><b>属性</b>：造价 150，生命 380，射程 7 格。旋风 1.6 格，持续 4 秒，每 0.5 秒一跳 3.6 伤害并减速 50%。</li>
+<li><b>进化（建议）</b>：一阶「漩涡」→ 二阶「龙卷」（旋风 2.5 格，把亡灵吸向中心，旋风里的亡灵受到的伤害 +15%，每一跳比上一跳 +7.5%）。把亡灵吸成一团，外圈火球塔的火海能烧到更多。首领和重型不会被吸动。没有三阶进化。</li>
+<li><b>培养价值：高</b>（法术路线）。内圈。</li>
+</ul>
+<h3>激光塔（补首领）</h3>
+<ul>
+<li><b>属性</b>：造价 200，生命 440，射程 6.5 格。锁定一个目标每 0.15 秒照射一次，每次 9.5 伤害，射线贯穿路上的亡灵；照射 30 次后冷却 3 秒。</li>
+<li><b>进化（建议）</b>：一阶「高能」→ 二阶「超能」（连续照射每次伤害 +5%，最多 +150%，换目标时层数减半）；三阶「高能穿透」（每一下无视 50% 减伤和 40% 法术防御）。</li>
+</ul>
+<h3>雷电塔（补输出）</h3>
+<ul>
+<li><b>属性</b>：造价 190，生命 430，伤害 84，射程 6.5 格，1.1 格落雷，麻痹 0.15 秒。</li>
+<li><b>进化（建议）</b>：怪多选「导电」→「连锁闪电」（最多连锁 25 次，各 80% 伤害）；打精英首领选「贯穿」→「高压穿透」（雷电伤害合计 +200%，法术穿透 +10）。没有三阶进化。</li>
+</ul>
+</article>
+
+<article id="others"><h2>其余建筑</h2>
+<p>以下进化和评价都是建议。带建筑的格子有限，主力成型后这些建筑大多只在特定地图补位。</p>
+<div class="tbl"><table>
+<tr><th>建筑</th><th>定位</th><th>进化建议</th><th>培养价值</th></tr>
+<tr><td>箭塔</td><td>开局自带，弹匣 10 发，前期补火力</td><td>二阶「散射箭矢」</td><td>低，主力成型后不带</td></tr>
+<tr><td>弩炮塔</td><td>弩箭贯穿 3 个目标</td><td>「连弩」→「机匣连弩」（不再装填）</td><td>中</td></tr>
+<tr><td>火枪塔</td><td>每秒一发，子弹贯穿</td><td>「穿甲」（无视 50% 物理防御）→「推进火药」</td><td>中</td></tr>
+<tr><td>喷火塔</td><td>3.2 格扇形持续喷火</td><td>「聚能」→「单点喷射」</td><td>低，射程太短</td></tr>
+<tr><td>炼毒塔</td><td>毒属性法术伤害（二阶地区）</td><td>「毒素叠加」→「化学炼毒」</td><td>中</td></tr>
+<tr><td>防空火炮</td><td>打飞行单位（三阶地区）</td><td>「飞锤炮弹」</td><td>有飞行亡灵的图才带</td></tr>
+<tr><td>冰球塔</td><td>减速、冰冻</td><td>「冰冻」→「群体冻结」</td><td>中，控制补位</td></tr>
+<tr><td>土刺塔</td><td>定身，石壁挡路</td><td>「石壁」→「壁垒强化」</td><td>低</td></tr>
+<tr><td>聚魔法阵</td><td>魔法塔、魔法士兵法术攻击 +10（三阶地区）</td><td>「增加哨位」→「极限聚魔」</td><td>法术路线中</td></tr>
+<tr><td>维修塔</td><td>修理受损建筑</td><td>「强力维修」→「熟能生巧」</td><td>中，换神圣墙后需求变小</td></tr>
+<tr><td>战鼓楼</td><td>范围内士兵、英雄攻击力提高</td><td>「激昂」→「激昂」（合计 ×2）</td><td>中，士兵多时可占第 8 格</td></tr>
+<tr><td>荆棘墙</td><td>反弹近战伤害</td><td>「魔法反弹」</td><td>低</td></tr>
+<tr><td>寒冰墙</td><td>攻击它的亡灵减速</td><td>「凛冬刺骨」</td><td>中，控制</td></tr>
+<tr><td>魔法电墙</td><td>电击麻痹附近亡灵</td><td>「魔法电击」</td><td>低</td></tr>
+<tr><td>捕兽夹、尖刺、地雷、燃烧地雷</td><td>阻滞、零散伤害</td><td>地雷「跳雷」、燃烧地雷「熊熊烈火」</td><td>低，格子紧张时不带</td></tr>
+<tr><td>民兵训练营</td><td>开局自带：战士、弓手</td><td>「征兵」</td><td>低</td></tr>
+<tr><td>征召训练营</td><td>盾卫、弩手、刺客</td><td>「屯驻」</td><td>低</td></tr>
+<tr><td>骑兵营</td><td>出击型骑兵</td><td>「铁骑冲锋」→「锥形突破」</td><td>中低，后期全驻守时用处小</td></tr>
+<tr><td>法师塔</td><td>火、冰、风、土四系法师</td><td>二阶「魔法专精」（独立增伤 +50%）</td><td>中，法术路线可配聚魔法阵</td></tr>
+<tr><td>教堂</td><td>牧师治疗，僧侣替伤（三阶地区）</td><td>牧师「圣歌」（群体治疗）</td><td>中</td></tr>
+<tr><td>机械营</td><td>维修工修建筑，加农炮射程 11 格（三阶地区）</td><td>「极致护理」</td><td>中</td></tr>
+</table></div>
+</article>
+
+<article id="order"><h2>培养顺序</h2>
+<ol>
+<li><b>研发（建议）</b>：物理路线先研发神机营、步兵营、火炮塔，再研发神圣墙、矿山、投石塔、瞭望塔。法术路线把火炮塔、投石塔换成火球塔、旋风塔。</li>
+<li><b>局外经验（建议）</b>：先给神机营和火炮塔，再给步兵营、投石塔、城墙。</li>
+<li><b>基础加成</b>：塔楼先升攻击，多余的设计点再升生命和其他项；神机营升士兵攻击；步兵营先升士兵生命，再升士兵攻击；城墙升生命。</li>
+<li><b>进化（建议）</b>：每种主力先买一阶，再补二阶；三阶要局内升到 Lv8 才生效，主力成型后再买。</li>
+</ol>
+</article>
+
+<footer><p>上一篇：<a href="guide-wilds.html">荒野分析攻略</a> · <a href="./">返回官网</a> · 有问题进 QQ 群 1126694396 交流。</p></footer>
+</div>
+</body>
+</html>
