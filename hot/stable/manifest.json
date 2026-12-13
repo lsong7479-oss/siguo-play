@@ -1,11 +1,11 @@
 {
  "ch": "stable",
- "ver": "0.14.12.4e",
- "code": 396,
- "size": 43213082,
- "sha256": "b225490fbd7e112fba1a598da53958ffdc0b0dc7035c8230a5d7bf2835379f4a",
+ "ver": "0.14.12.4f",
+ "code": 398,
+ "size": 44058417,
+ "sha256": "c8b69b16365bf8cd21fa7f033dd014fb32bb00a6d39a162645d1d509a7f4bf86",
  "minLoader": 1,
- "sig": "FYJA488PhuYncDCBMO3nYECsEMdawAY1o9tZY8/3VDtqaWZmoAfu7ygB7xeGcMOEVw8wIDjuvHSx7ddXNsTMnw==",
- "note": "建筑进阶异常价按统一规则下调（赤血兵营、精械工厂、防空重炮、火箭阵地、海神炮台）；婚宴、宴会不再要谷物和肉，婚配花费按新阶倍率；设置「特效资源：新版」接入 GPT 战斗特效；英雄立绘修正；排列和筛选按钮加宽",
- "at": "2026-12-13 08:09 UTC"
+ "sig": "J4ewW+PZIXuEvZ6f7gKeEh5R3kHlqQwiZZJFTGnO/7Dvm3Lo0A4FCowaghxFMIrJUW9avxYlKsD/3Gzt0/Pgpw==",
+ "note": "精英立绘衣服换新贴图；宝石一键升级品质、仓库装备页一键出售；新版特效：旧版不再叠在上面、爆炸淡入淡出并延长、几颗叠在一起不再串；毒瓶等大量落地的卡顿分散到几帧；经营模式建筑产量与税收显示改为实际到手的数",
+ "at": "2026-12-13 09:59 UTC"
 }
