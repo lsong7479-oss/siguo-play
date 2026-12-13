@@ -103,7 +103,7 @@ def route(T1, path):
         im = A.bld(k, 2)[0]; im = im.crop(im.getbbox()); s = max(1, min(3, 128 // im.size[1], 150 // im.size[0]))
         return im.resize((im.size[0] * s, im.size[1] * s), Image.NEAREST)
     steps = [
-        ('经济', icon('art/gemini/零碎图标/成品/rla_coin.png'), ['赏金猎人 点满 9 级', '赚钱能手 点满 5 级'], ['killBountyT', 'waveBountyT'], '点满后可稳定通过困难'),
+        ('经济', icon('art/gemini/零碎图标/成品/rla_coin.png'), ['赏金猎人 点满 9 级', '赚钱能手 点满 5 级', '再点矿石开采、矿石采掘'], ['killBountyT', 'waveBountyT', 'mineT', 'mineIncT'], '经济拉完就点矿山科技'),
         ('英雄', portrait, ['英雄征召 点满 5 级', '英雄支援 1 级'], ['heroRespT', 'heroSupT'], '2 号位英雄开局上阵'),
         ('本命王牌', bimg('cannon'), ['本命王牌 1 级', '有多余科技点就点'], ['aceBmT'], '开局选一种王牌塔楼'),
         ('兵营扩编', bimg('campG'), ['兵营扩编 一阶满级 5 级', '兵营上限 10 → 20 座'], ['campT'], '神机营、步兵营 16/4 或 12/8'),
