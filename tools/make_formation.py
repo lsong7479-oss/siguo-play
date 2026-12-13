@@ -115,29 +115,28 @@ def early(wall='wall', gate='gate'):   # 图一 前期阵：一圈城墙，主�
     return G, (4, 4), (lambda tx, ty: 1 <= tx <= 8 and 1 <= ty <= 8)
 
 
-def final(wall='holyWall', gate='holyGate'):   # 图二 成型阵：两圈城墙，外圈火炮塔，内圈投石塔，内城四角瞭望塔，主堡四周矿山
-    N = 22; G = [[None] * N for _ in range(N)]
-    og = [(10, 0), (11, 0), (10, 21), (11, 21), (0, 10), (0, 11), (21, 10), (21, 11)]
-    ring(G, 0, 0, 21, 21, wall, gate, og)
-    ig = [(10, 5), (11, 5), (10, 16), (11, 16), (5, 10), (5, 11), (16, 10), (16, 11)]
-    ring(G, 5, 5, 16, 16, wall, gate, ig)
-    for y in range(1, 21):   # 外圈：火炮塔，留出城门到城门的通道
-        for x in range(1, 21):
-            if 5 <= x <= 16 and 5 <= y <= 16: continue
-            if x in (10, 11) or y in (10, 11): continue
+def final(wall='holyWall', gate='holyGate', rings=2):   # 图二 成型阵（作者 12-13 给的排布）：外圈一层神圣墙，两圈（也可三圈）火炮塔，内圈神圣墙，内城 10×10
+    I = 10; N = I + 2 * (rings + 2); G = [[None] * N for _ in range(N)]
+    a = rings + 1; c = N // 2                     # a = 内圈墙所在格，c - 1、c = 城门两格
+    ring(G, 0, 0, N - 1, N - 1, wall, gate, [(c - 1, 0), (c, 0), (c - 1, N - 1), (c, N - 1), (0, c - 1), (0, c), (N - 1, c - 1), (N - 1, c)])
+    ring(G, a, a, N - 1 - a, N - 1 - a, wall, gate, [(c - 1, a), (c, a), (c - 1, N - 1 - a), (c, N - 1 - a), (a, c - 1), (a, c), (N - 1 - a, c - 1), (N - 1 - a, c)])
+    for y in range(1, N - 1):   # 两圈之间：火炮塔，城门对着的两格留作出城通道
+        for x in range(1, N - 1):
+            if a <= x <= N - 1 - a and a <= y <= N - 1 - a: continue
+            if x in (c - 1, c) or y in (c - 1, c): continue
             G[y][x] = 'cannon'
-    for y in range(6, 16):
-        for x in range(6, 16): G[y][x] = 'catapult'
-    for x, y in [(6, 6), (15, 6), (6, 15), (15, 15)]: G[y][x] = 'watchtower'
-    for y in range(9, 13):
-        for x in range(9, 13): G[y][x] = 'goldMine'
-    for y in (10, 11):
-        for x in (10, 11): G[y][x] = None
-    for x in (10, 11):
-        for y in (7, 8, 13, 14): G[y][x] = 'campI'
-    for y in (10, 11):
-        for x in (6, 7, 8, 13, 14, 15): G[y][x] = 'campG'
-    return G, (10, 10), (lambda tx, ty: 6 <= tx <= 15 and 6 <= ty <= 15)
+    K = {'瞭': 'watchtower', '投': 'catapult', '步': 'campI', '矿': 'goldMine', '神': 'campG', '堡': None}
+    top = ['瞭投投投步步投投投瞭',   # 作者原话第 1～6 行；第 4 行（原 8 格）两边各补 1 座投石、第 5 行（原 9 格）末尾补 1 座神机营
+           '投投投投步步投投投投',
+           '投投投矿矿矿矿投投投',
+           '投投投矿矿矿矿投投投',
+           '神神神矿堡堡矿神神神',
+           '神神神矿堡堡矿神神神']
+    rows = top[:4] + top[4:] + top[:4][::-1]          # 第 5、6 行是主堡所在两行，上面 4 行镜像到下面
+    o = a + 1
+    for y, r in enumerate(rows):
+        for x, ch in enumerate(r): G[o + y][o + x] = K[ch]
+    return G, (o + 4, o + 4), (lambda tx, ty: o <= tx < o + I and o <= ty < o + I)
 
 
 def main():
