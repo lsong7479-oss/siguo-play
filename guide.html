@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>死国开拓者 · 新手开荒攻略</title>
+<meta name="description" content="《死国开拓者》新手开荒攻略：第一局怎么打、前期英雄阵容与培养顺序、建筑路线与兵营编制、科技顺序、前期与成型阵型、资源、开拓地与大地图、常见误区。">
+<link rel="canonical" href="https://lsong7479-oss.github.io/siguo-play/guide.html">
+<link rel="icon" href="media/favicon.png?v=3">
+<link rel="apple-touch-icon" href="media/apple-touch-icon.png?v=3">
+<meta property="og:title" content="死国开拓者 · 新手开荒攻略">
+<meta property="og:description" content="前期阵容、建筑路线、兵营编制、科技顺序和成型阵型，一页看完。">
+<meta property="og:image" content="https://lsong7479-oss.github.io/siguo-play/media/share.jpg">
+<style>
+:root{--bg:#120d14;--panel:#1d1620;--line:#4a3a2a;--gold:#e8c66a;--bone:#efe4cc;--ash:#a8998a}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--bone);font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;line-height:1.8}
+a{color:var(--gold)}
+.wrap{max-width:820px;margin:0 auto;padding:32px 16px 56px}
+h1{font-family:"Noto Serif SC",serif;color:var(--gold);font-size:30px;margin:0 0 6px;letter-spacing:.04em}
+.lead{color:var(--ash);margin:0 0 18px}
+.nav{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 28px}
+.nav a{padding:4px 12px;text-decoration:none;box-shadow:inset 0 0 0 1px var(--line);background:var(--panel)}
+article{background:var(--panel);box-shadow:inset 0 0 0 1px var(--line);padding:18px 22px 12px;margin:0 0 22px;scroll-margin-top:12px}
+article h2{font-family:"Noto Serif SC",serif;color:var(--gold);font-size:24px;margin:0 0 8px;letter-spacing:.06em}
+article h3{font-size:17px;color:var(--gold);margin:20px 0 6px}
+ul,ol{padding-left:22px;margin:6px 0 12px}
+li{margin:4px 0}
+p{margin:8px 0}
+b{color:var(--gold);font-weight:600}
+.tbl{overflow-x:auto;margin:8px 0 14px}
+table{border-collapse:collapse;width:100%;font-size:15px;min-width:420px}
+th,td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}
+th{background:#2a2030;color:var(--gold);font-weight:600;white-space:nowrap}
+figure{margin:14px 0;text-align:center}
+figure img{max-width:100%;height:auto;image-rendering:auto;box-shadow:0 0 0 1px var(--line)}
+figure.tall img{max-height:760px;width:auto}
+figcaption{color:var(--ash);font-size:14px;margin-top:6px}
+.note{color:var(--ash);font-size:14px}
+footer{color:var(--ash);font-size:14px;margin-top:32px}
+@media (max-width:520px){article{padding:14px 14px 8px}h1{font-size:26px}figure.tall img{max-height:none;width:100%}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="nav"><a href="./">返回官网</a><a href="play/">在线试玩</a></div>
+<h1>新手开荒攻略</h1>
+<p class="lead">按 v0.14.12.4f 整理。前期阵容、建筑路线、科技顺序和阵型来自作者 Song 的打法；数值来自游戏数据表。</p>
+<div class="nav"><a href="#run">一局怎么进行</a><a href="#first">第一局</a><a href="#heroes">英雄</a><a href="#build">建筑与兵营</a><a href="#tech">科技顺序</a><a href="#formation">阵型</a><a href="#res">资源与解锁</a><a href="#land">开拓地与地图</a><a href="#pitfalls">常见误区</a></div>
+
+<article id="run"><h2>一局怎么进行</h2>
+<p>每一局都是一场塔防：亡灵沿道路进攻主堡，主堡被摧毁即失败，守住规定波数即胜利。打完回营地用结算资源研究科技、研发建筑、培养英雄，下一局更强。</p>
+<ul>
+<li><b>准备阶段</b>：两波之间时间静止，建造、升级、修理都在这时完成。每波打完先自动走 20 秒，再进入准备阶段。</li>
+<li><b>铜币</b>：局内货币。开局简单 600、普通 500、困难及以上 400；每波结算 60 + 12 × 波次，击杀亡灵另有赏金。</li>
+<li><b>强化卡</b>：每波打完三选一。精英波至少史诗品质，首领波至少传说品质。同一项百分比加成先相加，再分段折算：100% 以内全额，100%～200% 按 85%，200%～300% 按 70%，300%～400% 按 50%，400% 以上按 35%。</li>
+<li><b>英雄</b>：可以亲自操控，也可以开「托管」，由 AI 自动走位、放技能。游戏速度最高 5 倍。</li>
+</ul>
+<div class="tbl"><table>
+<tr><th>难度</th><th>亡灵属性</th><th>亡灵生命</th><th>结算倍率</th><th>常规波数</th></tr>
+<tr><td>简单</td><td>×0.8</td><td>×0.8</td><td>×0.9</td><td>20</td></tr>
+<tr><td>普通</td><td>×1</td><td>×1</td><td>×1</td><td>20</td></tr>
+<tr><td>困难</td><td>×1.2</td><td>×1.25</td><td>×1.2</td><td>20</td></tr>
+<tr><td>噩梦</td><td>×1.5</td><td>×1.8</td><td>×1.4</td><td>40，亡灵也抽强化卡</td></tr>
+<tr><td>炼狱</td><td>×2</td><td>×2.4</td><td>×1.65</td><td>40，亡灵也抽强化卡</td></tr>
+<tr><td>深渊</td><td>×3</td><td>×3</td><td>×1.9</td><td>40，亡灵也抽强化卡</td></tr>
+</table></div>
+</article>
+
+<article id="first"><h2>第一局开局步骤</h2>
+<ol>
+<li>进入游戏时问「第一次玩死国开拓者吗？」，新手选「是」。功能会随场次逐步开放，界面更清爽；选「不是」则全部功能直接开放。</li>
+<li>难度选普通。</li>
+<li>准备阶段先造一座箭塔，再造一座民兵训练营。训练营会自动训练士兵，替箭塔挡住亡灵。</li>
+<li>点「开始第 1 波」。手机上左下摇杆移动，右下是攻击与技能键，按住瞄准、松开释放。</li>
+<li>有余钱后用城墙把主堡围起来，留出城门。围成封闭区域即为「城内」，英雄和士兵在城内会回血。</li>
+<li>铜币攒到 500 就升级主堡。每级英雄生命 +25%、伤害 +5%；主堡 3 级可上第二位英雄，5 级可上第三位。</li>
+<li>英雄阵亡后会在主堡旁复活。左上头像可切换操控的英雄，未操控的英雄由 AI 接管。</li>
+</ol>
+<p>打完第一局（胜负都算），科技、建筑研发、英雄、仓库、日常、商店、剧情模式、无尽、战绩与图鉴随即开放。</p>
+</article>
+
+<article id="heroes"><h2>英雄阵容与培养</h2>
+<p>开局拥有四位白色品质英雄。1 星有技能一、二，3 星解锁技能三，5 星技能质变。</p>
+<div class="tbl"><table>
+<tr><th>英雄</th><th>职业</th><th>技能一、二</th><th>3 星技能</th></tr>
+<tr><td>亚瑟</td><td>骑士</td><td>护盾、冲锋</td><td>旋风斩</td></tr>
+<tr><td>罗宾汉</td><td>弓箭手</td><td>箭雨、后撤步</td><td>连珠箭</td></tr>
+<tr><td>梅林</td><td>法师</td><td>暴雪、抗拒火环</td><td>龙卷风</td></tr>
+<tr><td>达·芬奇</td><td>工程师</td><td>高爆地雷、范围维修</td><td>超频（塔楼攻速 +80%）</td></tr>
+</table></div>
+<h3>前期阵容</h3>
+<ul>
+<li><b>梅林、达·芬奇、罗宾汉</b>。梅林放 1 号位，开局即可操作：抗拒火环击退、推开亡灵，暴雪减速，能平稳度过前期发育期。</li>
+<li>招募帕拉塞尔苏斯后，用他替换罗宾汉。5 星帕拉塞尔苏斯带来全军毒伤，可额外提高全局输出。</li>
+</ul>
+<h3>培养顺序</h3>
+<ol>
+<li>开局培养梅林。梅林 3 星后可稳定通过前期：暴雪聚怪减速，龙卷风吹散，漏网的亡灵用抗拒火环推开。</li>
+<li>梅林 3 星后，把达·芬奇培养到 3 星。</li>
+<li>然后把梅林和帕拉塞尔苏斯培养到 5 星。</li>
+<li>最后回头把达·芬奇培养到 5 星。</li>
+</ol>
+<ul>
+<li><b>二阶地区的英雄</b>偏娱乐，不必专门培养。相对而言，高配范海辛的无限狙击、霍青的范围群伤较强；奥塞洛特熟练后作战能力也很强，但抗压能力不如梅林。</li>
+<li><b>英雄之魄</b>：白色英雄招募 5 魄，升 2 星至 5 星分别 10、20、35、60 魄。英雄之魄满了会转成碎片，5 个碎片合成 1 个同品质英雄之魄。</li>
+<li><b>培养值</b>：每局按难度给培养值（简单到深渊每局 3/4/6/8/10/12，再乘地图阶数系数），自动转成所选英雄的英雄之魄，白色英雄约 1 点换 1 魄，每日有上限。未转化的部分存在今日魄值池，0 点清空，记得先在英雄页设好培养对象。</li>
+<li><b>新英雄</b>：通关剧情荒野得夜鸦（绿色刺客）英雄之魄 ×10，正好够招募；通关腐化之地得帕拉塞尔苏斯（绿色绝命毒师）英雄之魄 ×10。困难及以上打这两张地图的首领，还能继续掉落对应英雄之魄。</li>
+</ul>
+</article>
+
+<article id="build"><h2>建筑路线与兵营</h2>
+<p>开局免费拥有民兵训练营、箭塔、城墙、捕兽夹四种建筑，其余在营地「建筑」页用设计点和银币研发。</p>
+<div class="tbl"><table>
+<tr><th>研发费用</th><th>建筑</th></tr>
+<tr><td>100 设计点 + 250 银币</td><td>瞭望塔、弩炮塔、投石塔、尖刺、地雷、荆棘墙、寒冰墙、冰球塔、征召训练营、矿山、神圣墙、燃烧地雷</td></tr>
+<tr><td>200 设计点 + 500 银币</td><td>火炮塔、魔法电墙、旋风塔、火球塔、土刺塔、维修塔、喷火塔、雷电塔、战鼓楼</td></tr>
+<tr><td>400 设计点 + 1000 银币</td><td>骑兵营、神机营、步兵营、激光塔</td></tr>
+</table></div>
+<h3>塔楼路线</h3>
+<p>前期在物理和法术之间选一条路线，集中研发和升级：</p>
+<ul>
+<li><b>物理路线</b>：以火炮塔为主，二阶起内圈投石塔、外圈火炮塔。</li>
+<li><b>法术路线</b>：以火球塔为主，二阶起火球塔加旋风塔（外圈火球塔、内圈旋风塔）；可补激光塔打首领，或补雷电塔提高输出。</li>
+</ul>
+<h3>兵营编制</h3>
+<ul>
+<li>前期研发神机营和步兵营，分别训练<b>火炮手</b>和<b>大盾卫</b>。开局先造神机营。</li>
+<li>兵营上限 10 座时：8 座神机营（火炮手）、2 座步兵营（大盾卫）。</li>
+<li>科技「兵营扩编」点满、上限 20 座后：16 座火炮手、4 座大盾卫，或 12 座火炮手、8 座大盾卫。</li>
+</ul>
+<h3>矿山</h3>
+<ul>
+<li>熟悉之后换思路开局：先造矿山发育，再造兵营，然后围一圈城墙，最后上塔楼。</li>
+<li>矿山每波额外给铜币（1～5 级 20/30/40/50/60）。进化选「盾构机械」「钢铁盾构」，每座矿山每波稳定多拿 20 铜币。</li>
+</ul>
+<h3>建筑基础科技</h3>
+<ul>
+<li>城墙升生命。</li>
+<li>塔楼先升攻击，多余的设计点再升生命和其他项。</li>
+<li>神机营升士兵攻击；步兵营先升士兵生命，再升士兵攻击。</li>
+</ul>
+<h3>建造须知</h3>
+<ul>
+<li>每局最多携带 8 种建筑，城门总是自带；科技「记忆图纸」每级 +1 种，最多 17 种，可存 5 套预设。</li>
+<li>刚造的建筑可以撤销，全额退还；已生效的建筑出售只退 50%。修理花费为造价的 50%。城墙可拖动连续建造。</li>
+<li>建筑等级随每局经验提升。一阶进化逐个解锁，二阶、三阶需要通关对应阶的地图；塔楼与兵种进阶需要地区物资。</li>
+<li>腐化之地起出现隐身幽灵。弱隐身单位造成或受到伤害后显形 3 秒，陷阱命中也会让它显形；瞭望塔的照明能照出隐身亡灵。</li>
+</ul>
+</article>
+
+<article id="tech"><h2>科技顺序</h2>
+<ol>
+<li><b>通用（经济）</b>：先点「赏金猎人」（击杀赏金），再点「赚钱能手」（每波结算铜币）。点满后可稳定通过困难。</li>
+<li>通关困难后先不结算，继续刷无尽波次，刷完再结算。</li>
+<li><b>英雄</b>：攒「英雄征召」，点满 5 级后开「英雄支援」，2 号位英雄开局就上阵。期间有多余的科技点，可以点建筑类的「本命王牌」。</li>
+<li><b>建筑</b>：「本命王牌」。</li>
+<li><b>训练</b>：「兵营扩编」，把兵营上限提到 20 座。</li>
+<li>训练和建筑里加伤害的科技。</li>
+</ol>
+<p>主要科技点满之后，就可以开始刷噩梦、炼狱和深渊。</p>
+</article>
+
+<article id="formation"><h2>阵型</h2>
+<h3>前期阵型</h3>
+<p>一圈城墙围住主堡，兵营放在城内紧贴主堡，火炮手站上城墙输出。</p>
+<figure class="tall"><img src="media/guide/formation-early.webp" width="600" height="1300" loading="lazy" alt="前期阵型：一圈城墙围住主堡，城内是兵营，火炮手站在城墙上"><figcaption>图一 · 前期阵型</figcaption></figure>
+<h3>成型阵</h3>
+<p>神机营、步兵营、火炮塔、投石塔都研发出来，兵营上限到 20 座，并有矿山之后使用：</p>
+<ul>
+<li>两圈城墙。内圈放投石塔、矿山和兵营，外圈放火炮塔。</li>
+<li>瞭望塔放在内城四角，提高周围塔楼的射程。</li>
+<li>法术路线把外圈火炮塔换成火球塔，内圈换成旋风塔；可补激光塔打首领，或补雷电塔提高输出。</li>
+</ul>
+<figure><img src="media/guide/formation-final.webp" width="900" height="849" loading="lazy" alt="成型阵：两圈城墙，内圈投石塔、矿山和兵营，外圈火炮塔，瞭望塔在内城四角"><figcaption>图二 · 成型阵</figcaption></figure>
+<p class="note">瞭望塔对周围 9×9 格内的塔楼射程 +10%、精度 +10%，魔法塔不受影响，多座不叠加。</p>
+<h3>不同阶段</h3>
+<ul>
+<li>深渊以下：一圈城墙加火炮塔即可。</li>
+<li>打死国刷稀有资源：城墙内放投石塔或火球塔，外圈再围一圈城墙放火炮塔；法术路线外圈一圈火球塔、内圈一圈旋风塔。</li>
+</ul>
+<h3>驻守与出击</h3>
+<ul>
+<li>前期步兵用分散出击，远程兵驻守；后期全部驻守，避免步兵把亡灵拉走、火力覆盖不到。</li>
+<li>英雄前期在主堡点出击，主动拉怪，换取战略纵深；后期也改为驻守。</li>
+</ul>
+</article>
+
+<article id="res"><h2>资源与功能解锁</h2>
+<p>每局结算按波次给银币、建材、科研点、设计点，难度越高倍率越高。按公式估算，普通难度打满荒野 20 波约得设计点 176、科研点 88、银币 440、建材 440，以实际结算为准。</p>
+<div class="tbl"><table>
+<tr><th>资源</th><th>品级</th><th>主要来源</th><th>主要用途</th></tr>
+<tr><td>金币</td><td>限定</td><td>首领与噩梦以上精英（每图每日有上限）、入侵、扫荡、签到、日常与挑战任务</td><td>英雄商店、幸运商店、洗词条</td></tr>
+<tr><td>英雄之魄</td><td>限定</td><td>剧情通关、来源地图首领、培养值、卡包、英雄商店、签到自选</td><td>招募、升星</td></tr>
+<tr><td>银币、建材</td><td>普通</td><td>每局结算、开拓地、贸易</td><td>研发、科技、开拓地建设</td></tr>
+<tr><td>科研点</td><td>普通</td><td>每局结算、开拓地、贸易</td><td>基础科技</td></tr>
+<tr><td>设计点</td><td>普通</td><td>每局结算、开拓地、贸易</td><td>建筑研发</td></tr>
+<tr><td>强化石</td><td>优质</td><td>每波都给</td><td>装备强化</td></tr>
+<tr><td>地区物资</td><td>普通至优质</td><td>结算、开拓地、贸易</td><td>塔楼与兵种进阶</td></tr>
+</table></div>
+<ul>
+<li>扫荡只给一半限定资源。首领与精英的金币掉落每日有上限，金币先花在英雄之魄和关键装备上。</li>
+<li>装备：打造需要图纸和材料，强化用对应阶的强化石，洗词条用金币或洗练石。</li>
+</ul>
+<h3>新手模式的功能解锁</h3>
+<p>按场次（胜负都算）或累计游戏时长解锁，满足其一即可：</p>
+<div class="tbl"><table>
+<tr><th>条件</th><th>开放功能</th></tr>
+<tr><td>打完第 1 场</td><td>科技、建筑研发、英雄、仓库、日常、商店、剧情模式、无尽、战绩与图鉴</td></tr>
+<tr><td>剧情荒野通关</td><td>开拓地</td></tr>
+<tr><td>8 场或 1 小时</td><td>大地图、悬赏、卡包商店、联盟宝库</td></tr>
+<tr><td>15 场或 2 小时</td><td>装备镶嵌、附魔、锻造，娱乐模式（幸存者、搜打撤），神秘商店</td></tr>
+<tr><td>20 场或 3 小时</td><td>家族、招募</td></tr>
+<tr><td>30 场或 5 小时</td><td>训练所、名册、英灵碑、婚配，英雄进阶，贸易和商队</td></tr>
+<tr><td>45 场或 8 小时</td><td>家族科技与派遣、死国、精铸、英雄突破与英魂商店、挑战任务</td></tr>
+</table></div>
+</article>
+
+<article id="land"><h2>开拓地与地图推进</h2>
+<h3>地图推进顺序</h3>
+<ul>
+<li>同一阶内，通关前一张地图开放下一张。第一阶是荒野、腐化之地；第二阶冰原、荒漠、丛林；第三阶圣堂墓园、沙漠神殿、寒冰极地、机械工厂；往后一直到第十阶。</li>
+<li>跨阶需要上一阶满足任意一条：1 张深渊、2 张炼狱、3 张噩梦、4 张困难，或全部普通通关。高难度可抵低难度；该阶地图不足所需张数时，按全部通关计算。简单难度不计入。</li>
+<li>第一阶只有两张图，荒野和腐化之地都用普通通关即可进入第二阶。</li>
+<li>腐化之地开始出现爬行与极速僵尸、酸液、隐身幽灵、自爆僵尸；冰原有冰霜减速、地道、牧师治疗和拆塔的雪兽。进新图前看一眼图鉴，按敌人调整携带的建筑。</li>
+</ul>
+<h3>开拓地</h3>
+<ul>
+<li>剧情荒野通关后开放，每个剧情通关的地区各有一块开拓地。</li>
+<li>默认槽位模式：6 个固定槽位（民居、林场、矿场、布场、猎场、采集厂），外加 2 + 开拓次数个自选槽位（最多 6 个），可选家具坊、染织坊、首饰坊、皮革坊、铁匠铺、训练所、佣兵工会、研究所、设计所、商贸市场、码头、酒馆。</li>
+<li>每小时产出一份，离线最多累积 24 份，满了就停产，至少每天收一次。可用「一键收取所有地区」。</li>
+<li>槽位等级上限 50，每级产量 +1%，每 10 级突破一次，暴击率（双倍产出）+10%。</li>
+<li>想自己摆城建可切换到经营模式，叠加在槽位产出之上。防御、城墙与入侵照常，击退入侵可得金币。</li>
+</ul>
+<h3>大地图</h3>
+<ul>
+<li>第 8 场或累计 1 小时后开放，同时开放悬赏和卡包商店。</li>
+<li>困难及以上打来源地图的首领可掉对应英雄之魄（荒野掉夜鸦，腐化之地掉帕拉塞尔苏斯），首领与噩梦以上精英还掉金币，每图每日有上限，每天顺手打满即可。</li>
+</ul>
+</article>
+
+<article id="pitfalls"><h2>常见误区</h2>
+<ol>
+<li><b>只打简单</b>：简单难度结算只有 0.9 倍，也不计入跨阶条件。能稳过普通就打普通，再逐步挑战困难。</li>
+<li><b>跳过剧情</b>：开拓地要剧情荒野通关才开放，帕拉塞尔苏斯和夜鸦也来自剧情奖励。</li>
+<li><b>什么塔都带一点</b>：设计点有限，铺得太散每种都弱。选定物理或法术路线集中投入。</li>
+<li><b>同一项加成堆太多</b>：同项百分比加成超过 100% 后收益逐段打折，强化卡可适当分散到不同属性。</li>
+<li><b>不升主堡</b>：主堡等级决定英雄生命、伤害和上场人数，500 铜币时优先升级。</li>
+<li><b>不围城墙</b>：城内才能回血，开局几波就把主堡围起来。</li>
+<li><b>后期步兵还在出击</b>：步兵会把亡灵拉出火力范围，成型后改为全部驻守。</li>
+<li><b>开拓地不收</b>：离线最多累积 24 份，满了就停产。</li>
+<li><b>没设培养对象</b>：培养值未转化的部分 0 点清空，先在英雄页选好培养对象。</li>
+<li><b>过早挑战噩梦</b>：噩梦起常规 40 波，亡灵也抽强化卡。先把经济、英雄征召、兵营扩编等主要科技点满。</li>
+</ol>
+</article>
+
+<footer><p><a href="./">返回官网</a> · 有问题进 QQ 群 1126694396 交流。</p></footer>
+</div>
+</body>
+</html>
