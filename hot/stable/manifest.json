@@ -1,11 +1,11 @@
 {
  "ch": "stable",
- "ver": "0.14.12.4g",
- "code": 400,
- "size": 44128380,
- "sha256": "679855ad9eda50344e103afdbba969cd44dcae6267150a2473ab69a2db3cceda",
+ "ver": "0.14.12.5",
+ "code": 404,
+ "size": 44301330,
+ "sha256": "6fbe485f9ed8d51a054dc93f7712084c9f39255b22066412c0aed5f6e961fd37",
  "minLoader": 1,
- "sig": "XmyZY5Gsz5GAAkRdZF5Gfl+uoG4fz6Vo3IkmlhKKiVYfBfjBFk/XD+HKreubggdhTxth3rsApdrE/WPusDvH9g==",
- "note": "开拓地之间可以调配食物、衣物、家具、首饰等成品，调配要先造驿站或码头；城里的「皮衣」改叫「华服」，局外的加工品也改了名字，和城里的商品分开。经营模式交给玩家的资源按简易模式折算。建筑页一直显示进阶项。剧情里的精英按剧情设定的长相出场，公爵和国王换上专门的立绘。九阶、十阶亡灵难度回调一半，不老神王生命提到 50 万。源能王城的亡灵电能塔不会再把士兵一直电得动不了。炼毒炮塔结算更省。",
- "at": "2026-12-13 17:49 UTC"
+ "sig": "xbw7kPEtcKJHUqyAwbFpUCPiscw9sq9ArT5d3G3ENgNhxRgrrkdVA11fpq2CJEBmY5bZpwgxZzZxR8BcIrlA0g==",
+ "note": "开拓地新增入侵战、商队和悬赏任务；新增建筑专属科技、设计中心和农场牧场；新增快速模式；名匠邀请函可自动建造；兵种、英雄和物价平衡调整。修复了若干问题。",
+ "at": "2026-12-15 19:22 UTC"
 }
