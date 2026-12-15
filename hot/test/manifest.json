@@ -1,11 +1,11 @@
 {
  "ch": "test",
- "ver": "0.14.12.5",
- "code": 405,
- "size": 44301330,
- "sha256": "b244259e0962c116884769db6a085eb563db553f7b4c08c048584f937a772525",
+ "ver": "0.14.12.6",
+ "code": 406,
+ "size": 44265249,
+ "sha256": "6db2b6f3b3cf81367573497f1536d60739bc0806d3645ca37ad6ff2439cbd34d",
  "minLoader": 1,
- "sig": "JF/p9A4/9FSegtHHmpDS2y/aYCyoDGloJhkArn9THFo0Y8wJhlUZx5RHWJj8TCcnX2heThy7ve6SeiBvg85QqA==",
- "note": "开拓地新增入侵战、商队和悬赏任务；新增建筑专属科技、设计中心和农场牧场；新增快速模式；名匠邀请函可自动建造；兵种、英雄和物价平衡调整。修复了若干问题。",
- "at": "2026-12-15 20:14 UTC"
+ "sig": "tNGj5iVUIJ+d7VPEIp/6gpCxgUwzn3pa/iEl35kJysWNQK3KmfoQTqkrCnfpRG39hl204aZ8/Tq/y71xK8zs1A==",
+ "note": "设计中心、商队贸易改为弹窗操作；专属科技改为科技树；威胁度显示在开拓地名称旁并修复一键清除花费异常；商店英雄皮肤改为两行滑动。",
+ "at": "2026-12-15 21:34 UTC"
 }
