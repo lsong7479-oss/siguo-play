@@ -1,0 +1,11 @@
+{
+ "ch": "beta",
+ "ver": "0.14.12.4h",
+ "code": 4020311,
+ "size": 44141512,
+ "sha256": "ea867bf3a16e6e450712f3635eb52d1a17214559f98205630c99d5911b8e8106",
+ "minLoader": 1,
+ "sig": "D35lgF4fMlT5lM1vqdclz3YWiBXIaTlcCcn0nhC8jk1DQdNHZ5k4iKZA7Ka3oM4rNbLRy4IhrNykabRiCSTLyQ==",
+ "note": "内测版：约克六兵种新版、马可·波罗和西奥调整、掉宝率拆给格拉、龙神剧情小首领修复、内测版更新通道",
+ "at": "2026-12-15 16:18 UTC"
+}
