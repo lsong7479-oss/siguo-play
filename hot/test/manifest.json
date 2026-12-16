@@ -1,11 +1,11 @@
 {
  "ch": "test",
- "ver": "0.14.12.6b",
- "code": 409,
- "size": 44866470,
- "sha256": "661498bc8893edbfe42e33ca0caeabd76e205decb52bae75355af88f58eb0133",
+ "ver": "0.14.12.6c",
+ "code": 412,
+ "size": 44867054,
+ "sha256": "f971b613f0f6f1c311fd8d69214ed9d31bdb77a5f7f6384af2008748ac5d2792",
  "minLoader": 1,
- "sig": "uaTIeYvaWtxgwsETLm5pkPJ+zaN+7gcTwHjKLW8dyJBmH03YB/8/RQkBvXhrv7+SDjpAvnlRwfRbva6EhsnTSA==",
+ "sig": "hipjILEB7xVKHQUx9A5fvtxnQizUeovMxBF2isF1CISKkknMux+6JAgPuZ9FEdu7EBbwEvKqY9uXJOCZ40PXfQ==",
  "note": "",
- "at": "2026-12-16 04:43 UTC"
+ "at": "2026-12-16 08:11 UTC"
 }
