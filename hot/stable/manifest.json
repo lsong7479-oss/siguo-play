@@ -1,11 +1,11 @@
 {
  "ch": "stable",
- "ver": "0.14.12.5",
- "code": 404,
- "size": 44301330,
- "sha256": "6fbe485f9ed8d51a054dc93f7712084c9f39255b22066412c0aed5f6e961fd37",
+ "ver": "0.14.12.6c",
+ "code": 411,
+ "size": 44867054,
+ "sha256": "0f92b91fc9c4459ad4573785e6cef8266cfcfcafefffb5d6dceb2e304870481c",
  "minLoader": 1,
- "sig": "xbw7kPEtcKJHUqyAwbFpUCPiscw9sq9ArT5d3G3ENgNhxRgrrkdVA11fpq2CJEBmY5bZpwgxZzZxR8BcIrlA0g==",
- "note": "开拓地新增入侵战、商队和悬赏任务；新增建筑专属科技、设计中心和农场牧场；新增快速模式；名匠邀请函可自动建造；兵种、英雄和物价平衡调整。修复了若干问题。",
- "at": "2026-12-15 19:22 UTC"
+ "sig": "0AEA5bi+2oBleTltPb82oIABHtuk7DkH+O1rGwsUL9EWvx199Dk0nx/O/JOXsPp19YG7+2P3J1G4Ca4XWPiLuA==",
+ "note": "",
+ "at": "2026-12-16 07:50 UTC"
 }
