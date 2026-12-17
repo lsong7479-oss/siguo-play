@@ -1,11 +1,11 @@
 {
  "ch": "test",
- "ver": "0.14.12.6c",
- "code": 412,
- "size": 44867054,
- "sha256": "f971b613f0f6f1c311fd8d69214ed9d31bdb77a5f7f6384af2008748ac5d2792",
+ "ver": "0.14.12.6d",
+ "code": 413,
+ "size": 45781294,
+ "sha256": "428c7d495829398e1811f473b7297466707ebed458d5f044049c709856ea9b3e",
  "minLoader": 1,
- "sig": "hipjILEB7xVKHQUx9A5fvtxnQizUeovMxBF2isF1CISKkknMux+6JAgPuZ9FEdu7EBbwEvKqY9uXJOCZ40PXfQ==",
- "note": "",
- "at": "2026-12-16 08:11 UTC"
+ "sig": "2jQnC/G8eaaa51MLsSN7lvH5xAms1zRWv40sXNIz1EAb39myWi2mZeUdwfWEKbUFuYYSTyJLG1pQBbaDWWTy1Q==",
+ "note": "内部代码整理，游戏内容没有变化。",
+ "at": "2026-12-17 16:20 UTC"
 }
