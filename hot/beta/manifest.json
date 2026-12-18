@@ -1,11 +1,11 @@
 {
  "ch": "beta",
- "ver": "0.14.12.6d",
- "code": 4130325,
- "size": 46580847,
- "sha256": "6e80e41882ebe76a26cb19dab3a63e5012c3d6b7d76ecbf20e8b7271f946f665",
+ "ver": "0.14.12.7",
+ "code": 4150327,
+ "size": 47159661,
+ "sha256": "68edd8ad23e30351927b036af5aa4e77c6e86b95fe007749deeac114ced649e2",
  "minLoader": 1,
- "sig": "UJT41G15QK5JP/8oNCU+bs5UTE/tD++sisoAwcb4BMlkbGIGKtmmoJtVoAS4Z5ulRLkP8EGizXiGvQQEyYM03g==",
- "note": "内测版：全面数值重置第一批。亡灵、英雄、建筑和兵营、卡牌的数值全部换新；所有建筑都有专属科技树；等级加成和射程范围按新规则计算；新增按伤害类型的伤害卡。请重点试一阶地区的梦魇难度能不能稳定通过，有问题随时反馈。",
- "at": "2026-12-18 05:48 UTC"
+ "sig": "uOih6F7p4DzaW+af8rvc6sykOpQ8us8txNHkAmxUBzrU6ou5HSZ6/ujeBWoWwNqhirhP3g6EmwIoQ5PjPgKbqg==",
+ "note": "内测：工坊、铁匠铺（含遗物）、战神勋章声望、出征按钮吸底、内测权限到期",
+ "at": "2026-12-18 06:53 UTC"
 }
