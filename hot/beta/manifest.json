@@ -1,11 +1,11 @@
 {
  "ch": "beta",
- "ver": "0.14.12.7",
- "code": 4150332,
- "size": 47519824,
- "sha256": "22f9b8c83e019ba1a6c550c7026a253fea167a5e44831b3b0e1112463552bde5",
+ "ver": "0.14.12.8",
+ "code": 4170333,
+ "size": 47577669,
+ "sha256": "44b04cbf89954c1b9446c2898974424fec03b16a0d639170eb75067db875f604",
  "minLoader": 1,
- "sig": "A76VRwj7CqRR4dbbb3T8SbuBHk5gxo6JrfysqWMg4GifwEx1guqWKq4LlLaLMBx9mvBuoMwuMb3lmm8ilMqKEQ==",
- "note": "内测：调试模式加战后资源倍率（1～10 倍）、推进 1 天；修流浪商人图标",
- "at": "2026-12-18 16:43 UTC"
+ "sig": "X/rQm07EbZEWffOJTDsFf/7T/gFTKJUFv3hmUWSrvUt4OBcxKcFOdcTezHcbM/0x/K4zRz82p4UOs2baoyir0Q==",
+ "note": "内测：数值重置第二、三批（进阶并进专属科技树、进阶新数值、英雄技能范围按面积、类型伤害卡改加算等），并入 0.14.12.8",
+ "at": "2026-12-18 17:16 UTC"
 }
