@@ -1,11 +1,11 @@
 {
  "ch": "beta",
  "ver": "0.14.12.8",
- "code": 4170336,
- "size": 47645703,
- "sha256": "1d972bbe0bab1887481e6ccccdd9de90fe3cae7f47a7b7ab22760ea7c6445c95",
+ "code": 4170338,
+ "size": 47756279,
+ "sha256": "9ca8de7f68f1ead9e72963cd4c5822b33478e0ac6356b0255603c054d4fad01c",
  "minLoader": 1,
- "sig": "SHYeSBGFVrd/Aax/LYisFJSu+bUzWPj2bd9wyO1otjFM7aAWGeYt+hGxl2/FwRgj9ntX/UKWCcqSRzMA3rUcHw==",
- "note": "地图机制：圣堂墓园墓碑复活与旗手、沙漠神殿石柱大石头、寒冰极地极夜与冰湖、腐化圣堂腐化地与圣液罐、绝影沙漠隐身足迹；指令面板的塔楼可以集火、停火",
- "at": "2026-12-18 21:10 UTC"
+ "sig": "J7W9I07liciRXoQCJFtE3jliLfC2rUXViMKLRVbvDIftyszY1CPyXz0hDTDXWOScWKla2DoBQxrhNFTGnTsv7w==",
+ "note": "悬赏任务革新：护送商队、斩首行动、切断增员、营救队伍、坚守城池、扫荡野怪、建造防线、捐赠资源；派遣、紫星任务；铁血要塞壕沟吊桥滚木与攻城器械；新的爆炸特效",
+ "at": "2026-12-18 22:53 UTC"
 }
