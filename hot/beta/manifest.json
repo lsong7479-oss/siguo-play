@@ -1,11 +1,11 @@
 {
  "ch": "beta",
  "ver": "0.14.12.8",
- "code": 4170338,
- "size": 47756279,
- "sha256": "9ca8de7f68f1ead9e72963cd4c5822b33478e0ac6356b0255603c054d4fad01c",
+ "code": 4170339,
+ "size": 47761053,
+ "sha256": "fff8257f197436dd76ad6470c4dd8c3d616926a1ce4f6e4bfc86d685a577640e",
  "minLoader": 1,
- "sig": "J7W9I07liciRXoQCJFtE3jliLfC2rUXViMKLRVbvDIftyszY1CPyXz0hDTDXWOScWKla2DoBQxrhNFTGnTsv7w==",
- "note": "悬赏任务革新：护送商队、斩首行动、切断增员、营救队伍、坚守城池、扫荡野怪、建造防线、捐赠资源；派遣、紫星任务；铁血要塞壕沟吊桥滚木与攻城器械；新的爆炸特效",
- "at": "2026-12-18 22:53 UTC"
+ "sig": "Y0lzzPecQCiBatU9xXVbTgiQIjep3Dk4A47HkLbxsQDef/GTB3KIHg4pC4T+qEOqLcpAMX4IrfP3g3qYkUX1XA==",
+ "note": "幽影高原：复活与长明灯；铁血要塞：护城河、吊桥画法，开局即可架滚木，攻城器械行动生效",
+ "at": "2026-12-18 23:53 UTC"
 }
