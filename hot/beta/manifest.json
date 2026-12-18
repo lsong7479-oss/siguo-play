@@ -1,11 +1,11 @@
 {
  "ch": "beta",
  "ver": "0.14.12.8",
- "code": 4170333,
- "size": 47577669,
- "sha256": "44b04cbf89954c1b9446c2898974424fec03b16a0d639170eb75067db875f604",
+ "code": 4170334,
+ "size": 47597453,
+ "sha256": "5a48ad4722c94edc266d0800ba9722633f6aa76087bbf59d8b4f751277b7451f",
  "minLoader": 1,
- "sig": "X/rQm07EbZEWffOJTDsFf/7T/gFTKJUFv3hmUWSrvUt4OBcxKcFOdcTezHcbM/0x/K4zRz82p4UOs2baoyir0Q==",
- "note": "内测：数值重置第二、三批（进阶并进专属科技树、进阶新数值、英雄技能范围按面积、类型伤害卡改加算等），并入 0.14.12.8",
- "at": "2026-12-18 17:16 UTC"
+ "sig": "YccD4xIh6zleDXxf9ypuAPZm07HPFQyqMfF2UiwQEKh/eeBO3ReGwLd1KVsvK/7CtafMo/A/liEXMsZj0kp/RA==",
+ "note": "亡灵抗性卡换成按伤害类型；白金一～五星；噩梦以上出现亡灵头目和光环词条",
+ "at": "2026-12-18 18:24 UTC"
 }
