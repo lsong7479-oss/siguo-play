@@ -1,11 +1,11 @@
 {
  "ch": "test",
- "ver": "0.14.12.7",
- "code": 414,
- "size": 46345159,
- "sha256": "157e4c2c2622e93f22ce8a1808850d04727a4f40bf70b4b17811b97ee44157be",
+ "ver": "0.14.12.8",
+ "code": 417,
+ "size": 46357777,
+ "sha256": "6ef7902d467d2ffc83c06d2a77095bf3581379fe160607c5184afc602058663e",
  "minLoader": 1,
- "sig": "tUNRn3473INKnBeGu3kq9rV0i3hNoZIlMk+VQznHMLulkmt88fwfoMH+27REBaTcKBphwoSPYlNwaP926KBcuA==",
- "note": "新增铁匠铺：手动锻造、强化值、按工艺决定装备词条；新增工坊：农场牧场等出原料、作坊做食物，宴会和婚宴要用。",
- "at": "2026-12-18 05:41 UTC"
+ "sig": "CufVk3kay+jHSP1YEbcvOv0hfwC10kDGixyipSYL9JSe57OamWmtEAYpRiD6KRavKGptP7HPd7AXL+WAodl7BA==",
+ "note": "铁匠铺遗物（手动锻造可带 3 个遗物）、战神勋章增加地区家族声望加成、阿里巴巴「贸易天平」调整、出征按钮固定在底部、专属科技页可以下滑、流浪商人图标修复",
+ "at": "2026-12-18 16:16 UTC"
 }
