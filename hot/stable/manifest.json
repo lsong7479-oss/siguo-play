@@ -1,11 +1,11 @@
 {
  "ch": "stable",
- "ver": "0.14.12.6c",
- "code": 411,
- "size": 44867054,
- "sha256": "0f92b91fc9c4459ad4573785e6cef8266cfcfcafefffb5d6dceb2e304870481c",
+ "ver": "0.14.12.8",
+ "code": 416,
+ "size": 46357777,
+ "sha256": "c5848caa543e9e872522fd340a291ea1b1965617744aa56767820b98ca821003",
  "minLoader": 1,
- "sig": "0AEA5bi+2oBleTltPb82oIABHtuk7DkH+O1rGwsUL9EWvx199Dk0nx/O/JOXsPp19YG7+2P3J1G4Ca4XWPiLuA==",
- "note": "",
- "at": "2026-12-16 07:50 UTC"
+ "sig": "JB9HQ0rK8xCCfMw9zi4ZT2gbK+aLA8zIm9w/BroE4HQPIT17KxDDH0c5eSFSeqpQi0lhCX+fGA9C6tfGGOs0cw==",
+ "note": "铁匠铺遗物（手动锻造可带 3 个遗物）、战神勋章增加地区家族声望加成、阿里巴巴「贸易天平」调整、出征按钮固定在底部、专属科技页可以下滑、流浪商人图标修复",
+ "at": "2026-12-18 15:54 UTC"
 }
