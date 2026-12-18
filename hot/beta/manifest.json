@@ -1,11 +1,11 @@
 {
  "ch": "beta",
  "ver": "0.14.12.7",
- "code": 4150329,
- "size": 47518097,
- "sha256": "d06ac354c8d0200cfdbeeb688f04d64ea5fba3e85e6744e618f77a10496569e0",
+ "code": 4150332,
+ "size": 47519824,
+ "sha256": "22f9b8c83e019ba1a6c550c7026a253fea167a5e44831b3b0e1112463552bde5",
  "minLoader": 1,
- "sig": "A8lNYQeSI3autW27PhRnm7KTtiLeagpXIe6hStIKjvcR7LSk8EGWWIeWlVaFgJeCPbh+FaBKaWnbrpx3tqS6cQ==",
- "note": "内测：进阶放进专属科技树、专属科技页能下滑、同阶居中",
- "at": "2026-12-18 13:41 UTC"
+ "sig": "A76VRwj7CqRR4dbbb3T8SbuBHk5gxo6JrfysqWMg4GifwEx1guqWKq4LlLaLMBx9mvBuoMwuMb3lmm8ilMqKEQ==",
+ "note": "内测：调试模式加战后资源倍率（1～10 倍）、推进 1 天；修流浪商人图标",
+ "at": "2026-12-18 16:43 UTC"
 }
