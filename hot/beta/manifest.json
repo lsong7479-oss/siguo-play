@@ -1,11 +1,11 @@
 {
  "ch": "beta",
- "ver": "0.14.12.4h",
- "code": 4020313,
- "size": 44142412,
- "sha256": "95ed3d441dda2deacaeee6b7463e6198962f98de0c3a1b111f5111c932c7541b",
+ "ver": "0.14.12.6d",
+ "code": 4130325,
+ "size": 46580847,
+ "sha256": "6e80e41882ebe76a26cb19dab3a63e5012c3d6b7d76ecbf20e8b7271f946f665",
  "minLoader": 1,
- "sig": "qVajy5iiO0I2Nqiaq755MdDijM0n94Y5jzy8N33NwaQ6WZPf7Uc6WwNHtg9ncaRW1bhZ7JbpveW7d1jIUhuYaQ==",
- "note": "内测版：约克元帅六兵种新设计、马可西奥格拉调整、龙神剧情小首领修复，以及驻守的士兵、英雄、精英追敌太远的修复。",
- "at": "2026-12-15 16:59 UTC"
+ "sig": "UJT41G15QK5JP/8oNCU+bs5UTE/tD++sisoAwcb4BMlkbGIGKtmmoJtVoAS4Z5ulRLkP8EGizXiGvQQEyYM03g==",
+ "note": "内测版：全面数值重置第一批。亡灵、英雄、建筑和兵营、卡牌的数值全部换新；所有建筑都有专属科技树；等级加成和射程范围按新规则计算；新增按伤害类型的伤害卡。请重点试一阶地区的梦魇难度能不能稳定通过，有问题随时反馈。",
+ "at": "2026-12-18 05:48 UTC"
 }
