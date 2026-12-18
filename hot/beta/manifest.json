@@ -1,11 +1,11 @@
 {
  "ch": "beta",
  "ver": "0.14.12.8",
- "code": 4170335,
- "size": 47622139,
- "sha256": "818aabd3792ef1e5f33c7106c786909d0fe0227145bf4dd4fa08c6a825b64104",
+ "code": 4170336,
+ "size": 47645703,
+ "sha256": "1d972bbe0bab1887481e6ccccdd9de90fe3cae7f47a7b7ab22760ea7c6445c95",
  "minLoader": 1,
- "sig": "3BMLAnDU/1Tmp/PCm1I0puWUfZW4EAxySgJi8xFjzovjJmLiVJVy1mrTa3Cdmo3uWXZ8UOFJ0mFCTs+kWdUudQ==",
- "note": "白金突破按新数值；地图机制：荒野夜袭、腐化之地断崖与毒雾、冰原寒冷与篝火、丛林蜂巢树与毒瘴树、荒漠沙尘暴流沙沙丘；战斗中不能升级",
- "at": "2026-12-18 20:10 UTC"
+ "sig": "SHYeSBGFVrd/Aax/LYisFJSu+bUzWPj2bd9wyO1otjFM7aAWGeYt+hGxl2/FwRgj9ntX/UKWCcqSRzMA3rUcHw==",
+ "note": "地图机制：圣堂墓园墓碑复活与旗手、沙漠神殿石柱大石头、寒冰极地极夜与冰湖、腐化圣堂腐化地与圣液罐、绝影沙漠隐身足迹；指令面板的塔楼可以集火、停火",
+ "at": "2026-12-18 21:10 UTC"
 }
