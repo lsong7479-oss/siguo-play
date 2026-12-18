@@ -1,11 +1,11 @@
 {
  "ch": "beta",
  "ver": "0.14.12.7",
- "code": 4150327,
- "size": 47159661,
- "sha256": "68edd8ad23e30351927b036af5aa4e77c6e86b95fe007749deeac114ced649e2",
+ "code": 4150329,
+ "size": 47518097,
+ "sha256": "d06ac354c8d0200cfdbeeb688f04d64ea5fba3e85e6744e618f77a10496569e0",
  "minLoader": 1,
- "sig": "uOih6F7p4DzaW+af8rvc6sykOpQ8us8txNHkAmxUBzrU6ou5HSZ6/ujeBWoWwNqhirhP3g6EmwIoQ5PjPgKbqg==",
- "note": "内测：工坊、铁匠铺（含遗物）、战神勋章声望、出征按钮吸底、内测权限到期",
- "at": "2026-12-18 06:53 UTC"
+ "sig": "A8lNYQeSI3autW27PhRnm7KTtiLeagpXIe6hStIKjvcR7LSk8EGWWIeWlVaFgJeCPbh+FaBKaWnbrpx3tqS6cQ==",
+ "note": "内测：进阶放进专属科技树、专属科技页能下滑、同阶居中",
+ "at": "2026-12-18 13:41 UTC"
 }
