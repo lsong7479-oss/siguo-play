@@ -1,11 +1,11 @@
 {
  "ch": "test",
- "ver": "0.14.12.6d",
- "code": 413,
- "size": 45781294,
- "sha256": "428c7d495829398e1811f473b7297466707ebed458d5f044049c709856ea9b3e",
+ "ver": "0.14.12.7",
+ "code": 414,
+ "size": 46345159,
+ "sha256": "157e4c2c2622e93f22ce8a1808850d04727a4f40bf70b4b17811b97ee44157be",
  "minLoader": 1,
- "sig": "2jQnC/G8eaaa51MLsSN7lvH5xAms1zRWv40sXNIz1EAb39myWi2mZeUdwfWEKbUFuYYSTyJLG1pQBbaDWWTy1Q==",
- "note": "内部代码整理，游戏内容没有变化。",
- "at": "2026-12-17 16:20 UTC"
+ "sig": "tUNRn3473INKnBeGu3kq9rV0i3hNoZIlMk+VQznHMLulkmt88fwfoMH+27REBaTcKBphwoSPYlNwaP926KBcuA==",
+ "note": "新增铁匠铺：手动锻造、强化值、按工艺决定装备词条；新增工坊：农场牧场等出原料、作坊做食物，宴会和婚宴要用。",
+ "at": "2026-12-18 05:41 UTC"
 }
