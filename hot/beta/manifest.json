@@ -1,11 +1,11 @@
 {
  "ch": "beta",
  "ver": "0.14.12.8",
- "code": 4170334,
- "size": 47597453,
- "sha256": "5a48ad4722c94edc266d0800ba9722633f6aa76087bbf59d8b4f751277b7451f",
+ "code": 4170335,
+ "size": 47622139,
+ "sha256": "818aabd3792ef1e5f33c7106c786909d0fe0227145bf4dd4fa08c6a825b64104",
  "minLoader": 1,
- "sig": "YccD4xIh6zleDXxf9ypuAPZm07HPFQyqMfF2UiwQEKh/eeBO3ReGwLd1KVsvK/7CtafMo/A/liEXMsZj0kp/RA==",
- "note": "亡灵抗性卡换成按伤害类型；白金一～五星；噩梦以上出现亡灵头目和光环词条",
- "at": "2026-12-18 18:24 UTC"
+ "sig": "3BMLAnDU/1Tmp/PCm1I0puWUfZW4EAxySgJi8xFjzovjJmLiVJVy1mrTa3Cdmo3uWXZ8UOFJ0mFCTs+kWdUudQ==",
+ "note": "白金突破按新数值；地图机制：荒野夜袭、腐化之地断崖与毒雾、冰原寒冷与篝火、丛林蜂巢树与毒瘴树、荒漠沙尘暴流沙沙丘；战斗中不能升级",
+ "at": "2026-12-18 20:10 UTC"
 }
