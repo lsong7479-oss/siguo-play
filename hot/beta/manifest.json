@@ -1,11 +1,11 @@
 {
  "ch": "beta",
  "ver": "0.14.12.8",
- "code": 4170345,
- "size": 47906604,
- "sha256": "bff6b781d5d800d1ba54874f44ed2b8547b4a57c8acb5096f8e9360e3d58771b",
+ "code": 4170346,
+ "size": 48379982,
+ "sha256": "5f321dcfc7f81b7e23cad37477977a7be41adcf3f36bacee5b262c14219c3610",
  "minLoader": 1,
- "sig": "Gy+sabwpQ8lugtUoE1kg2QGA3oFJc5rLUVE2euW3cLsghXr9chSAyBWZ6DiH8pEB5drtY2j7YcZCX8bPBr5gmQ==",
- "note": "建筑进阶调整（进阶改到五～八阶、固定消耗、名字和数值取整）；英魂改为英雄五星后才在死国掉落",
- "at": "2026-12-19 02:29 UTC"
+ "sig": "v/811vNIdAB9pdibaCKo8YFleGfeYrR288zrJAOLEXsrff1xLvUeBB9Ee1nAgvC+drrrdtWEcqJNLvqZOF1pkQ==",
+ "note": "新活动「西洋远航」（第一阶段：战略层，战斗自动结算）；铁血要塞城墙、护城河、吊桥、滚木换新图，护城河上不长树；兵种进阶、功能建筑进阶补收布料",
+ "at": "2026-12-19 03:20 UTC"
 }
