@@ -1,11 +1,11 @@
 {
  "ch": "beta",
  "ver": "0.14.12.8",
- "code": 4170343,
- "size": 47911209,
- "sha256": "33f2c754068cf713d61cb92aac588bcd7f42fda59a9fc54d59b25b6b07fa7b68",
+ "code": 4170345,
+ "size": 47906604,
+ "sha256": "bff6b781d5d800d1ba54874f44ed2b8547b4a57c8acb5096f8e9360e3d58771b",
  "minLoader": 1,
- "sig": "zoRu0LoE2fRrsz3v8uSFo5tq6D93lYBpxBwXBF9LLHXAXPmZ93Hzi3RXTahrO4mRP2Ax3y6lWk9JyQlxnkPTKg==",
- "note": "调试模式：重置活动开启次数（上一包漏合）",
- "at": "2026-12-19 01:36 UTC"
+ "sig": "Gy+sabwpQ8lugtUoE1kg2QGA3oFJc5rLUVE2euW3cLsghXr9chSAyBWZ6DiH8pEB5drtY2j7YcZCX8bPBr5gmQ==",
+ "note": "建筑进阶调整（进阶改到五～八阶、固定消耗、名字和数值取整）；英魂改为英雄五星后才在死国掉落",
+ "at": "2026-12-19 02:29 UTC"
 }
