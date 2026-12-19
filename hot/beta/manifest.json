@@ -1,11 +1,11 @@
 {
  "ch": "beta",
  "ver": "0.14.12.8",
- "code": 4170339,
- "size": 47761053,
- "sha256": "fff8257f197436dd76ad6470c4dd8c3d616926a1ce4f6e4bfc86d685a577640e",
+ "code": 4170340,
+ "size": 47848623,
+ "sha256": "f5c5fce715df3b4c21f8ffbf29b52d77a7a2e54fee2748e9794b0c40ccd585da",
  "minLoader": 1,
- "sig": "Y0lzzPecQCiBatU9xXVbTgiQIjep3Dk4A47HkLbxsQDef/GTB3KIHg4pC4T+qEOqLcpAMX4IrfP3g3qYkUX1XA==",
- "note": "幽影高原：复活与长明灯；铁血要塞：护城河、吊桥画法，开局即可架滚木，攻城器械行动生效",
- "at": "2026-12-18 23:53 UTC"
+ "sig": "o641dT89VQBeFPa7plSoL6MOrNkz8pbSgccqmbAVqvWbCGE22dJHnA6yLp3wHejt5pTHoKJH8Tg35ZZriBV9Vg==",
+ "note": "铁血要塞：三格宽要塞城墙、三格深门洞，护城河和吊桥跟着外移",
+ "at": "2026-12-19 00:17 UTC"
 }
