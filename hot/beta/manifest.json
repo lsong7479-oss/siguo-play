@@ -1,11 +1,11 @@
 {
  "ch": "beta",
  "ver": "0.14.12.9",
- "code": 4180351,
- "size": 48458584,
- "sha256": "90d6dbab79fca2302fe322f85c90ba2080f99ac3775bac54ef1197627cc5d4df",
+ "code": 4180352,
+ "size": 48495942,
+ "sha256": "39b0bc21b5fa4276d09ad31964681518e550a7461872cd3c76376b2a0ddc2dcd",
  "minLoader": 1,
- "sig": "Vm8FFhSeBHVrmNfJLTLznt4S/xJA4oaNMR3JeGIjYHLV1sdDILuXS8OaaLpqV1xybQbJ6qNdqgbl8cqaYp4sZg==",
- "note": "数值重置第六、七、八批；建筑详情重整；西洋远航出船和胜负规则",
- "at": "2026-12-19 09:11 UTC"
+ "sig": "yo9f1oy6R+lKM3hzc/dQsZx0O9WaHYOfgcf38V14O/UMp8oB3XtQv3H/8XmdqspKaTvJgywtxSg49E2DyEbFyQ==",
+ "note": "内测：进阶德拉贡「烈焰龙神」；全场光环改为范围 + 最近若干个；四个领域收范围；赤曜落日余晖三圈；希娜龙之恩赐改十项；战争壁垒收范围",
+ "at": "2026-12-19 14:28 UTC"
 }
