@@ -1,11 +1,11 @@
 {
  "ch": "beta",
- "ver": "0.14.12.9",
- "code": 4180352,
- "size": 48495942,
- "sha256": "39b0bc21b5fa4276d09ad31964681518e550a7461872cd3c76376b2a0ddc2dcd",
+ "ver": "0.14.12.10",
+ "code": 4190354,
+ "size": 48521718,
+ "sha256": "19440813cc16f3171ea1f1b30742d3afe8177e8f5354663ea291cba34cfecbd6",
  "minLoader": 1,
- "sig": "yo9f1oy6R+lKM3hzc/dQsZx0O9WaHYOfgcf38V14O/UMp8oB3XtQv3H/8XmdqspKaTvJgywtxSg49E2DyEbFyQ==",
+ "sig": "eZh2PBBR5IX7yIWXPdKigjF7fxwqQ1hLFscR45xrdpN2uUOhEu6jt8wAiRLqoqH6qRurlYueoLFXPmnxRp5a9Q==",
  "note": "内测：进阶德拉贡火焰喷射按每秒伤害；兵种特攻（拿破仑、奥薇尔）；范海辛、艾琳、堇、奥塞洛特、西奥、诸葛闲调整；全场被动收范围；群体回血改按英雄属性；林顿共享射程；专属科技树进阶节点去掉前置；白金五档取整",
- "at": "2026-12-19 14:28 UTC"
+ "at": "2026-12-19 16:00 UTC"
 }
