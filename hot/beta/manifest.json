@@ -1,11 +1,11 @@
 {
  "ch": "beta",
  "ver": "0.14.12.8",
- "code": 4170346,
- "size": 48379982,
- "sha256": "5f321dcfc7f81b7e23cad37477977a7be41adcf3f36bacee5b262c14219c3610",
+ "code": 4170347,
+ "size": 48380889,
+ "sha256": "159356ebecf326c3ddbcfc6744c26486fe847962e65698b37b560559f265b682",
  "minLoader": 1,
- "sig": "v/811vNIdAB9pdibaCKo8YFleGfeYrR288zrJAOLEXsrff1xLvUeBB9Ee1nAgvC+drrrdtWEcqJNLvqZOF1pkQ==",
- "note": "新活动「西洋远航」（第一阶段：战略层，战斗自动结算）；铁血要塞城墙、护城河、吊桥、滚木换新图，护城河上不长树；兵种进阶、功能建筑进阶补收布料",
- "at": "2026-12-19 03:20 UTC"
+ "sig": "SjrNX/cQTUVuXNGkJ8CHK96QPlA1lSw05+P0gq6qw9HR3A+oA5uFsM08oQC+wwSfs71IaW+ndUMDook5jn5X2Q==",
+ "note": "铁血要塞城墙垛口换新图；英雄数值调整",
+ "at": "2026-12-19 03:45 UTC"
 }
