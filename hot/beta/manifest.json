@@ -1,11 +1,11 @@
 {
  "ch": "beta",
  "ver": "0.14.12.8",
- "code": 4170340,
- "size": 47848623,
- "sha256": "f5c5fce715df3b4c21f8ffbf29b52d77a7a2e54fee2748e9794b0c40ccd585da",
+ "code": 4170341,
+ "size": 47900490,
+ "sha256": "af892778dd58f1e03c0b6a62ccda323201b7a5e26188df8198f648edb67bbd4e",
  "minLoader": 1,
- "sig": "o641dT89VQBeFPa7plSoL6MOrNkz8pbSgccqmbAVqvWbCGE22dJHnA6yLp3wHejt5pTHoKJH8Tg35ZZriBV9Vg==",
- "note": "铁血要塞：三格宽要塞城墙、三格深门洞，护城河和吊桥跟着外移",
- "at": "2026-12-19 00:17 UTC"
+ "sig": "Wvg70t5mP/8Od5KyKL9RcuNYOhT7gpbD/EIzGG4TcHWJm851R0w+u4OSZs0ylhsJSIYpphC6zxLvw6NmpYG0sg==",
+ "note": "秘法工厂：电磁闸与拉闸工程师；熔岩之地：大片熔岩与冷却",
+ "at": "2026-12-19 00:52 UTC"
 }
