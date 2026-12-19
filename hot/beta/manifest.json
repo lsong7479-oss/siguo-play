@@ -1,11 +1,11 @@
 {
  "ch": "beta",
  "ver": "0.14.12.8",
- "code": 4170341,
- "size": 47900490,
- "sha256": "af892778dd58f1e03c0b6a62ccda323201b7a5e26188df8198f648edb67bbd4e",
+ "code": 4170342,
+ "size": 47910189,
+ "sha256": "11ee254c003938dd6fd7992cbb80bddb25d3e40d35c04a1bfceeb9a1526e7f0d",
  "minLoader": 1,
- "sig": "Wvg70t5mP/8Od5KyKL9RcuNYOhT7gpbD/EIzGG4TcHWJm851R0w+u4OSZs0ylhsJSIYpphC6zxLvw6NmpYG0sg==",
- "note": "秘法工厂：电磁闸与拉闸工程师；熔岩之地：大片熔岩与冷却",
- "at": "2026-12-19 00:52 UTC"
+ "sig": "4EcswlMRDA6UZyNyPLNs2QG2SYlA1b+ngcRDq6OdFOtTBd/lJCoxL9tExe2EwQh7vsIg10bUyf+9qey8TLhJtA==",
+ "note": "英雄数值调整（固定值随等级、冷却随星级、装备阶倍率恢复、约恩神光降临均摊、范海辛夜鸦击杀后冷却 0.5 秒等）；调试模式重置活动开启次数",
+ "at": "2026-12-19 01:21 UTC"
 }
