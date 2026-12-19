@@ -1,11 +1,11 @@
 {
  "ch": "beta",
  "ver": "0.14.12.8",
- "code": 4170348,
- "size": 48402887,
- "sha256": "45b8a5f834ef3fa0debb84dd7e71ca62b916db3b29a579e3fa98312534c168d1",
+ "code": 4170349,
+ "size": 48406821,
+ "sha256": "cc0b8198113a323dca245dc2270bde0a7a38718b3510b7b6a70126f4eb17d23c",
  "minLoader": 1,
- "sig": "eRHRHpIB2Wzn/GVbHexcWgrj9KZFKkvw3BXwG5fpn6/fCnShxnCsY6FbGSewGMGDWktKPmecGP9+k1qWnQVv7g==",
- "note": "西洋远航：船和港口的建筑部署、每场战斗可亲自指挥；英雄半星；王都保卫战革新（自选 3 位英雄、一批 5 波连续出怪）",
- "at": "2026-12-19 05:28 UTC"
+ "sig": "0Vl8jkaP/Q9C6oqZuYH+uTmaC2w+a6NnZNlu/uID011XLeoM6XyugCWR/rIJTm7YIdOmF0Riv39+Z6VSgnVAkw==",
+ "note": "王都保卫战奖励更新、工坊建造、剧情重进修复",
+ "at": "2026-12-19 06:40 UTC"
 }
