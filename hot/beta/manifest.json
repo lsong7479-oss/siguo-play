@@ -1,11 +1,11 @@
 {
  "ch": "beta",
  "ver": "0.14.12.8",
- "code": 4170347,
- "size": 48380889,
- "sha256": "159356ebecf326c3ddbcfc6744c26486fe847962e65698b37b560559f265b682",
+ "code": 4170348,
+ "size": 48402887,
+ "sha256": "45b8a5f834ef3fa0debb84dd7e71ca62b916db3b29a579e3fa98312534c168d1",
  "minLoader": 1,
- "sig": "SjrNX/cQTUVuXNGkJ8CHK96QPlA1lSw05+P0gq6qw9HR3A+oA5uFsM08oQC+wwSfs71IaW+ndUMDook5jn5X2Q==",
- "note": "铁血要塞城墙垛口换新图；英雄数值调整",
- "at": "2026-12-19 03:45 UTC"
+ "sig": "eRHRHpIB2Wzn/GVbHexcWgrj9KZFKkvw3BXwG5fpn6/fCnShxnCsY6FbGSewGMGDWktKPmecGP9+k1qWnQVv7g==",
+ "note": "西洋远航：船和港口的建筑部署、每场战斗可亲自指挥；英雄半星；王都保卫战革新（自选 3 位英雄、一批 5 波连续出怪）",
+ "at": "2026-12-19 05:28 UTC"
 }
