@@ -1,11 +1,11 @@
 {
  "ch": "beta",
  "ver": "0.14.12.8",
- "code": 4170342,
- "size": 47910189,
- "sha256": "11ee254c003938dd6fd7992cbb80bddb25d3e40d35c04a1bfceeb9a1526e7f0d",
+ "code": 4170343,
+ "size": 47911209,
+ "sha256": "33f2c754068cf713d61cb92aac588bcd7f42fda59a9fc54d59b25b6b07fa7b68",
  "minLoader": 1,
- "sig": "4EcswlMRDA6UZyNyPLNs2QG2SYlA1b+ngcRDq6OdFOtTBd/lJCoxL9tExe2EwQh7vsIg10bUyf+9qey8TLhJtA==",
- "note": "英雄数值调整（固定值随等级、冷却随星级、装备阶倍率恢复、约恩神光降临均摊、范海辛夜鸦击杀后冷却 0.5 秒等）；调试模式重置活动开启次数",
- "at": "2026-12-19 01:21 UTC"
+ "sig": "zoRu0LoE2fRrsz3v8uSFo5tq6D93lYBpxBwXBF9LLHXAXPmZ93Hzi3RXTahrO4mRP2Ax3y6lWk9JyQlxnkPTKg==",
+ "note": "调试模式：重置活动开启次数（上一包漏合）",
+ "at": "2026-12-19 01:36 UTC"
 }
