@@ -1,11 +1,11 @@
 {
  "ch": "beta",
- "ver": "0.14.12.8",
- "code": 4170349,
- "size": 48406821,
- "sha256": "cc0b8198113a323dca245dc2270bde0a7a38718b3510b7b6a70126f4eb17d23c",
+ "ver": "0.14.12.9",
+ "code": 4180351,
+ "size": 48458584,
+ "sha256": "90d6dbab79fca2302fe322f85c90ba2080f99ac3775bac54ef1197627cc5d4df",
  "minLoader": 1,
- "sig": "0Vl8jkaP/Q9C6oqZuYH+uTmaC2w+a6NnZNlu/uID011XLeoM6XyugCWR/rIJTm7YIdOmF0Riv39+Z6VSgnVAkw==",
- "note": "王都保卫战奖励更新、工坊建造、剧情重进修复",
- "at": "2026-12-19 06:40 UTC"
+ "sig": "Vm8FFhSeBHVrmNfJLTLznt4S/xJA4oaNMR3JeGIjYHLV1sdDILuXS8OaaLpqV1xybQbJ6qNdqgbl8cqaYp4sZg==",
+ "note": "数值重置第六、七、八批；建筑详情重整；西洋远航出船和胜负规则",
+ "at": "2026-12-19 09:11 UTC"
 }
