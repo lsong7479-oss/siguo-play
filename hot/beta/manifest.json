@@ -1,11 +1,11 @@
 {
  "ch": "beta",
  "ver": "0.14.12.10",
- "code": 4190354,
- "size": 48521718,
- "sha256": "19440813cc16f3171ea1f1b30742d3afe8177e8f5354663ea291cba34cfecbd6",
+ "code": 4190355,
+ "size": 48702707,
+ "sha256": "51a79cc41faba53cd0c80c7dd4cdc2360488f3bca6fdd138c4b8e0a55a9933e0",
  "minLoader": 1,
- "sig": "eZh2PBBR5IX7yIWXPdKigjF7fxwqQ1hLFscR45xrdpN2uUOhEu6jt8wAiRLqoqH6qRurlYueoLFXPmnxRp5a9Q==",
- "note": "内测：进阶德拉贡火焰喷射按每秒伤害；兵种特攻（拿破仑、奥薇尔）；范海辛、艾琳、堇、奥塞洛特、西奥、诸葛闲调整；全场被动收范围；群体回血改按英雄属性；林顿共享射程；专属科技树进阶节点去掉前置；白金五档取整",
- "at": "2026-12-19 16:00 UTC"
+ "sig": "S0WmJGsfvc5x42Wxko5LTqpALgvyLSNCsx6V4PIoAQnSVhprJO7IzHsTYftipObkVeiYJoZPgo9GtKD7vmZsAg==",
+ "note": "地图机制补完（深渊崖口、滚石、沙丘流沙、元素森林水位、五～六阶各图机制）；西洋远航第三阶段；英雄、建筑数值第十三～十五批与技能说明对齐；建筑详情整理；希娜龙之恩赐改 3 星 / 5 星；修设计中心研发按钮、推进一日扣内测权限；调试加无视消耗升级",
+ "at": "2026-12-19 18:36 UTC"
 }
