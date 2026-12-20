@@ -1,11 +1,11 @@
 {
  "ch": "stable",
- "ver": "0.14.12.11a",
- "code": 422,
- "size": 47602122,
- "sha256": "96a5f62875c9eb43e9e00b59d96579adae70e815600e16d57097290911075e0e",
+ "ver": "0.14.12.11b",
+ "code": 424,
+ "size": 47606853,
+ "sha256": "0bc9e2090bb3fb413c007f004f24e1a497d24b252b042431f19b2beca0e1f7cd",
  "minLoader": 1,
- "sig": "LUsjnYQfrEeGuLh4aRT4VIkNtqOl97SIJi3M8qKg6Avpfq+odsUCh0DivC+Wwt6emLh66ddsWeS5sTDVGXBbDw==",
- "note": "修复腐化之地断崖崖壁画错位置、独木桥方向画反；沙丘颜色融入周围沙地，不再出现在土路上。",
- "at": "2026-12-20 05:04 UTC"
+ "sig": "Y+ieu3owt50EvFlbeuuZxF4v0E5KBtrSqslgbJQg60L4KVfbCWspIzhrYpgbrpPTbit99uB9FeyRaI4QrpHEXQ==",
+ "note": "本命王牌只在常规、无尽模式开局的第一个准备阶段询问，不再在其它玩法里反复弹出；建筑面板「战时不能升级」不再折成两行。",
+ "at": "2026-12-20 06:35 UTC"
 }
