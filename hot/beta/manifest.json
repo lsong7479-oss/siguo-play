@@ -1,11 +1,11 @@
 {
  "ch": "beta",
  "ver": "0.14.12.11b",
- "code": 4250372,
- "size": 49183307,
- "sha256": "74adb914885bac38dafe84ad9e9910e44e1d08917dfbccb10c7b9706e8eb9a72",
+ "code": 4250373,
+ "size": 49266551,
+ "sha256": "03a1403d1afba7485347d710de33b8875b874f360021986620f50c6bd94751df",
  "minLoader": 1,
- "sig": "OOMimTGTsLgd0gk/+LTqqau9FN+DCxZBHZjQ11jQaXLB2rkKnW9Cbz/9r2/EWTkw/Aim+KZhbcrgoHo0K5giVw==",
- "note": "建筑专属科技新树；亡灵穿透；部署模式第二版（编组、兵种多选、阵型、时间流速）；统御高级战术；赤血关隘大城墙与攻城器械；格拉淘金改普通装备",
- "at": "2026-12-20 15:42 UTC"
+ "sig": "jAODsC/g861GlMt5erViCol/+qE37lG05KWTjiLCo8vwJ7cJsr5t1yEPwycCpC8RUqQhku7qWFGdlTp5WjEfYg==",
+ "note": "专属科技全部节点生效；建筑法防；受击僵直改软控（修骑兵被围不跑）；赤血滚木；元素森林、绝影沙漠卡顿优化",
+ "at": "2026-12-20 18:27 UTC"
 }
