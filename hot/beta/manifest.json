@@ -1,11 +1,11 @@
 {
  "ch": "beta",
- "ver": "0.14.12.11a",
- "code": 4230365,
- "size": 48986417,
- "sha256": "000809661f8f7569479a0a422b891ac20a8af79182be8b75fc6374af681ac3b5",
+ "ver": "0.14.12.11b",
+ "code": 4250368,
+ "size": 49062897,
+ "sha256": "a3c4d38819b5a8d7475f7c9fc5951b95c0c82b9f034805093281352e5ac9cea3",
  "minLoader": 1,
- "sig": "SIWbGyeZqaKkDQoj7+stkgavhm5Zv4RhNg3b5GnVcLy5fwIg9kqlrEsA0iQshHZYOJQF5Bs/fl+OajNKXXX8cQ==",
- "note": "内测：西洋远航界面整理（海图、图标、按钮）、安排英雄可筛选搜索、船建造区前期放大、战斗中不能建造、遭遇战直接开打、没安排英雄的战斗不出英雄；本命王牌只在常规 / 无尽开局询问；修复腐化之地断崖、沙丘画面",
- "at": "2026-12-20 06:14 UTC"
+ "sig": "2jjjSEaG2NoeqRAk04EvbTA015vbf9b0Fua41xZ8NndSnRT6u8KNsUl9DfMbWh3XmCls+3CxswB3eLfCNxcjyg==",
+ "note": "内测：西洋远航四位新英雄（妮娜、霍华德、格蕾丝、大肥鱼，英雄之魄在远航功勋商店）；新版特效接入地图机制（沙尘暴、暴风雪、滚石、毒雾、圣液、腐化地、地震裂缝），默认用新版特效和音效；物资图标的品质边框改到图标里面；半星大小修正",
+ "at": "2026-12-20 07:53 UTC"
 }
