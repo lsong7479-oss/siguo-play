@@ -1,11 +1,11 @@
 {
  "ch": "test",
- "ver": "0.14.12.8",
- "code": 417,
- "size": 46357777,
- "sha256": "6ef7902d467d2ffc83c06d2a77095bf3581379fe160607c5184afc602058663e",
+ "ver": "0.14.12.11",
+ "code": 421,
+ "size": 47600725,
+ "sha256": "a5ab2e9140cc25360d6eca7252312221ea423676cf65466466d8a2ae9142e8c4",
  "minLoader": 1,
- "sig": "CufVk3kay+jHSP1YEbcvOv0hfwC10kDGixyipSYL9JSe57OamWmtEAYpRiD6KRavKGptP7HPd7AXL+WAodl7BA==",
- "note": "铁匠铺遗物（手动锻造可带 3 个遗物）、战神勋章增加地区家族声望加成、阿里巴巴「贸易天平」调整、出征按钮固定在底部、专属科技页可以下滑、流浪商人图标修复",
- "at": "2026-12-18 16:16 UTC"
+ "sig": "wujUBpcDCK7nXaCXSbRV6BINBkms72MxQJtUV3WM/RzmauauyDLBSd9/IZdB8f8Ewfoy/90ZcVOCKLmx0y5d6Q==",
+ "note": "十余张地图加入新的地图机制与特效；西洋远航换新美术并改为通关 5 阶后参加；修复西奥等英雄进入开拓地会增加银币、安洋和坎等英雄在部分海图下不了水、娱乐模式地区列表滚轮无法上下滚动等问题；开拓地城防布局撤销和拆除不再返还。",
+ "at": "2026-12-20 03:40 UTC"
 }
