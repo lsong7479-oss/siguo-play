@@ -1,11 +1,11 @@
 {
  "ch": "beta",
- "ver": "0.14.12.10",
- "code": 4190360,
- "size": 48977967,
- "sha256": "60e6655855b9acedc944a898cc533d50f1af74928aa04ea557f09ec71838614e",
+ "ver": "0.14.12.11",
+ "code": 4210362,
+ "size": 48981501,
+ "sha256": "15fd85a6a7cf037861ec17be995f9bf2e52c1cba9cf3f5ffbb16f663fe28534e",
  "minLoader": 1,
- "sig": "SbP4mAaHBP/6VxFFmOYrnNAQTR1m684DDfSoJ33dohzmbfdICnVOQ/a4+73gxVFHg7ZTBRN+i7QsagN/fclliA==",
- "note": "内测：统御流回原版（英雄给友军的增益与卡牌相加）、全图光环改半径、英雄基础生命回原版、升星属性倍率五星两倍、白金五星一点五倍、兵营战斗中训练减半与波后补员六十秒；同步正式版的修复",
- "at": "2026-12-20 03:18 UTC"
+ "sig": "fuDnZ6aPrWwp+MFt9WXAlP/OLMLsPQP6xC2H729X+KodghuIvQrEs7ImO7k1MDeBh/iXhNb3IWZSeBH7+wdzuA==",
+ "note": "内测：驼铃商队、统帅全军改为范围内生效；白金星与金星同一行；兵营的兵种里直接显示各级士兵的生命和攻击；同步正式版 0.14.12.11 的内容与修复",
+ "at": "2026-12-20 04:52 UTC"
 }
