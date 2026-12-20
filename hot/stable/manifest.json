@@ -1,11 +1,11 @@
 {
  "ch": "stable",
- "ver": "0.14.12.11b",
- "code": 424,
- "size": 47606853,
- "sha256": "0bc9e2090bb3fb413c007f004f24e1a497d24b252b042431f19b2beca0e1f7cd",
+ "ver": "0.14.12.12",
+ "code": 426,
+ "size": 47792346,
+ "sha256": "b88b3ccaf91504635c627cacbb9cbbc2b0ef6ee52d3dbe2ea378e84d9969bb9a",
  "minLoader": 1,
- "sig": "Y+ieu3owt50EvFlbeuuZxF4v0E5KBtrSqslgbJQg60L4KVfbCWspIzhrYpgbrpPTbit99uB9FeyRaI4QrpHEXQ==",
- "note": "本命王牌只在常规、无尽模式开局的第一个准备阶段询问，不再在其它玩法里反复弹出；建筑面板「战时不能升级」不再折成两行。",
- "at": "2026-12-20 06:35 UTC"
+ "sig": "hYh8p2pPULIHo0rr9uYjgAefJzb9X94wQTyEQ8LVpJInPLWDs6dMygZ6RDqSSCktOSerMHol9hEguVCErSw4Tw==",
+ "note": "受击僵直改软控，修复骑兵被围后僵在原地；元素森林涨退水、绝影沙漠和荒漠换沙丘时的卡顿优化；星级半星、资源边框、蜃影法杖召唤的英雄不放技能等界面和 bug 修复",
+ "at": "2026-12-20 18:52 UTC"
 }
