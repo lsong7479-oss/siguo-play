@@ -1,11 +1,11 @@
 {
  "ch": "beta",
  "ver": "0.14.12.10",
- "code": 4190356,
- "size": 48756073,
- "sha256": "3194e8725221965ef1bf0789eeb7a19e79f640e3a4ac4f8eb6925baa6cb3c205",
+ "code": 4190358,
+ "size": 49006368,
+ "sha256": "202481e1d42a2abb95ac42f25a16b8add092422d95c515460a637d5a0e43a6b9",
  "minLoader": 1,
- "sig": "Iy7TahL7lp7UYfzUj9tFCw4jIY5DR0i1LYxuZP2mydgku353WtUjcceNzcAW3kPkNwe2WbCngUOWvfNRXLKILw==",
- "note": "地图美术接入（断崖、丛林两种树、沙丘、腐化地、圣液罐、篝火、滚石等）；冰刺之地接温度系统；教廷王宫药罐选点；无尽沙漠迷路补完；西洋远航前进港口部署、首领当主堡、5 阶起参加；建筑详情整理；卡牌说明修正",
- "at": "2026-12-20 00:18 UTC"
+ "sig": "9Y4DlxPF7i4gPF4h4y3sxaHMUGiSohaFrieAkvxKUcbpvjqC6dDNQIos6OJEG18tdjDGajBnHPPApWscYivBHA==",
+ "note": "地图机制特效与新图（沙尘暴、滚石碎裂、喷洒圣液、海啸、沼气、扳道器、熔岩岩石、落点等）；西洋远航海图、船体、亡灵船、码头、海岛亡灵城；进阶德拉贡改人形；修西奥在开拓地加银币",
+ "at": "2026-12-20 01:25 UTC"
 }
