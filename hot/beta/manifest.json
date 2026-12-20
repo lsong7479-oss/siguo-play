@@ -1,11 +1,11 @@
 {
  "ch": "beta",
- "ver": "0.14.12.11b",
- "code": 4250373,
- "size": 49266551,
- "sha256": "03a1403d1afba7485347d710de33b8875b874f360021986620f50c6bd94751df",
+ "ver": "0.14.12.12",
+ "code": 4270376,
+ "size": 49298204,
+ "sha256": "34b1994f5d500bcb86da3d6f8b3fb62ee134276032bf5ecfb300c1984e3341ec",
  "minLoader": 1,
- "sig": "jAODsC/g861GlMt5erViCol/+qE37lG05KWTjiLCo8vwJ7cJsr5t1yEPwycCpC8RUqQhku7qWFGdlTp5WjEfYg==",
- "note": "专属科技全部节点生效；建筑法防；受击僵直改软控（修骑兵被围不跑）；赤血滚木；元素森林、绝影沙漠卡顿优化",
- "at": "2026-12-20 18:27 UTC"
+ "sig": "uWaJ6tGGWWBgErGfrw5WGnDvwB7cgy2cVnZmyxOmW1CuugeCStvOwfDVWqZyMv0CimHDtqnSetvf5H+Mqo/teA==",
+ "note": "悬赏任务第二版：任务板每小时刷新、合成波、派遣、新奖励；城墙法防、圣灼、分流调整",
+ "at": "2026-12-20 20:58 UTC"
 }
