@@ -1,11 +1,11 @@
 {
  "ch": "beta",
  "ver": "0.14.12.11b",
- "code": 4250371,
- "size": 49115590,
- "sha256": "8c1b88488d7670cda50d795f1f1af185c7c09741d3f034788fa05c9b57fa7120",
+ "code": 4250372,
+ "size": 49183307,
+ "sha256": "74adb914885bac38dafe84ad9e9910e44e1d08917dfbccb10c7b9706e8eb9a72",
  "minLoader": 1,
- "sig": "ngDAk+2eB8Ocxih89T+k8fcLEf6fBarHSypQ0c6XLrV+pTpNVUH3pvSKiHy5HHJ8uRlqIIk7z+GT0UgT6GfmoA==",
- "note": "机械工厂整图重做；亡灵统御等级；部署模式（框选、集火、驻防）；秘法工厂、丛林、冰刺之地、无尽沙漠修正",
- "at": "2026-12-20 10:41 UTC"
+ "sig": "OOMimTGTsLgd0gk/+LTqqau9FN+DCxZBHZjQ11jQaXLB2rkKnW9Cbz/9r2/EWTkw/Aim+KZhbcrgoHo0K5giVw==",
+ "note": "建筑专属科技新树；亡灵穿透；部署模式第二版（编组、兵种多选、阵型、时间流速）；统御高级战术；赤血关隘大城墙与攻城器械；格拉淘金改普通装备",
+ "at": "2026-12-20 15:42 UTC"
 }
