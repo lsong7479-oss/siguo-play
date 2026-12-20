@@ -1,11 +1,11 @@
 {
  "ch": "beta",
  "ver": "0.14.12.10",
- "code": 4190355,
- "size": 48702707,
- "sha256": "51a79cc41faba53cd0c80c7dd4cdc2360488f3bca6fdd138c4b8e0a55a9933e0",
+ "code": 4190356,
+ "size": 48756073,
+ "sha256": "3194e8725221965ef1bf0789eeb7a19e79f640e3a4ac4f8eb6925baa6cb3c205",
  "minLoader": 1,
- "sig": "S0WmJGsfvc5x42Wxko5LTqpALgvyLSNCsx6V4PIoAQnSVhprJO7IzHsTYftipObkVeiYJoZPgo9GtKD7vmZsAg==",
- "note": "地图机制补完（深渊崖口、滚石、沙丘流沙、元素森林水位、五～六阶各图机制）；西洋远航第三阶段；英雄、建筑数值第十三～十五批与技能说明对齐；建筑详情整理；希娜龙之恩赐改 3 星 / 5 星；修设计中心研发按钮、推进一日扣内测权限；调试加无视消耗升级",
- "at": "2026-12-19 18:36 UTC"
+ "sig": "Iy7TahL7lp7UYfzUj9tFCw4jIY5DR0i1LYxuZP2mydgku353WtUjcceNzcAW3kPkNwe2WbCngUOWvfNRXLKILw==",
+ "note": "地图美术接入（断崖、丛林两种树、沙丘、腐化地、圣液罐、篝火、滚石等）；冰刺之地接温度系统；教廷王宫药罐选点；无尽沙漠迷路补完；西洋远航前进港口部署、首领当主堡、5 阶起参加；建筑详情整理；卡牌说明修正",
+ "at": "2026-12-20 00:18 UTC"
 }
