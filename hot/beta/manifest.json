@@ -1,11 +1,11 @@
 {
  "ch": "beta",
  "ver": "0.14.12.11b",
- "code": 4250368,
- "size": 49062897,
- "sha256": "a3c4d38819b5a8d7475f7c9fc5951b95c0c82b9f034805093281352e5ac9cea3",
+ "code": 4250370,
+ "size": 49081298,
+ "sha256": "979c1de18db20511cc83f0baece9f111345a632fd887e2d8d6974bca4e81e44d",
  "minLoader": 1,
- "sig": "2jjjSEaG2NoeqRAk04EvbTA015vbf9b0Fua41xZ8NndSnRT6u8KNsUl9DfMbWh3XmCls+3CxswB3eLfCNxcjyg==",
- "note": "内测：西洋远航四位新英雄（妮娜、霍华德、格蕾丝、大肥鱼，英雄之魄在远航功勋商店）；新版特效接入地图机制（沙尘暴、暴风雪、滚石、毒雾、圣液、腐化地、地震裂缝），默认用新版特效和音效；物资图标的品质边框改到图标里面；半星大小修正",
- "at": "2026-12-20 07:53 UTC"
+ "sig": "O8kEBnieWxGO/xNye5V4eaSM6AVtir40rPWlfVpQrVrQy0x925RJJjI1WTu6GT4lfkgk0mOVa9Y1D0l0JzISVw==",
+ "note": "数值重置定稿进内测：亡灵、建筑、兵营、卡牌、英雄；西洋远航船只与界面；地图特效更新",
+ "at": "2026-12-20 09:31 UTC"
 }
