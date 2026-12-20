@@ -1,11 +1,11 @@
 {
  "ch": "beta",
  "ver": "0.14.12.10",
- "code": 4190358,
- "size": 49006368,
- "sha256": "202481e1d42a2abb95ac42f25a16b8add092422d95c515460a637d5a0e43a6b9",
+ "code": 4190360,
+ "size": 48977967,
+ "sha256": "60e6655855b9acedc944a898cc533d50f1af74928aa04ea557f09ec71838614e",
  "minLoader": 1,
- "sig": "9Y4DlxPF7i4gPF4h4y3sxaHMUGiSohaFrieAkvxKUcbpvjqC6dDNQIos6OJEG18tdjDGajBnHPPApWscYivBHA==",
- "note": "地图机制特效与新图（沙尘暴、滚石碎裂、喷洒圣液、海啸、沼气、扳道器、熔岩岩石、落点等）；西洋远航海图、船体、亡灵船、码头、海岛亡灵城；进阶德拉贡改人形；修西奥在开拓地加银币",
- "at": "2026-12-20 01:25 UTC"
+ "sig": "SbP4mAaHBP/6VxFFmOYrnNAQTR1m684DDfSoJ33dohzmbfdICnVOQ/a4+73gxVFHg7ZTBRN+i7QsagN/fclliA==",
+ "note": "内测：统御流回原版（英雄给友军的增益与卡牌相加）、全图光环改半径、英雄基础生命回原版、升星属性倍率五星两倍、白金五星一点五倍、兵营战斗中训练减半与波后补员六十秒；同步正式版的修复",
+ "at": "2026-12-20 03:18 UTC"
 }
