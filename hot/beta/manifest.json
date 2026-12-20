@@ -1,11 +1,11 @@
 {
  "ch": "beta",
- "ver": "0.14.12.11",
- "code": 4210362,
- "size": 48981501,
- "sha256": "15fd85a6a7cf037861ec17be995f9bf2e52c1cba9cf3f5ffbb16f663fe28534e",
+ "ver": "0.14.12.11a",
+ "code": 4230365,
+ "size": 48986417,
+ "sha256": "000809661f8f7569479a0a422b891ac20a8af79182be8b75fc6374af681ac3b5",
  "minLoader": 1,
- "sig": "fuDnZ6aPrWwp+MFt9WXAlP/OLMLsPQP6xC2H729X+KodghuIvQrEs7ImO7k1MDeBh/iXhNb3IWZSeBH7+wdzuA==",
- "note": "内测：驼铃商队、统帅全军改为范围内生效；白金星与金星同一行；兵营的兵种里直接显示各级士兵的生命和攻击；同步正式版 0.14.12.11 的内容与修复",
- "at": "2026-12-20 04:52 UTC"
+ "sig": "SIWbGyeZqaKkDQoj7+stkgavhm5Zv4RhNg3b5GnVcLy5fwIg9kqlrEsA0iQshHZYOJQF5Bs/fl+OajNKXXX8cQ==",
+ "note": "内测：西洋远航界面整理（海图、图标、按钮）、安排英雄可筛选搜索、船建造区前期放大、战斗中不能建造、遭遇战直接开打、没安排英雄的战斗不出英雄；本命王牌只在常规 / 无尽开局询问；修复腐化之地断崖、沙丘画面",
+ "at": "2026-12-20 06:14 UTC"
 }
