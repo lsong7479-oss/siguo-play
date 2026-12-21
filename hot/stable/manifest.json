@@ -1,11 +1,11 @@
 {
  "ch": "stable",
- "ver": "0.14.13a",
- "code": 432,
- "size": 50066874,
- "sha256": "2baed1b1cf0646b451e81453fb07c450efc84b2f3be71379befd1946d036bc69",
+ "ver": "0.14.13b",
+ "code": 434,
+ "size": 50083246,
+ "sha256": "2a18f0943b34d13832b6f01cfe84ef0538ea830d8c03436690057ded51a533cc",
  "minLoader": 1,
- "sig": "g7EfTPVUIJ7aeQo+OqTbu+H0N/K6ja1io3cac09dxNJ8trh/Hea5XwUUfzoDk+fcv/sZFqjyi9bzUhrVIo7B1w==",
- "note": "修复击落飞船时的报错、卡顿和亡灵打不死；枢机主教圣盾庇佑调整",
- "at": "2026-12-21 13:49 UTC"
+ "sig": "ZnOadqtE/hMHV3WCO6M1VuBSBRvyBFq/foMoudzQJOdwSha3yHbgfgGjV2LAckxdKFJVoE/OMYAZiCDOCrDZxg==",
+ "note": "推磨、重整旗鼓、重铸令效果统一；战斗中退出回到最近的存档点；新增英雄皮肤技能特效与天气效果",
+ "at": "2026-12-21 14:45 UTC"
 }
