@@ -1,11 +1,11 @@
 {
  "ch": "beta",
  "ver": "0.14.12.12a",
- "code": 4290380,
- "size": 49304986,
- "sha256": "9ab080a0730e47f6611786af3f5e27ceb24425228b0d74438d9cefeec82b2c28",
+ "code": 4290381,
+ "size": 49394155,
+ "sha256": "dd70ddc4673827259679c727dfbde4bd5abe2a2b314ff8732d090fc3c9fc5425",
  "minLoader": 1,
- "sig": "mlKMMUA0OB9eCXUby+YRNlRvVG39tXGOnY2uN+ui52X3yT11OqSDuQfZFtWlcU+ByaC5hk1015r7TMX/FnZb8g==",
- "note": "悬赏按地区等阶调整亡灵强度和推荐战斗力；赤血关隘攻城器械卡住修复；铁匠铺英雄列表、工坊物资归类",
- "at": "2026-12-21 03:20 UTC"
+ "sig": "6Jb4s8k8+YWKgZklhykJklqV85w4aq+JXEMtGfuwoyDlKIWHP+DJhLlWEIYVY4s4qvXdumKsTdiI2vOqP7UW7w==",
+ "note": "工坊深化：新食物与配方、宴会改版、祭坛、精英食物配给、远洋贸易；主堡新增贸易入口；悬赏护送路线和紫星解锁调整",
+ "at": "2026-12-21 04:54 UTC"
 }
