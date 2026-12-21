@@ -1,11 +1,11 @@
 {
  "ch": "test",
- "ver": "0.14.13c",
- "code": 437,
- "size": 50090711,
- "sha256": "0a1eecbe5fde837ea670443eb0adb6cbbdf6fd29c5fa4e0461dab8f8d0525454",
+ "ver": "0.14.13d",
+ "code": 439,
+ "size": 50092373,
+ "sha256": "4963f6ea59d2d14a7c3742b58ab894d46acafb1f0e08d100b4a74b8a8688d6b8",
  "minLoader": 1,
- "sig": "RoUvYLtVhwqmaAZruTL01B6VkzNh8bgeAf28XcNP54kY3MVPu0ok2QUWK6XJ9TI1tSDmSB5gARNF+x+ccThflA==",
- "note": "元素森林涨水卡顿修复；护城河掉落不再死亡；专属科技界面改版、进阶科技收回退还",
- "at": "2026-12-21 17:20 UTC"
+ "sig": "tpaZt9eoeW+sTC4uB5s7kJ0o+/drI6NhgsW8jk+2rKWOPyt3GVntHQuJNychHcAlVAP7AQnhtPD/2IwF0E++Tg==",
+ "note": "修复部分战斗中亡灵卡住、波次无法结束的问题（含西洋远航托管）；弹道原理改为射程范围 +20%；专属科技界面进阶科技分行显示",
+ "at": "2026-12-21 18:15 UTC"
 }
