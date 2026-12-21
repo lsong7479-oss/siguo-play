@@ -1,11 +1,11 @@
 {
  "ch": "test",
- "ver": "0.14.12.12",
- "code": 427,
- "size": 47792346,
- "sha256": "d0589b5dcba69ce37449bf1b490d04b8531c280c7b23a7117f876499ed1c0142",
+ "ver": "0.14.12.12a",
+ "code": 429,
+ "size": 47792952,
+ "sha256": "128ab98d254a95196ad449f151d40dc06439b47468cb4d9648ecd05649a75bb0",
  "minLoader": 1,
- "sig": "R6mQdwTzro6xLS/utIQxeWQwVMJrHEmXuYlYDqk3taciNewlUdIN3dZ8k1Gh8kKOgBhQTwqiN2OLPIIUMLfFtw==",
- "note": "受击僵直改软控，修复骑兵被围后僵在原地；元素森林涨退水、绝影沙漠和荒漠换沙丘时的卡顿优化；星级半星、资源边框、蜃影法杖召唤的英雄不放技能等界面和 bug 修复",
- "at": "2026-12-20 19:25 UTC"
+ "sig": "GkY19CklLXlRKn4B9aCSVevAEdL2CpQ9Ey6QqUTHRaQhc0xJA4aGuVMTUJmTWFTdT7xpaFiaHjRN0/PqwvYROQ==",
+ "note": "回合结束时的卡顿大幅减轻：波后推进改成一次算完，选卡弹窗打开更快；鲁滨逊·武器宗师连锁炸药同一颗炸弹对同一个亡灵只造成一次伤害，修复亡灵成团时的严重卡顿",
+ "at": "2026-12-21 01:10 UTC"
 }
