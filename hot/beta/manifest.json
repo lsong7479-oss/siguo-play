@@ -1,11 +1,11 @@
 {
  "ch": "beta",
- "ver": "0.14.13",
- "code": 4310387,
- "size": 50067140,
- "sha256": "6c84dc8b5596e119395aa70b2215947536c0c817367c57898ce76c888b61a24d",
+ "ver": "0.14.13b",
+ "code": 4350393,
+ "size": 50083283,
+ "sha256": "e4c313dce75c164d6e41948fb8ebc7e7a377b81e9c5f0ef917563454a3942c54",
  "minLoader": 1,
- "sig": "jZv0+5B5HvUuIDA+bmto9DB8VyXerenTUNVnurrkij5RtHQO6AJnVqX2wiqnbAoQSi1gIB8i/aU9stzQ/0jL9A==",
- "note": "0.14.13：与官网测试版同步（数值重置、工坊、西洋远航、界面文字规范）",
- "at": "2026-12-21 10:50 UTC"
+ "sig": "jVp1G2WTqr3+PuD4LEn7JLOBPuNW8D7uyiJphHGHfInnk3wYqcRbdCFtAQY8QqQlDBymyZe83r3hauKvPKzwMw==",
+ "note": "0.14.13b：与官网测试版同步",
+ "at": "2026-12-21 15:25 UTC"
 }
