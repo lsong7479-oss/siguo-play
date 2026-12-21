@@ -1,11 +1,11 @@
 {
  "ch": "stable",
- "ver": "0.14.12.12a",
- "code": 428,
- "size": 47792952,
- "sha256": "24480b6d6a7254ca919cd645c50c9b3e268a74ad5cc452e23ba1e58f9868f0a5",
+ "ver": "0.14.13",
+ "code": 430,
+ "size": 50067103,
+ "sha256": "7d64e5f1b32dfa91249a06b27ac96510d881ac6c5fce0ecdb6b534428d7f377f",
  "minLoader": 1,
- "sig": "8IaICBCQMFb52OXADB7sT2ioRRXoqqkDi5aJ81OciDhbbxa6/SKcsrtgzAfG9KLZB5C1e1DK774JNPW2qz9gRA==",
- "note": "回合结束时的卡顿大幅减轻：波后推进改成一次算完，选卡弹窗打开更快；鲁滨逊·武器宗师连锁炸药同一颗炸弹对同一个亡灵只造成一次伤害，修复亡灵成团时的严重卡顿",
- "at": "2026-12-21 00:44 UTC"
+ "sig": "k24HQ0IoEzSWl2n1LUHxsR5dpaJZ/8yjjLbp6uBRyjlbup3R/ZjnyCWttSq+T8E1D5Sfj6ARB+KRbpcwje6mpw==",
+ "note": "数值重置全面上线；工坊、宴会、神像、贸易；西洋远航开放；界面文字规范",
+ "at": "2026-12-21 10:10 UTC"
 }
