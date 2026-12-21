@@ -734,7 +734,7 @@ body.u4ai #combat,body.u4ai #joy,body.u4ai.joyF #joy.live{opacity:.5}body.u4ai.j
 .bthead{grid-template-columns:auto minmax(0,1fr) auto}.bthead .bttabs{grid-column:1/-1;min-width:0;margin:2px 0 0;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.bthead .bttabs>.px{flex:1 1 0;min-width:max-content}   
 .ucard .row2{margin-top:4px}
 .cplist{display:grid;gap:8px}.cpbox h4{margin:0 0 4px}.cptabs{margin:6px 0}.cpbox{min-width:0}.cpstrip{max-width:100%}.cpstrip{gap:5px;padding:2px 2px 8px}.cptile{display:flex;flex-direction:column;align-items:center;gap:3px;width:72px;padding:5px 2px 4px;background:#1d1824;border:2px solid var(--qc);box-shadow:inset 0 0 0 1px rgba(0,0,0,.5);color:var(--qc);font:inherit;font-size:.78rem;line-height:1.15;cursor:pointer}:where(html.ui-new) .cptile:where(:not([id=modal]:not(.m-screen,.m-menu),.mpop,.hpop,.tzu-pop,.skpop,.rlpopw,[role=dialog],:is([id=modal]:not(.m-screen,.m-menu),.mpop,.hpop,.tzu-pop,.skpop,.rlpopw,[role=dialog]) *)){border-width:1px}.cptile b{font-weight:normal;white-space:nowrap}.cptile:active{filter:brightness(1.25)}.cpcpop{display:flex;align-items:center;gap:8px}.cppick{display:flex;flex-wrap:wrap;gap:4px}
-.card .cdn{display:flex;align-items:center;gap:8px;min-width:0}.card .cdn b{min-width:0}img.cdi{width:32px;height:32px;flex:0 0 auto;image-rendering:pixelated}.picked img.cdi.sm{width:16px;height:16px;vertical-align:-3px;margin-right:3px;image-rendering:auto}.tdk img.cdi.md{width:24px;height:24px;vertical-align:-6px;margin-right:5px}.cpbox{display:flow-root}.cpcov{float:left;width:96px;height:128px;margin:0 10px 4px 0;image-rendering:pixelated}.cpcovs{display:flex;gap:6px;margin:4px 0 6px}.cpcov.sm{float:none;width:48px;height:64px;margin:0}   
+.card .cdn{display:flex;align-items:center;gap:8px;min-width:0}.card .cdn b{min-width:0}img.cdi{width:32px;height:32px;flex:0 0 auto;image-rendering:pixelated}.picked img.cdi.sm{width:16px;height:16px;vertical-align:-3px;margin-right:3px;image-rendering:auto}.tdk img.cdi.md{width:24px;height:24px;vertical-align:-6px;margin-right:5px}.cpbox{display:flow-root}.cpcov{float:left;width:96px;height:128px;margin:0 10px 4px 0;image-rendering:pixelated}.cpcovs{display:flex;gap:6px;margin:4px 0 6px}.cpcov.sm{float:none;width:48px;height:64px;margin:0;image-rendering:auto}   
 .ucard .uadv,.btupb .uadv{display:grid;gap:3px;margin-top:5px;padding:5px 6px;box-shadow:inset 0 0 0 1px var(--brass)}.ucard .uadv b,.btupb .uadv b{font-size:.9rem}.ucard .uadv .btrow,.btupb .uadv .btrow{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.btupb .uadv .meta{font-size:.74rem;line-height:1.4}
 
 .urow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px;align-items:center;padding:2px 6px 2px 2px;background:var(--rivet);box-shadow:inset 0 0 0 1px var(--iron)}.urow.cur{box-shadow:inset 0 0 0 1px var(--brass)}
@@ -2136,7 +2136,7 @@ html.ui-new input[type=number]:where(:not([id=modal]:not(.m-screen,.m-menu),.mpo
 <script type="text/x-img" id="i:wm:icons">img/5bd2d53e6a.png</script>
 <script type="text/x-img" id="i:ware">img/c1cd7e4e16.png</script>
 <script>
-(function(){var l='zh';try{l=localStorage.getItem('wlwc_lang')||'zh'}catch(e){}function s(u,cb){var e=document.createElement('script');e.src=u;e.onload=function(){cb&&cb()};e.onerror=function(){var d=document.createElement('div');d.style.cssText='position:fixed;left:0;right:0;top:40%;text-align:center;color:#fff;font:16px sans-serif;z-index:99999';d.textContent='游戏文件没下载完整，请刷新页面重试';document.body.appendChild(d)};document.body.appendChild(e)}if(l!=='zh')s("en.3fc7a0d539.js",function(){s("g.064ddebb1b.js")});else s("g.064ddebb1b.js")})();
+(function(){var l='zh';try{l=localStorage.getItem('wlwc_lang')||'zh'}catch(e){}function s(u,cb){var e=document.createElement('script');e.src=u;e.onload=function(){cb&&cb()};e.onerror=function(){var d=document.createElement('div');d.style.cssText='position:fixed;left:0;right:0;top:40%;text-align:center;color:#fff;font:16px sans-serif;z-index:99999';d.textContent='游戏文件没下载完整，请刷新页面重试';document.body.appendChild(d)};document.body.appendChild(e)}if(l!=='zh')s("en.e0bbefca8a.js",function(){s("g.0657b7f1da.js")});else s("g.0657b7f1da.js")})();
 </script>
 <script type="text/x-img" id="i:av:us:abBalloon">img/c287cabb3d.webp</script>
 <script type="text/x-img" id="i:av:us:bfMini">img/f44cace8ac.webp</script>
@@ -2744,6 +2744,15 @@ html.ui-new input[type=number]:where(:not([id=modal]:not(.m-screen,.m-menu),.mpo
 <script type="text/x-img" id="i:av:bsk:holyThunC_0">img/ecbff00669.webp</script>
 <script type="text/x-img" id="i:av:bsk:holyThunC_1">img/af734d4adc.webp</script>
 <script type="text/x-img" id="i:av:bsk:holyThunC_2">img/57bb37d7d5.webp</script>
+<script type="text/x-img" id="i:av:bsk:impIron_0">img/546f976800.webp</script>
+<script type="text/x-img" id="i:av:bsk:impIron_1">img/575a3af35b.webp</script>
+<script type="text/x-img" id="i:av:bsk:impIron_2">img/d9e9ff4c58.webp</script>
+<script type="text/x-img" id="i:av:bsk:impOb_0">img/f6e0a1ae1e.webp</script>
+<script type="text/x-img" id="i:av:bsk:impOb_1">img/7208706816.webp</script>
+<script type="text/x-img" id="i:av:bsk:impOb_2">img/128c023400.webp</script>
+<script type="text/x-img" id="i:av:bsk:impXg_0">img/9b7dc28ee2.webp</script>
+<script type="text/x-img" id="i:av:bsk:impXg_1">img/c1c95dcc28.webp</script>
+<script type="text/x-img" id="i:av:bsk:impXg_2">img/949ac6e3c7.webp</script>
 <script type="text/x-img" id="i:av:bsk:jungleFlame_0">img/d65ca43c74.webp</script>
 <script type="text/x-img" id="i:av:bsk:jungleFlame_1">img/1618666660.webp</script>
 <script type="text/x-img" id="i:av:bsk:jungleFlame_2">img/bdde7f6564.webp</script>
@@ -4304,6 +4313,36 @@ html.ui-new input[type=number]:where(:not([id=modal]:not(.m-screen,.m-menu),.mpo
 <script type="text/x-img" id="i:av:wl:immortalWall_3">img/c8dc2c7aa0.webp</script>
 <script type="text/x-img" id="i:av:wl:immortalWall_4">img/d8ac62da33.webp</script>
 <script type="text/x-img" id="i:av:wl:immortalWall_5">img/97eeeaa8a3.webp</script>
+<script type="text/x-img" id="i:av:wl:impIronGate_1">img/931f9114d4.webp</script>
+<script type="text/x-img" id="i:av:wl:impIronGate_2">img/bf89d54cd7.webp</script>
+<script type="text/x-img" id="i:av:wl:impIronGate_3">img/21bb571ac5.webp</script>
+<script type="text/x-img" id="i:av:wl:impIronGate_4">img/399ce71fc1.webp</script>
+<script type="text/x-img" id="i:av:wl:impIronGate_5">img/0c6aabbfda.webp</script>
+<script type="text/x-img" id="i:av:wl:impIron_1">img/f6fa5e9de7.webp</script>
+<script type="text/x-img" id="i:av:wl:impIron_2">img/f3542ae9b9.webp</script>
+<script type="text/x-img" id="i:av:wl:impIron_3">img/ffa27b5330.webp</script>
+<script type="text/x-img" id="i:av:wl:impIron_4">img/7a0222e9dc.webp</script>
+<script type="text/x-img" id="i:av:wl:impIron_5">img/c4a1b24ff4.webp</script>
+<script type="text/x-img" id="i:av:wl:impObGate_1">img/aace1109af.webp</script>
+<script type="text/x-img" id="i:av:wl:impObGate_2">img/1aecf3c74d.webp</script>
+<script type="text/x-img" id="i:av:wl:impObGate_3">img/201e777932.webp</script>
+<script type="text/x-img" id="i:av:wl:impObGate_4">img/9158f4e580.webp</script>
+<script type="text/x-img" id="i:av:wl:impObGate_5">img/d36aa4c392.webp</script>
+<script type="text/x-img" id="i:av:wl:impOb_1">img/9ce02e1aa0.webp</script>
+<script type="text/x-img" id="i:av:wl:impOb_2">img/aea38382a1.webp</script>
+<script type="text/x-img" id="i:av:wl:impOb_3">img/9579de4fc9.webp</script>
+<script type="text/x-img" id="i:av:wl:impOb_4">img/10e517c458.webp</script>
+<script type="text/x-img" id="i:av:wl:impOb_5">img/e04c213024.webp</script>
+<script type="text/x-img" id="i:av:wl:impXgGate_1">img/e77c0c0263.webp</script>
+<script type="text/x-img" id="i:av:wl:impXgGate_2">img/2a95822ac3.webp</script>
+<script type="text/x-img" id="i:av:wl:impXgGate_3">img/dbbb8d66f7.webp</script>
+<script type="text/x-img" id="i:av:wl:impXgGate_4">img/540796b0e6.webp</script>
+<script type="text/x-img" id="i:av:wl:impXgGate_5">img/3e38f25275.webp</script>
+<script type="text/x-img" id="i:av:wl:impXg_1">img/a5bb36777a.webp</script>
+<script type="text/x-img" id="i:av:wl:impXg_2">img/a2658d645c.webp</script>
+<script type="text/x-img" id="i:av:wl:impXg_3">img/3b24fd8a16.webp</script>
+<script type="text/x-img" id="i:av:wl:impXg_4">img/f38ec689d8.webp</script>
+<script type="text/x-img" id="i:av:wl:impXg_5">img/e9251005f4.webp</script>
 <script type="text/x-img" id="i:av:wl:ironGate_1">img/a059c0140f.webp</script>
 <script type="text/x-img" id="i:av:wl:ironGate_2">img/e0d920808e.webp</script>
 <script type="text/x-img" id="i:av:wl:ironGate_3">img/044d8c495b.webp</script>
@@ -6950,6 +6989,8 @@ html.ui-new input[type=number]:where(:not([id=modal]:not(.m-screen,.m-menu),.mpo
 <script type="text/x-img" id="i:av:ex:yyNecroSword">img/403e0fdb50.webp</script>
 <script type="text/x-img" id="i:av:ex:yyRavenStaff">img/9e272304c0.webp</script>
 <script type="text/x-img" id="i:av:mc:card_sweepX">img/322d6024d4.webp</script>
+<script type="text/x-img" id="i:av:mc:cdi_blood">img/9bbf9931f4.webp</script>
+<script type="text/x-img" id="i:av:mc:cdi_light">img/5fbabd55b1.webp</script>
 <script type="text/x-img" id="i:av:mc:ei_rs_cloth">img/818d7399ea.webp</script>
 <script type="text/x-img" id="i:av:mc:ei_rs_gear">img/6e45f64cb8.webp</script>
 <script type="text/x-img" id="i:av:mc:ei_rs_grain">img/556863d22a.webp</script>
@@ -6991,6 +7032,25 @@ html.ui-new input[type=number]:where(:not([id=modal]:not(.m-screen,.m-menu),.mpo
 <script type="text/x-img" id="i:av:mc:mdf_purple">img/5bcdba0872.webp</script>
 <script type="text/x-img" id="i:av:mc:mdf_red">img/e52829a17d.webp</script>
 <script type="text/x-img" id="i:av:mc:mdf_white">img/fc7cfca284.webp</script>
+<script type="text/x-img" id="i:av:mc:pkc_arch">img/e5477e516b.webp</script>
+<script type="text/x-img" id="i:av:mc:pkc_bloodP">img/ec3ab773a1.webp</script>
+<script type="text/x-img" id="i:av:mc:pkc_can">img/190cde1ab9.webp</script>
+<script type="text/x-img" id="i:av:mc:pkc_cav">img/9e982e0bc7.webp</script>
+<script type="text/x-img" id="i:av:mc:pkc_eco">img/5f5dfd7c43.webp</script>
+<script type="text/x-img" id="i:av:mc:pkc_fire">img/3b1201d78c.webp</script>
+<script type="text/x-img" id="i:av:mc:pkc_fort">img/db2672cb22.webp</script>
+<script type="text/x-img" id="i:av:mc:pkc_gun">img/b564b16605.webp</script>
+<script type="text/x-img" id="i:av:mc:pkc_holyP">img/ae0a76cf65.webp</script>
+<script type="text/x-img" id="i:av:mc:pkc_ice">img/ee7494d4c1.webp</script>
+<script type="text/x-img" id="i:av:mc:pkc_inf">img/b929c1eed0.webp</script>
+<script type="text/x-img" id="i:av:mc:pkc_lightP">img/52e4b43cca.webp</script>
+<script type="text/x-img" id="i:av:mc:pkc_luck">img/6c900e4299.webp</script>
+<script type="text/x-img" id="i:av:mc:pkc_mag">img/fce9b21068.webp</script>
+<script type="text/x-img" id="i:av:mc:pkc_psn">img/b3c4bb5d26.webp</script>
+<script type="text/x-img" id="i:av:mc:pkc_rep">img/0c2fbd4f2e.webp</script>
+<script type="text/x-img" id="i:av:mc:pkc_thun">img/764c2d768f.webp</script>
+<script type="text/x-img" id="i:av:mc:pkc_tiger">img/9474fd3a49.webp</script>
+<script type="text/x-img" id="i:av:mc:pkc_xbow">img/dadf3ca6ed.webp</script>
 <script type="text/x-img" id="i:av:mc:rla_badge">img/575da7786c.webp</script>
 <script type="text/x-img" id="i:av:mc:rla_banner">img/1b910e0fca.webp</script>
 <script type="text/x-img" id="i:av:mc:rla_blood">img/a999ee3102.webp</script>
