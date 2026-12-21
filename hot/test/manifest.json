@@ -1,11 +1,11 @@
 {
  "ch": "test",
- "ver": "0.14.13b",
- "code": 435,
- "size": 50083246,
- "sha256": "eae9beeaeb4e9f262709e88e6e14f4b55ef5dd3c2a748b4ae6c98453c9bd5faa",
+ "ver": "0.14.13c",
+ "code": 437,
+ "size": 50090711,
+ "sha256": "0a1eecbe5fde837ea670443eb0adb6cbbdf6fd29c5fa4e0461dab8f8d0525454",
  "minLoader": 1,
- "sig": "92fXzbwCRwdpLIO2D5UvUXUgcEpkQQUtlDXV+6kUA3EJHt07wxzcnuyCqLFY64ReaYl7MXcGkBHQyl7KsZwk2Q==",
- "note": "推磨、重整旗鼓、重铸令效果统一；战斗中退出回到最近的存档点；新增英雄皮肤技能特效与天气效果",
- "at": "2026-12-21 15:11 UTC"
+ "sig": "RoUvYLtVhwqmaAZruTL01B6VkzNh8bgeAf28XcNP54kY3MVPu0ok2QUWK6XJ9TI1tSDmSB5gARNF+x+ccThflA==",
+ "note": "元素森林涨水卡顿修复；护城河掉落不再死亡；专属科技界面改版、进阶科技收回退还",
+ "at": "2026-12-21 17:20 UTC"
 }
