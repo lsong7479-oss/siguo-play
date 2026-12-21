@@ -1,11 +1,11 @@
 {
  "ch": "test",
- "ver": "0.14.13e",
- "code": 441,
- "size": 50106733,
- "sha256": "a2f6ce96cffc2852dcbc7fe184680c44febacfe02eeaad5fe518670b2894c76e",
+ "ver": "0.14.13f",
+ "code": 443,
+ "size": 50115603,
+ "sha256": "156e067df14c41c840a55f749e39555bfc9a616be969223f482c983527468433",
  "minLoader": 1,
- "sig": "UPX7IOodrKggUAV2MO2hwn+EO0CQT99Y3OXOIdjoL23Mu3QO5yKFXH65ct9O+NhpJw3DPkt4Y1q727MPab2QOQ==",
- "note": "元素森林水之相改为直接切换地面，不再卡顿；物理抗性卡牌图标调整",
- "at": "2026-12-21 19:19 UTC"
+ "sig": "U8lhAYfJBZckwYUUCQ9tQs/KQCy9XAx1UyYr12Vz7VgyuoGX/P3BqG4rex6VcnlKBfJtXpKj2NAK4sDbBpeGxA==",
+ "note": "工坊生产线改为页签、原料不足按比例生产、原料建筑高阶加倍、渔场产盐、仓库分类；设计中心研发弹窗重排、可中途领取；装备说明与掉落图鉴补全",
+ "at": "2026-12-21 19:53 UTC"
 }
