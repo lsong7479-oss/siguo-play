@@ -1,11 +1,11 @@
 {
  "ch": "beta",
- "ver": "0.14.12.12",
- "code": 4270376,
- "size": 49298204,
- "sha256": "34b1994f5d500bcb86da3d6f8b3fb62ee134276032bf5ecfb300c1984e3341ec",
+ "ver": "0.14.12.12a",
+ "code": 4280377,
+ "size": 49302316,
+ "sha256": "4af987557f181f02b2974abb26dcf97d887f1c7ca4d220d2834b82112ae3ad67",
  "minLoader": 1,
- "sig": "uWaJ6tGGWWBgErGfrw5WGnDvwB7cgy2cVnZmyxOmW1CuugeCStvOwfDVWqZyMv0CimHDtqnSetvf5H+Mqo/teA==",
- "note": "悬赏任务第二版：任务板每小时刷新、合成波、派遣、新奖励；城墙法防、圣灼、分流调整",
- "at": "2026-12-20 20:58 UTC"
+ "sig": "HaZ3fJMD+6EIxAchuZNk64iiI0ZL5SBfRLEBz39+r5QD3GMNC9kLbggkEEalNzGyeIVP2ATyZTM4moyFPH8DEw==",
+ "note": "悬赏推荐战斗力和目标出现时机调整；机械工厂亡灵卡在车间修复；回合结束卡顿修复",
+ "at": "2026-12-21 00:41 UTC"
 }
