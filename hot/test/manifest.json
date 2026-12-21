@@ -1,11 +1,11 @@
 {
  "ch": "test",
- "ver": "0.14.13",
- "code": 431,
- "size": 50067103,
- "sha256": "93816824057426f8f73120840d17347c4677d5fb0ef9234d6f84acbc9776a2fe",
+ "ver": "0.14.13a",
+ "code": 433,
+ "size": 50066874,
+ "sha256": "f5ad92611d34e10530c120117a5786e4dbcea53495c4c6cd264fd4ddaffcd2a3",
  "minLoader": 1,
- "sig": "FPOsCtR/JYqQDk+eO2FgMoXBHC8+SjrW4mvfpOGSzDBFe1MmLSp1r00u67WlPzGmAPw2CXZ0iKcAjoNgqOGiBw==",
- "note": "数值重置全面上线；工坊、宴会、神像、贸易；西洋远航开放；界面文字规范",
- "at": "2026-12-21 10:37 UTC"
+ "sig": "KxmQ9uy2Q6ITrHtl6FxwwHee9dchwW8kF96knJO1mTqejMoo4GvG0NCdrHXckXuoADvaYz9C/schn1SS5itHKg==",
+ "note": "修复击落飞船时的报错、卡顿和亡灵打不死；枢机主教圣盾庇佑调整",
+ "at": "2026-12-21 14:15 UTC"
 }
