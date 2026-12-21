@@ -1,11 +1,11 @@
 {
  "ch": "beta",
- "ver": "0.14.12.12a",
- "code": 4290383,
- "size": 49998394,
- "sha256": "c8112a48c215979c5a3f128e82b18e640cae3a629c8faf2dada39d1981e5103a",
+ "ver": "0.14.13",
+ "code": 4310387,
+ "size": 50067140,
+ "sha256": "6c84dc8b5596e119395aa70b2215947536c0c817367c57898ce76c888b61a24d",
  "minLoader": 1,
- "sig": "nu+gKfifd5xlJ66DixQiRqgAbe1TKrL8oYk3WbBVGclrA9KLMK4sIOiT/7j79VFFwPPvaSBAmepZVe6qrT6o6Q==",
- "note": "护送马车生命随亡灵强度、可被治疗和替伤；英雄和士兵不再随波次增长生命；熔岩之地报错修复",
- "at": "2026-12-21 06:57 UTC"
+ "sig": "jZv0+5B5HvUuIDA+bmto9DB8VyXerenTUNVnurrkij5RtHQO6AJnVqX2wiqnbAoQSi1gIB8i/aU9stzQ/0jL9A==",
+ "note": "0.14.13：与官网测试版同步（数值重置、工坊、西洋远航、界面文字规范）",
+ "at": "2026-12-21 10:50 UTC"
 }
