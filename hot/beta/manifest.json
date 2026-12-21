@@ -1,11 +1,11 @@
 {
  "ch": "beta",
- "ver": "0.14.13d",
- "code": 4390398,
- "size": 50092410,
- "sha256": "18577348857b4ca3d650a726c3fdbc143327050cedd0c8877c96e90a10e25ff1",
+ "ver": "0.14.13e",
+ "code": 4410401,
+ "size": 50106770,
+ "sha256": "1fa5056d7ad55e835daf08b3ab0d0c8f124f28ff0c8ae17c17b8f8ef5f386601",
  "minLoader": 1,
- "sig": "IgJ0BAqeY15dhclC1P4r2VVUdByisUWstNWLh4tLoT6Efsa7dXeULW9/j6JiQ4vV8P5uq6bipvnUSerQnkOCmw==",
- "note": "修复部分战斗中亡灵卡住、波次无法结束的问题",
- "at": "2026-12-21 18:27 UTC"
+ "sig": "9ut1HjAKmEYQ3lVMgcCMNgV/+WoxtgmaPgNCxFLseC2EZGpP4bAcoviN4IHYk4hQbyafY1tzRuoteCcLraGo3Q==",
+ "note": "元素森林水之相改为直接切换地面，不再卡顿；物理抗性卡牌图标调整",
+ "at": "2026-12-21 19:23 UTC"
 }
