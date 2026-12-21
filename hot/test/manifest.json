@@ -1,11 +1,11 @@
 {
  "ch": "test",
- "ver": "0.14.13f",
- "code": 443,
- "size": 50115603,
- "sha256": "156e067df14c41c840a55f749e39555bfc9a616be969223f482c983527468433",
+ "ver": "0.14.13.1",
+ "code": 445,
+ "size": 50899879,
+ "sha256": "91626b7fa8846c660e74279b848bd2a6c2503dc4ef180f1257ec64064baba538",
  "minLoader": 1,
- "sig": "U8lhAYfJBZckwYUUCQ9tQs/KQCy9XAx1UyYr12Vz7VgyuoGX/P3BqG4rex6VcnlKBfJtXpKj2NAK4sDbBpeGxA==",
- "note": "工坊生产线改为页签、原料不足按比例生产、原料建筑高阶加倍、渔场产盐、仓库分类；设计中心研发弹窗重排、可中途领取；装备说明与掉落图鉴补全",
- "at": "2026-12-21 19:53 UTC"
+ "sig": "xmPPxlRL4bbwQ5+az8RizhsfC/neiPcXoQkWC5nSVEwxH/+scBBSBZMEM69x9nH7PgKJx+ikiu+IcC9EFb92Rw==",
+ "note": "开拓地简易模式改为每阶一座、各建筑功能调整；新增雷电、神圣、光明、血族四个卡包，卡包每局至多拿 3 张并调整部分卡牌；家族兵种改为职业转化；工坊香料、圣灵卡概率调整、卡波修复",
+ "at": "2026-12-21 23:15 UTC"
 }
