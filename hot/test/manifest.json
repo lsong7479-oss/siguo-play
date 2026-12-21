@@ -1,11 +1,11 @@
 {
  "ch": "test",
- "ver": "0.14.13d",
- "code": 439,
- "size": 50092373,
- "sha256": "4963f6ea59d2d14a7c3742b58ab894d46acafb1f0e08d100b4a74b8a8688d6b8",
+ "ver": "0.14.13e",
+ "code": 441,
+ "size": 50106733,
+ "sha256": "a2f6ce96cffc2852dcbc7fe184680c44febacfe02eeaad5fe518670b2894c76e",
  "minLoader": 1,
- "sig": "tpaZt9eoeW+sTC4uB5s7kJ0o+/drI6NhgsW8jk+2rKWOPyt3GVntHQuJNychHcAlVAP7AQnhtPD/2IwF0E++Tg==",
- "note": "修复部分战斗中亡灵卡住、波次无法结束的问题（含西洋远航托管）；弹道原理改为射程范围 +20%；专属科技界面进阶科技分行显示",
- "at": "2026-12-21 18:15 UTC"
+ "sig": "UPX7IOodrKggUAV2MO2hwn+EO0CQT99Y3OXOIdjoL23Mu3QO5yKFXH65ct9O+NhpJw3DPkt4Y1q727MPab2QOQ==",
+ "note": "元素森林水之相改为直接切换地面，不再卡顿；物理抗性卡牌图标调整",
+ "at": "2026-12-21 19:19 UTC"
 }
