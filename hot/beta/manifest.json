@@ -1,11 +1,11 @@
 {
  "ch": "beta",
- "ver": "0.14.13b",
- "code": 4350393,
- "size": 50083283,
- "sha256": "e4c313dce75c164d6e41948fb8ebc7e7a377b81e9c5f0ef917563454a3942c54",
+ "ver": "0.14.13d",
+ "code": 4390398,
+ "size": 50092410,
+ "sha256": "18577348857b4ca3d650a726c3fdbc143327050cedd0c8877c96e90a10e25ff1",
  "minLoader": 1,
- "sig": "jVp1G2WTqr3+PuD4LEn7JLOBPuNW8D7uyiJphHGHfInnk3wYqcRbdCFtAQY8QqQlDBymyZe83r3hauKvPKzwMw==",
- "note": "0.14.13b：与官网测试版同步",
- "at": "2026-12-21 15:25 UTC"
+ "sig": "IgJ0BAqeY15dhclC1P4r2VVUdByisUWstNWLh4tLoT6Efsa7dXeULW9/j6JiQ4vV8P5uq6bipvnUSerQnkOCmw==",
+ "note": "修复部分战斗中亡灵卡住、波次无法结束的问题",
+ "at": "2026-12-21 18:27 UTC"
 }
