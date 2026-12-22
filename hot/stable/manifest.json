@@ -1,11 +1,11 @@
 {
  "ch": "stable",
- "ver": "0.14.13.2",
- "code": 448,
- "size": 51961193,
- "sha256": "95b438eb0e3c80daba531cef2c5f56c78a92ab3d2e470854718976ed39f00b52",
+ "ver": "0.14.13.2a",
+ "code": 450,
+ "size": 52188990,
+ "sha256": "6569fa8ebc99465981cd606f489848f3afa47b26243ab5ac0f3614137ccf08f7",
  "minLoader": 1,
- "sig": "3pXk78zxC8IS1QSCrWnBPY9in+5L5XUk9Wl4gnpOcwO7hzAqy/a5OJMdCKVVvl5GScl2G6MIXHN3WJypbSpUiA==",
- "note": "十阶新地图「寒冰深渊」；新建筑永冻光塔、永冻壁垒、源械炮塔；幸存者模式重做(进化、超进化、合体、圣物)；800 魂晶补贴；修复剧情黑幽灵船卡波、分裂复活循环等问题",
- "at": "2026-12-22 06:38 UTC"
+ "sig": "m8C6LvfgvQziwh+HPKLSiPt8cLVrmVdZLWNUc416ZsoOxYopdQ3HYVq+RPc+QAWEJVvSEQLmqUgiK869gByXdQ==",
+ "note": "新英雄：源能博士·爱德华（改造兵营、装配装备）、源能炮手·卡修斯（三种源能武器），英雄之魄在源能研究所掉落；建筑生命重新调整；开拓地神像恢复产出加成，神庙提高本地神像的效果；工坊仓库显示每小时产出；第二卷剧情精修；修复家族训练所打不开、士兵消失后占用兵营名额、亡灵生命异常无法击败等问题",
+ "at": "2026-12-22 16:02 UTC"
 }
