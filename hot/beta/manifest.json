@@ -1,11 +1,11 @@
 {
  "ch": "beta",
- "ver": "0.14.13.1",
- "code": 4450408,
- "size": 50899915,
- "sha256": "07ed52390668052c34cc8833f95141a1887fbe4548ab32fe689ffbe45d5ca94b",
+ "ver": "0.14.13.1a",
+ "code": 4470411,
+ "size": 50901716,
+ "sha256": "a1b954b57b47052d8d1730c52d0cc62ade05e9ce23bc3e0c05100632a9c53680",
  "minLoader": 1,
- "sig": "w5OYQDFaDlSkTsjEil65UxDrmF5VE1d9gmQZAmXjhS6/45uGQPcOA73El07rDCr4+j4piqbaIjzDMoUueMg04A==",
- "note": "开拓地简易模式改为每阶一座、各建筑功能调整；新增雷电、神圣、光明、血族四个卡包，卡包每局至多拿 3 张并调整部分卡牌；家族兵种改为职业转化；工坊香料、圣灵卡概率调整、卡波修复（与官网测试版同步）",
- "at": "2026-12-21 23:27 UTC"
+ "sig": "6SqLUVnwnDupDnJagP+q4pW2eemnutTN39iJFA58YDosae/aoPLGAat69Q5piS/INRalIQgzb+XA1F3k1Zvp6w==",
+ "note": "修复德拉贡进阶扣除花费却没有进阶成功的问题，已受影响的存档进入营地后自动补上进阶并退还多扣的花费（与官网测试版同步）",
+ "at": "2026-12-22 05:01 UTC"
 }
