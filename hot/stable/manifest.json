@@ -1,11 +1,11 @@
 {
  "ch": "stable",
- "ver": "0.14.13.1a",
- "code": 446,
- "size": 50901679,
- "sha256": "471b23f7dd7aed4a41356aac6c3d4201f8e49b1d6d4871346049437bb49920fe",
+ "ver": "0.14.13.2",
+ "code": 448,
+ "size": 51961193,
+ "sha256": "95b438eb0e3c80daba531cef2c5f56c78a92ab3d2e470854718976ed39f00b52",
  "minLoader": 1,
- "sig": "D05VOSo8WoEOOBcz3pLZGLYtCkMuOx7vj9VlZ30JNgkTQpzbEg7kiasXZklO8c6i3j5BVBC+ZIvKxLiUvw+h5Q==",
- "note": "修复德拉贡进阶扣除花费却没有进阶成功的问题，已受影响的存档进入营地后自动补上进阶并退还多扣的花费",
- "at": "2026-12-22 04:46 UTC"
+ "sig": "3pXk78zxC8IS1QSCrWnBPY9in+5L5XUk9Wl4gnpOcwO7hzAqy/a5OJMdCKVVvl5GScl2G6MIXHN3WJypbSpUiA==",
+ "note": "十阶新地图「寒冰深渊」；新建筑永冻光塔、永冻壁垒、源械炮塔；幸存者模式重做(进化、超进化、合体、圣物)；800 魂晶补贴；修复剧情黑幽灵船卡波、分裂复活循环等问题",
+ "at": "2026-12-22 06:38 UTC"
 }
