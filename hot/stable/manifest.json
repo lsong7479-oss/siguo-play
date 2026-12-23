@@ -1,11 +1,11 @@
 {
  "ch": "stable",
- "ver": "0.14.13.2a",
- "code": 450,
- "size": 52188990,
- "sha256": "6569fa8ebc99465981cd606f489848f3afa47b26243ab5ac0f3614137ccf08f7",
+ "ver": "0.14.13.2b",
+ "code": 452,
+ "size": 52912946,
+ "sha256": "72524c48d49462428d58857a684c012e72a2693fd62d08c84b4dadadd56911bf",
  "minLoader": 1,
- "sig": "m8C6LvfgvQziwh+HPKLSiPt8cLVrmVdZLWNUc416ZsoOxYopdQ3HYVq+RPc+QAWEJVvSEQLmqUgiK869gByXdQ==",
- "note": "新英雄：源能博士·爱德华（改造兵营、装配装备）、源能炮手·卡修斯（三种源能武器），英雄之魄在源能研究所掉落；建筑生命重新调整；开拓地神像恢复产出加成，神庙提高本地神像的效果；工坊仓库显示每小时产出；第二卷剧情精修；修复家族训练所打不开、士兵消失后占用兵营名额、亡灵生命异常无法击败等问题",
- "at": "2026-12-22 16:02 UTC"
+ "sig": "1RAXbY69bA8a8jtr6am3iinEOWU6HdU0at6KzfLQ/fsCHWowC12rdUM1pncziFOrCmh18HCKUjaG2HWVNpd9jA==",
+ "note": "新英雄寒夜君主·易、冰霜骑士·启；第二卷九阶八篇剧情；战斗中可升级建筑；金币商店；修复大量问题",
+ "at": "2026-12-23 00:47 UTC"
 }
