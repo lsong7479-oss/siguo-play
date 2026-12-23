@@ -1,11 +1,12 @@
 {
  "ch": "stable",
- "ver": "0.14.13.2b",
- "code": 452,
- "size": 52912946,
- "sha256": "72524c48d49462428d58857a684c012e72a2693fd62d08c84b4dadadd56911bf",
+ "ver": "0.14.13.3",
+ "code": 454,
+ "size": 55497090,
+ "sha256": "7097d3cd9a4150b20facc5627c331cf5519527c7362e658e70d22cc070b3535b",
  "minLoader": 1,
- "sig": "1RAXbY69bA8a8jtr6am3iinEOWU6HdU0at6KzfLQ/fsCHWowC12rdUM1pncziFOrCmh18HCKUjaG2HWVNpd9jA==",
- "note": "新英雄寒夜君主·易、冰霜骑士·启；第二卷九阶八篇剧情；战斗中可升级建筑；金币商店；修复大量问题",
- "at": "2026-12-23 00:47 UTC"
+ "sig": "700ee14AAKG6Mazm0ol/WFXYJ4dzWhufFE6roPFk3J6ak1LvDI2R7GzrskCix7VJU0rH5j4kzpGXnIDhbtl2Gw==",
+ "note": "新地图丝绸古道、新兵营军械重营、突破模式、三个新家族；建筑养成减负，装备品质重排，首领新增 135 件装备",
+ "at": "2026-12-23 12:58 UTC",
+ "dl": 26986253
 }
