@@ -76,7 +76,7 @@ const out = { heroes: H.length };
 // 建筑：tools/export_sprites.py 导出的 media/towers/list.json
 const twf = path.join(SITE, 'media', 'towers', 'list.json');
 if (fs.existsSync(twf)) {
-  const T = JSON.parse(fs.readFileSync(twf, 'utf8'));
+  const T = JSON.parse(fs.readFileSync(twf, 'utf8')).filter(t => t.img);   // 没有新版美术的不放（篝火、融冰塔、弹射伞）
   const cats = [['tower', '塔楼'], ['magic', '魔法'], ['util', '功能'], ['trap', '陷阱'], ['wall', '城墙']];
   const tc = {}; for (const t of T) tc[t.cat] = (tc[t.cat] || 0) + 1;
   T.sort((a, b) => (b.advImg ? 1 : 0) - (a.advImg ? 1 : 0) || cats.findIndex(c => c[0] === a.cat) - cats.findIndex(c => c[0] === b.cat));

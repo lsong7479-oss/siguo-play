@@ -19,7 +19,7 @@ for(const c of CFG.cards){const qs=cardQs(c);if(!qs.length)continue;const q=qs[q
   L.push({id:c.id,name:cardName(c,q),q,qs,qn:qs.length>1?Q[qs[0]].name+'～'+Q[q].name:Q[q].name,color:Q[q].color,pk:c.pk&&P[c.pk]?P[c.pk].name:'',tags,eff:u1DescAll(c),help})}
 return L}"""
 SHOW = r"""(ids)=>{const L=ids.map(id=>{const c=CFG.cards.find(x=>x.id===id),qs=cardQs(c);return{c,q:qs[qs.length-1],mul:cardMul(c,qs[qs.length-1],null)}});
-openCardModal('dexshow',`<div class="cards"${cardsN(L)}>${L.map((o,i)=>cardHTML(o,i,null)).join('')}</div>`);sheet.classList.remove('pop');return L.length}"""
+openCardModal('dexshow',`<div class="cards"${cardsN(L)}>${L.map((o,i)=>cardHTML(o,i,null)).join('')}</div>`);sheet.classList.remove('pop');if(typeof zaFit==='function')zaFit();return L.length}"""
 
 async def main():
     from playwright.async_api import async_playwright
@@ -34,9 +34,11 @@ async def main():
         await pg.goto('file://' + pwlib.html(False), timeout=180000)
         await pg.wait_for_function(pwlib.READY, timeout=180000); await pg.wait_for_timeout(800); await pg.evaluate(pwlib.INIT)
         L = await pg.evaluate(SETUP)
+        await pg.evaluate("()=>{window.requestAnimationFrame=()=>0;for(const c of document.querySelectorAll('body>canvas,#cv,#game'))c.style.display='none'}")   # 12-24：背后的战斗不用画，截图快很多
         if LIM: L = L[:LIM]
         else:
-            for f in os.listdir(od): os.remove(os.path.join(od, f))
+            for f in os.listdir(od):
+                if os.path.isfile(os.path.join(od, f)): os.remove(os.path.join(od, f))
         for i in range(0, len(L), 3):
             ids = [x['id'] for x in L[i:i + 3]]
             await pg.evaluate(SHOW, ids)

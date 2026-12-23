@@ -6,6 +6,9 @@
 #   media/promo/modes.webp   常规、无尽、噩梦、炼狱四栏，底图是四张地图的局内画面
 #   media/promo/family.webp  一家人：新版精英小人（art/gemini/兵种/成品 的 el_ 男版、elf_ 女版、孩子、婴儿）
 #   media/promo/gacha.webp   五张英雄立绘扇形摆开（art/portraits/）
+#   media/promo/play.webp    娱乐模式：突破模式的局内画面（tools/promo_src/breakout.webp，游戏仓库 tools/stats/bka_shot.py 在正式版里截的）
+#   media/promo/device.webp  精英装置：15 种装置（art/gemini/精英装置/成品，名单读 CFG.y2.dv.list）
+#   media/promo/silk.webp    丝绸古道：主堡行军途中的局内画面（media/maps/<丝绸古道>.webp）
 # 用法：python3 tools/make_promo2.py [游戏仓库路径]
 import json, math, os, re, sys
 from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont
@@ -32,8 +35,8 @@ def label(d, xy, text, font, fill=(243, 198, 74), sh=(10, 6, 4)):
     x, y = xy; d.text((x + 2, y + 2), text, font=font, fill=sh); d.text((x, y), text, font=font, fill=fill)
 
 
-# —— 51 张地图：12 张拼一墙 ——
-MAPWALL = ['wild', 'tundra', 'desert', 'temple', 'cathedral', 'elemForest', 'lavaLand', 'despairIsle', 'ghostShip', 'vampCastle', 'snowShrine', 'dragonRuins']
+# —— 地图：12 张拼一墙 ——
+MAPWALL = ['wild', 'tundra', 'desert', 'temple', 'cathedral', 'elemForest', 'lavaLand', 'despairIsle', 'ghostShip', 'vampCastle', 'hbsAbyss', 'silkRoad']
 
 
 def maps():
@@ -178,9 +181,34 @@ def gacha():
     return vignette(im.convert('RGB'), 0.5)
 
 
+# —— 娱乐模式：突破模式局内画面 ——
+def play():
+    im = Image.open(os.path.join(SITE, 'tools', 'promo_src', 'breakout.webp')).convert('RGB').crop((345, 212, 1125, 651))   # 士兵、英雄、亡灵都在这一块，两者交界在正中（手机裁成正方形也看得到）
+    return vignette(im.resize((W, H), Image.LANCZOS), 0.3)
+
+
+# —— 精英装置：15 种摆三排 ——
+def device():
+    s = open(os.path.join(GAME, 'src', 'data', 'el_dev.js'), encoding='utf-8').read()
+    ks = re.findall(r"'(\w+)'", re.search(r'list:\[([^\]]+)\]', s).group(1)); D = os.path.join(GAME, 'art', 'gemini', '精英装置', '成品')
+    im = bg(glow=(200, 140, 70), seed=8).convert('RGBA'); d = ImageDraw.Draw(im); cols = 5; c = 172; g = 14; x0 = (W - cols * c - (cols - 1) * g) // 2; rows = (len(ks) + cols - 1) // cols; y0 = (H - rows * c - (rows - 1) * g) // 2
+    for i, k in enumerate(ks):
+        x = x0 + i % cols * (c + g); y = y0 + i // cols * (c + g)
+        d.rectangle((x, y, x + c, y + c), fill=(24, 17, 24, 235), outline=(7, 5, 10), width=3); d.rectangle((x + 3, y + 3, x + c - 3, y + c - 3), outline=(150, 110, 52), width=3)
+        a = Image.open(os.path.join(D, 'dvb_' + k + '.png')).convert('RGBA').resize((128, 128), Image.NEAREST); im.alpha_composite(a, (x + (c - 128) // 2, y + (c - 128) // 2))
+    return vignette(im.convert('RGB'), 0.35)
+
+
+# —— 丝绸古道 ——
+SILK = 'silkRoad'
+
+
+def silk(): return vignette(fit(mapshot(SILK, 1.35), W, H), 0.4)
+
+
 def main():
     os.makedirs(OUT, exist_ok=True)
-    for n, f in (('map', maps), ('settle', settle), ('story', story), ('modes', modes), ('family', family), ('gacha', gacha)):
+    for n, f in (('map', maps), ('settle', settle), ('story', story), ('modes', modes), ('family', family), ('gacha', gacha), ('play', play), ('device', device), ('silk', silk)):
         f().save(os.path.join(OUT, n + '.webp'), 'WEBP', quality=86, method=6)
     print('玩法图：', ', '.join(sorted(os.listdir(OUT))))
 

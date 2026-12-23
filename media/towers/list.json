@@ -390,6 +390,26 @@
 "advImg": null
 },
 {
+"id": "hsWall",
+"name": "永冻壁垒",
+"cat": "wall",
+"catN": "城墙",
+"nw": true,
+"img": "media/towers/hsWall.webp",
+"adv": null,
+"advImg": null
+},
+{
+"id": "hsGate",
+"name": "永冻城门",
+"cat": "wall",
+"catN": "城墙",
+"nw": true,
+"img": "media/towers/hsGate.webp",
+"adv": null,
+"advImg": null
+},
+{
 "id": "gwWall",
 "name": "长城城墙",
 "cat": "wall",
@@ -420,6 +440,16 @@
 "advImg": "media/towers/musketTower_adv.webp"
 },
 {
+"id": "campfire",
+"name": "篝火",
+"cat": "util",
+"catN": "功能",
+"nw": false,
+"img": null,
+"adv": null,
+"advImg": null
+},
+{
 "id": "bcHeater",
 "name": "供暖塔",
 "cat": "util",
@@ -446,6 +476,26 @@
 "catN": "功能",
 "nw": true,
 "img": "media/towers/yjPulse.webp",
+"adv": null,
+"advImg": null
+},
+{
+"id": "hbsThaw",
+"name": "融冰塔",
+"cat": "util",
+"catN": "功能",
+"nw": false,
+"img": null,
+"adv": null,
+"advImg": null
+},
+{
+"id": "hbsUmb",
+"name": "弹射伞",
+"cat": "util",
+"catN": "功能",
+"nw": false,
+"img": null,
 "adv": null,
 "advImg": null
 },
@@ -660,6 +710,16 @@
 "advImg": null
 },
 {
+"id": "yxTurret",
+"name": "源械炮塔",
+"cat": "tower",
+"catN": "塔楼",
+"nw": true,
+"img": "media/towers/yxTurret.webp",
+"adv": null,
+"advImg": null
+},
+{
 "id": "ynDevice",
 "name": "源能装置",
 "cat": "util",
@@ -706,6 +766,16 @@
 "catN": "魔法",
 "nw": true,
 "img": "media/towers/mgTower.webp",
+"adv": null,
+"advImg": null
+},
+{
+"id": "hsLight",
+"name": "永冻光塔",
+"cat": "magic",
+"catN": "魔法",
+"nw": true,
+"img": "media/towers/hsLight.webp",
 "adv": null,
 "advImg": null
 },
