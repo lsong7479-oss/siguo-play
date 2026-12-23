@@ -1,12 +1,12 @@
 {
  "ch": "stable",
- "ver": "0.14.13.3",
- "code": 454,
- "size": 55497090,
- "sha256": "7097d3cd9a4150b20facc5627c331cf5519527c7362e658e70d22cc070b3535b",
+ "ver": "0.14.13.3a",
+ "code": 456,
+ "size": 55590606,
+ "sha256": "5c05d127dae6b3e1b81d9942b00ccd4322ba0569cb1184d551a3f766d041736a",
  "minLoader": 1,
- "sig": "700ee14AAKG6Mazm0ol/WFXYJ4dzWhufFE6roPFk3J6ak1LvDI2R7GzrskCix7VJU0rH5j4kzpGXnIDhbtl2Gw==",
- "note": "新地图丝绸古道、新兵营军械重营、突破模式、三个新家族；建筑养成减负，装备品质重排，首领新增 135 件装备",
- "at": "2026-12-23 12:58 UTC",
- "dl": 26986253
+ "sig": "e+VZFeLkt3pqRF44Q027/DjPmURcpoa8UF0vAvB/DKKT2oNd98RFAQjGoxCs43BpzrwWknOhISU6PKEERpt+RQ==",
+ "note": "修复安卓更新后可能读到旧存档；寒冰深渊新增寒冰护盾，寒冰深渊、丝绸古道亡灵数量和生命提高；专属科技页重做；新增铁石风格界面",
+ "at": "2026-12-23 15:43 UTC",
+ "dl": 27073547
 }
