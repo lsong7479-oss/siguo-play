@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # 官网图廊：卡牌按游戏里选卡时的样子截图（三张一组放进选卡弹窗），写 media/cards/<id>.webp；
-# 效果文字（各品质的取值区间、名词说明）写 media/cards/list.json，点开卡牌时显示
+# 停用的旧卡（rsOff，同游戏里的卡牌图鉴）不列。效果文字（各品质的取值区间、名词说明）写 media/cards/list.json，点开卡牌时显示
 # 用法：python3 tools/export_cards.py [游戏仓库路径] [只导前 N 张]
 import asyncio, io, json, os, sys
 SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -13,10 +13,10 @@ from PIL import Image
 SETUP = r"""()=>{const H=[{id:'arthur',star:5,weapons:[{base:'longsword',enh:0,q:'common'}],offhand:null,armor:[],acc:[],spc:null}];
 newGame({mode:'regular',diff:'normal',map:'wild',seed:7,loadout:Object.keys(CFG.buildings).concat(Object.keys(CFG.camps)),btech:{},tech:techMods(true),heroes:H});beginRun();
 const L=[];const Q=CFG.cardQ,P=(CFG.cardPack&&CFG.cardPack.packs)||{};
-for(const c of CFG.cards){const qs=cardQs(c);if(!qs.length)continue;const q=qs[qs.length-1];
+for(const c of CFG.cards){const qs=cardQs(c);if(!qs.length||c.rsOff)continue;const q=qs[qs.length-1];
   const tags=[];if(c.unique)tags.push('唯一');if(c.map&&CFG.maps[c.map])tags.push(CFG.maps[c.map].name+'专属');if(c.sg)tags.push('死国专属');
   let help=[];try{help=cardHelp({c,q,mul:cardMul(c,q,null)})}catch(e){}
-  L.push({id:c.id,name:cardName(c,q),q,qs,qn:qs.length>1?Q[qs[0]].name+'～'+Q[q].name:Q[q].name,color:Q[q].color,pk:c.pk&&P[c.pk]?P[c.pk].name:'',tags,eff:u1DescAll(c),help})}
+  L.push({id:c.id,name:cardName(c,q),q,qs,qn:typeof u1QTag==='function'?u1QTag(c):qs.length>1?Q[qs[0]].name+'～'+Q[q].name:Q[q].name,color:Q[q].color,pk:c.pk&&P[c.pk]?P[c.pk].name:'',tags,eff:u1DescAll(c),help})}
 return L}"""
 SHOW = r"""(ids)=>{const L=ids.map(id=>{const c=CFG.cards.find(x=>x.id===id),qs=cardQs(c);return{c,q:qs[qs.length-1],mul:cardMul(c,qs[qs.length-1],null)}});
 openCardModal('dexshow',`<div class="cards"${cardsN(L)}>${L.map((o,i)=>cardHTML(o,i,null)).join('')}</div>`);sheet.classList.remove('pop');if(typeof zaFit==='function')zaFit();return L.length}"""

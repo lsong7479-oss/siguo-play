@@ -106,7 +106,7 @@ def route(T1, path):
         ('经济', icon('art/gemini/零碎图标/成品/rla_coin.png'), ['赏金猎人 点满 9 级', '赚钱能手 点满 5 级', '再点矿石开采、矿石采掘'], ['killBountyT', 'waveBountyT', 'mineT', 'mineIncT'], '经济拉完就点矿山科技'),
         ('英雄', portrait, ['英雄征召 点满 5 级', '英雄支援 1 级'], ['heroRespT', 'heroSupT'], '2 号位英雄开局上阵'),
         ('本命王牌', bimg('cannon'), ['本命王牌 1 级', '有多余科技点就点'], ['aceBmT'], '开局选一种王牌塔楼'),
-        ('兵营扩编', bimg('campG'), ['兵营扩编 一阶满级 5 级', '兵营上限 10 → 20 座'], ['campT'], '神机营、步兵营 16/4 或 12/8'),
+        ('兵营扩编', bimg('campG'), ['兵营扩编 一阶满级 5 级', '兵营上限 10 → 20 座'], ['campT'], '远程兵、盾兵 16/4 或 12/8'),
         ('伤害科技', icon('art/gemini/零碎图标/成品/ei_st_dmg.png'), ['建筑：重装弹药、火药改良、', '投石改良、投石强化', '训练：武器改装'], ['bdmgT', 'gunT', 'stoneT', 'stonePowT', 'rgDmgT'], '以物理路线为例'),
     ]
     cw, chh, gap = 290, 400, 34
@@ -139,4 +139,4 @@ if __name__ == '__main__':
     tree(T3, '通用', '通用科技', os.path.join(OUT, 'tech-general.webp'))
     tree(T3, '英雄', '英雄科技', os.path.join(OUT, 'tech-hero.webp'), cols=3)
     tree(T3, '建筑', '建筑科技', os.path.join(OUT, 'tech-building.webp'), sub='物理路线点火药、投石两组，法术路线点魔法一组；弓弩一组主力打法不用')
-    tree(T3, '训练', '训练科技', os.path.join(OUT, 'tech-training.webp'), sub='神机营火炮手吃「物理远程」，步兵营大盾卫吃「通用训练」里的生命、防御、格挡')
+    tree(T3, '训练', '训练科技', os.path.join(OUT, 'tech-training.webp'), sub='弓手、弩手、火炮手吃「物理远程」，盾卫、大盾卫吃「通用训练」里的生命、防御、格挡')

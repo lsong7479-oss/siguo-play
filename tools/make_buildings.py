@@ -26,13 +26,13 @@ def cfg():
     try: return ET.game_cfg()
     finally: ET.LOADER = old
 
-CORE = {'cannon', 'catapult', 'watchtower', 'campG', 'campI', 'goldMine', 'wall', 'holyWall', 'fireTower', 'windTower'}
+CORE = {'cannon', 'catapult', 'watchtower', 'campG', 'campI', 'camp1', 'camp2', 'goldMine', 'wall', 'holyWall', 'fireTower', 'windTower'}
 NOTE = {
     'arrowTower': '开局自带；弹匣 10 发，造价低，前期补火力',
     'ballista': '弩箭贯穿 3 个目标，物理穿透 6',
     'catapult': '抛射越过建筑，1.4 格范围；最小射程 3 格，越远越难打准',
     'cannon': '1.4 格范围伤害，物理穿透 10；物理路线主力',
-    'musketTower': '每秒一发，子弹贯穿，物理穿透 4',
+    'musketTower': '每秒一发，每升 2 级多贯穿 1 个，物理穿透 4',
     'flameTower': '向 3.2 格扇形持续喷火并点燃；防御 6',
     'toxTower': '毒属性法术伤害，中毒每秒受这一发 20%',
     'aaGun': '命中后 1.5 格爆炸；打飞行单位 ×150% 并能迫降',
@@ -55,12 +55,12 @@ NOTE = {
     'bearTrap': '开局自带；夹住第一个经过的敌人，定身 2 秒',
     'spikes': '持续生效，每 0.5 秒伤害并减速 20%',
     'mine': '1.5 格范围爆炸，20 秒后恢复',
-    'fireMine': '爆炸后留下 1.6 格火坑，每秒 12 火焰伤害',
-    'camp1': '开局自带：战士、弓手',
-    'camp2': '盾卫、弩手、刺客',
-    'campG': '火枪手、盾弩手、火炮手、神射手',
-    'campI': '忍者、长枪手、狂战士、大盾卫',
-    'campC': '轻骑兵、重骑兵、弓骑兵、火枪骑兵',
+    'fireMine': '爆炸后留下 1.6 格火坑，每秒造成爆炸伤害的 25%',
+    'camp1': '开局自带：战士、弓手；前期主力',
+    'camp2': '盾卫、弩手、刺客；前期主力',
+    'campG': '火枪手、盾弩手、火炮手、神射手；通关荒漠后研发',
+    'campI': '忍者、长枪手、狂战士、大盾卫；通关丛林后研发',
+    'campC': '轻骑兵、重骑兵、弓骑兵、火枪骑兵；通关冰原后研发',
     'campW': '火、冰、风、土四系法师',
     'church': '圣骑士、牧师、僧侣；通关圣堂墓园后研发',
     'campM': '维修工、铁傀儡、加农炮、投石车；通关机械工厂后研发',
@@ -156,23 +156,24 @@ if __name__ == '__main__':
           '兵营', os.path.join(OUT, 'build-camps.webp'), foot='金框为主力打法里的核心兵营；驻军上限随兵营等级 2～6 名；图像取自游戏素材')
 
 ROUTES = [   # 主力建筑的进化路线：(建筑, [(一阶, 说明), (二阶, 说明), (三阶, 说明) 或 None])
-    ('campG', [('抛射轰炸', '火炮手伤害 +30%，越过建筑'), ('喷射火药', '射程 +1 格，伤害 +30%'), ('压缩火药', '伤害 +50%，爆炸更大')]),
+    ('camp2', [('屯驻', '驻军上限 +1'), None, None]),
+    ('campG', [('抛射轰炸', '火炮手伤害 +30%，越过建筑'), ('喷射火药', '射程 +1 格，伤害 +30%'), ('火药增压', '伤害 +50%，爆炸更大')]),
     ('campI', [('方阵训练', '身边士兵越多减伤越高'), ('拦截禁令', '大盾卫圆阵挡远程'), ('重盾屏障', '替队友承伤，格挡得盾')]),
-    ('cannon', [('燃烧弹', '落点留下火坑'), ('高燃汽油', '火坑 3 格，烧 5 秒'), ('火焰蔓延', '火坑向前蔓延 3 次')]),
-    ('catapult', [('巨石', '范围 +20%，命中眩晕'), ('滚动投石', '落地再滚 4 格，眩晕'), ('大力滚石', '滚到射程尽头，射程 -30%')]),
+    ('cannon', [('燃烧弹', '落点留下火坑'), ('高燃汽油', '火坑 2.2 格，烧 5 秒'), ('火焰蔓延', '火坑向前蔓延 3 次')]),
+    ('catapult', [('巨石', '范围 +45%（面积），眩晕'), ('滚动投石', '落地再滚 4 格，眩晕'), ('大力滚石', '滚到射程尽头，射程 -30%')]),
     ('watchtower', [('烽火台', '光环内塔伤害 +10%'), ('照明 / 弱点洞悉', '有隐身图选照明'), None]),
     ('goldMine', [('盾构机械', '每波 +10 铜币'), ('钢铁盾构', '每波再 +10 铜币'), None]),
     ('holyWall', [('紧急加厚', '生命 +20%'), ('神圣庇佑', '受伤后照样回血'), ('免疫屏障', '每 5 秒 3 秒 90% 免伤')]),
-    ('fireTower', [('燃烧', '火坑更大更久'), ('火海', '3.5 格火坑，每秒 30%'), None]),
-    ('windTower', [('漩涡', '把亡灵吸向中心'), ('龙卷', '吸得更猛，受伤 +15%'), None]),
+    ('fireTower', [('燃烧', '火坑更大更久'), ('火海', '3 格火坑，每秒 25%'), ('引燃', '引爆灼烧，点燃周围')]),
+    ('windTower', [('漩涡', '把亡灵吸向中心'), ('龙卷', '吸得更猛，受伤 +10%'), ('抛落', '摔下造成伤害并晕眩')]),
 ]
 
 def routes(A, C, path):
     L, T, rh, cw = 250, 110, 112, 330
     W = L + 3 * cw + 30; H = T + len(ROUTES) * rh + 60
     im = Image.new('RGB', (W, H), BG); d = ImageDraw.Draw(im)
-    d.text((18, 16), '主力建筑进化路线', font=f(30), fill=GOLD)
-    for i, h in enumerate(('一阶进化', '二阶进化', '三阶进化（局内 Lv8 生效）')):
+    d.text((18, 16), '主力建筑进阶路线', font=f(30), fill=GOLD)
+    for i, h in enumerate(('一段进阶', '二段进阶', '三段进阶（局内 Lv5 强化 3 次后生效）')):
         d.text((L + i * cw + cw // 2, T - 34), h, font=f(20), fill=MUT, anchor='ma')
     for r, (k, ev) in enumerate(ROUTES):
         y = T + r * rh
@@ -187,13 +188,13 @@ def routes(A, C, path):
         for i, e in enumerate(ev):
             x = L + i * cw + 8
             if e is None:
-                d.text((x + cw // 2 - 8, y + rh // 2), '无三阶进化', font=f(18), fill=(110, 104, 94), anchor='mm'); continue
+                d.text((x + cw // 2 - 8, y + rh // 2), '无%s段进阶' % '一二三'[i], font=f(18), fill=(110, 104, 94), anchor='mm'); continue
             d.rounded_rectangle([x, y + 14, x + cw - 24, y + rh - 14], 8, fill=(48, 42, 52), outline=(96, 82, 60))
             d.text((x + 14, y + 26), e[0], font=f(22), fill=TXT)
             d.text((x + 14, y + 58), e[1], font=f(17), fill=MUT)
             if i < 2 and ev[i + 1] is not None:
                 cx, cy = x + cw - 13, y + rh // 2; d.polygon([(cx - 5, cy - 9), (cx + 6, cy), (cx - 5, cy + 9)], fill=GOLD)
-    d.text((W - 20, H - 40), '瞭望塔二阶为建议路线，其余按作者打法，可按地图调整。三阶需要这座建筑局内升到 Lv5 并强化 3 次', font=f(16), fill=MUT, anchor='ra')
+    d.text((W - 20, H - 40), '瞭望塔二段、火球塔三段、旋风塔三段为建议路线，其余按作者打法，可按地图调整', font=f(16), fill=MUT, anchor='ra')
     im.save(path, 'WEBP', quality=90); print(path, im.size)
 
 if __name__ == '__main__':

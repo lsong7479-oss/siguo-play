@@ -107,11 +107,11 @@ def ring(G, x0, y0, x1, y1, w, gate, gates):
     for x, y in gates: G[y][x] = gate
 
 
-def early(wall='wall', gate='gate'):   # 图一 前期阵：一圈城墙，主堡居中，神机营 8 座、步兵营 2 座贴着主堡
+def early(wall='wall', gate='gate'):   # 图一 前期阵：一圈城墙，主堡居中，10 座兵营贴着主堡（12-24 用户：前期没有步兵营、神机营，用征召和民兵代替）
     N = 10; G = [[None] * N for _ in range(N)]
     ring(G, 0, 0, N - 1, N - 1, wall, gate, [(4, 0), (5, 0), (4, 9), (5, 9), (0, 4), (0, 5), (9, 4), (9, 5)])
-    for x, y in [(3, 2), (3, 3), (3, 4), (3, 5), (6, 2), (6, 3), (6, 4), (6, 5)]: G[y][x] = 'campG'
-    for x, y in [(3, 6), (6, 6)]: G[y][x] = 'campI'
+    for x, y in [(3, 2), (3, 3), (3, 4), (3, 5), (6, 2), (6, 3), (6, 4), (6, 5)]: G[y][x] = 'camp1' if y >= 4 else 'camp2'
+    for x, y in [(3, 6), (6, 6)]: G[y][x] = 'camp2'
     return G, (4, 4), (lambda tx, ty: 1 <= tx <= 8 and 1 <= ty <= 8)
 
 
@@ -141,7 +141,7 @@ def final(wall='holyWall', gate='holyGate', rings=2):   # 图二 成型阵（作
 
 def main():
     A = Art(); os.makedirs(OUT, exist_ok=True)
-    G, k, d = early(); im = render(A, G, k, d, wall_lv=1, legend=[('keep', '主堡'), ('campG', '神机营（火炮手）'), ('campI', '步兵营（大盾卫）'), ('wall', '城墙'), ('gate', '城门')])
+    G, k, d = early(); im = render(A, G, k, d, wall_lv=1, legend=[('keep', '主堡'), ('camp2', '征召训练营'), ('camp1', '民兵训练营'), ('wall', '城墙'), ('gate', '城门')])
     im.convert('RGB').save(os.path.join(OUT, 'formation-early.webp'), 'WEBP', quality=88); print('early', im.size)
     G, k, d = final(); im = render(A, G, k, d, wall_lv=3, legend=[('keep', '主堡'), ('goldMine', '矿山'), ('campG', '神机营'), ('campI', '步兵营'), ('catapult', '投石塔'), ('cannon', '火炮塔'), ('watchtower', '瞭望塔'), ('holyWall', '神圣墙'), ('holyGate', '神圣城门')])
     im.convert('RGB').save(os.path.join(OUT, 'formation-final.webp'), 'WEBP', quality=88); print('final', im.size)

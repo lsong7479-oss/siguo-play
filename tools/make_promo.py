@@ -74,7 +74,7 @@ def heroes():
 
 
 # —— 三张卡牌扇形（画成官网图廊同款的竖版卡：小卡牌图 + 品质、种类、卡名、说明）——
-CARDS = ['gunpowder', 'heroCall', 'beidou']
+CARDS = ['dt_impact', 'heroCall', 'beidou']
 BODY = '/usr/share/fonts/truetype/wqy/wqy-zenhei.ttc'
 
 
