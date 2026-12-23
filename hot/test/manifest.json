@@ -1,50 +1,50 @@
 {
  "ch": "test",
- "ver": "0.14.13.3a",
- "code": 457,
- "size": 55590606,
- "sha256": "bf11b692fa2f10465cc2658417c82c6ce20fe8b518ffe65a7373bbb918968d67",
+ "ver": "0.14.13.3b",
+ "code": 459,
+ "size": 60256299,
+ "sha256": "f2c2be45b08368217355ed50207b41b68d0f286cc6e8c1696d79745f3bfb4d4d",
  "minLoader": 1,
- "sig": "lHizE/CcQIX+XPuGvT8shg8AVc1NMgvx4SgJh1lwWDlmfYEsa8W73WteFSrAb4hYRPRlYLKlhpPBbWA8A+czBA==",
- "note": "修复安卓更新后可能读到旧存档；寒冰深渊新增寒冰护盾，寒冰深渊、丝绸古道亡灵数量和生命提高；专属科技页重做；新增铁石风格界面",
- "at": "2026-12-23 16:13 UTC",
- "dl": 27073555,
+ "sig": "eU5IQmxds6GKaxJP/tcn1ge4KGG7/0IA6R8MQXaDPnu3sWnNew4NWCpp8rIDRgJl7hDzIm6e/BuRh0PDn1pQsw==",
+ "note": "塔楼、兵营、陷阱和附带伤害重新调整，19 座塔的进阶下调并返还差价，卡牌和科技图标全部更新，修复几张地图打不完一波的问题",
+ "at": "2026-12-23 22:20 UTC",
+ "dl": 30447479,
  "patches": [
   {
+   "from": 457,
+   "file": "p457-459.txt",
+   "size": 4621064,
+   "dl": 3426160
+  },
+  {
    "from": 455,
-   "file": "p455-457.txt",
-   "size": 298128,
-   "dl": 171040
+   "file": "p455-459.txt",
+   "size": 4877516,
+   "dl": 3571959
   },
   {
    "from": 453,
-   "file": "p453-457.txt",
-   "size": 4152416,
-   "dl": 2626002
+   "file": "p453-459.txt",
+   "size": 8726456,
+   "dl": 6022369
   },
   {
    "from": 451,
-   "file": "p451-457.txt",
-   "size": 5116019,
-   "dl": 3113028
+   "file": "p451-459.txt",
+   "size": 9687492,
+   "dl": 6506551
   },
   {
    "from": 449,
-   "file": "p449-457.txt",
-   "size": 5475251,
-   "dl": 3287646
+   "file": "p449-459.txt",
+   "size": 10047774,
+   "dl": 6681950
   },
   {
    "from": 447,
-   "file": "p447-457.txt",
-   "size": 6527160,
-   "dl": 3881288
-  },
-  {
-   "from": 445,
-   "file": "p445-457.txt",
-   "size": 6528334,
-   "dl": 3881877
+   "file": "p447-459.txt",
+   "size": 11102067,
+   "dl": 7274770
   }
  ]
 }
