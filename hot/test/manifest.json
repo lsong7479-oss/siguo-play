@@ -1,50 +1,50 @@
 {
  "ch": "test",
- "ver": "0.14.13.3",
- "code": 455,
- "size": 55497090,
- "sha256": "eeb24f4f99431ad398d197e12e2bc01b8071fb4773ab046e3616d32cd59cebe4",
+ "ver": "0.14.13.3a",
+ "code": 457,
+ "size": 55590606,
+ "sha256": "bf11b692fa2f10465cc2658417c82c6ce20fe8b518ffe65a7373bbb918968d67",
  "minLoader": 1,
- "sig": "JPok4gN3WXt32qxz2P2g3gnt6AaD42EpEQslKNEm3sZo/8GdDgN2nyAhjLzXBUH08LF0BWlzoan5PW1ySJQNSg==",
- "note": "新地图丝绸古道、新兵营军械重营、突破模式、三个新家族；建筑养成减负，装备品质重排，首领新增 135 件装备",
- "at": "2026-12-23 13:23 UTC",
- "dl": 26986256,
+ "sig": "lHizE/CcQIX+XPuGvT8shg8AVc1NMgvx4SgJh1lwWDlmfYEsa8W73WteFSrAb4hYRPRlYLKlhpPBbWA8A+czBA==",
+ "note": "修复安卓更新后可能读到旧存档；寒冰深渊新增寒冰护盾，寒冰深渊、丝绸古道亡灵数量和生命提高；专属科技页重做；新增铁石风格界面",
+ "at": "2026-12-23 16:13 UTC",
+ "dl": 27073555,
  "patches": [
   {
+   "from": 455,
+   "file": "p455-457.txt",
+   "size": 298128,
+   "dl": 171040
+  },
+  {
    "from": 453,
-   "file": "p453-455.txt",
-   "size": 3986947,
-   "dl": 2518761
+   "file": "p453-457.txt",
+   "size": 4152416,
+   "dl": 2626002
   },
   {
    "from": 451,
-   "file": "p451-455.txt",
-   "size": 4949965,
-   "dl": 3003657
+   "file": "p451-457.txt",
+   "size": 5116019,
+   "dl": 3113028
   },
   {
    "from": 449,
-   "file": "p449-455.txt",
-   "size": 5310417,
-   "dl": 3181599
+   "file": "p449-457.txt",
+   "size": 5475251,
+   "dl": 3287646
   },
   {
    "from": 447,
-   "file": "p447-455.txt",
-   "size": 6364179,
-   "dl": 3775013
+   "file": "p447-457.txt",
+   "size": 6527160,
+   "dl": 3881288
   },
   {
    "from": 445,
-   "file": "p445-455.txt",
-   "size": 6365442,
-   "dl": 3775701
-  },
-  {
-   "from": 443,
-   "file": "p443-455.txt",
-   "size": 7195622,
-   "dl": 4293878
+   "file": "p445-457.txt",
+   "size": 6528334,
+   "dl": 3881877
   }
  ]
 }
