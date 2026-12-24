@@ -1,50 +1,50 @@
 {
  "ch": "test",
- "ver": "0.14.13.3f",
- "code": 465,
- "size": 60851621,
- "sha256": "f48f1ce010639b3db5a656ce171addc5f3b9f49e52f590e6713205b171334553",
+ "ver": "0.14.13.3g",
+ "code": 466,
+ "size": 60859264,
+ "sha256": "2604aed8db0fb80274babbad247c0baed4b15ea67437edde00198285744eea09",
  "minLoader": 1,
- "sig": "hV6HcFe4ikTN0brQOE2zUliTr7pTGi+z5xT+QJ4z8499VqaaOBooem0YxpoG1oHc1HSt2eUnzu2aW+Tq17MwkQ==",
- "note": "修复封明指挥、家族页签图标；穿透卡改为按百分比提高穿透；元素森林水之相切换不再卡顿，火不再烧到水面；奖池概率、翻页改为弹窗；进度条统一样式。",
- "at": "2026-12-24 08:26 UTC",
- "dl": 30832111,
+ "sig": "mad8akzxsnsEJc5fyivBQDlk6nXrhEDc/shU9hM9e+cBYqSCo363LULxgxa5YtwpMRe7VccjBUYu3nDW/6fhsA==",
+ "note": "新增异国委托，三星及以上和紫星悬赏产出异国特产，护送马车清场后两倍速，减轻开始下一波的卡顿，经营模式改从设置进入",
+ "at": "2026-12-24 15:19 UTC",
+ "dl": 30834488,
  "patches": [
   {
+   "from": 465,
+   "file": "p465-466.txt",
+   "size": 10355,
+   "dl": 5216
+  },
+  {
    "from": 464,
-   "file": "p464-465.txt",
-   "size": 51507,
-   "dl": 28619
+   "file": "p464-466.txt",
+   "size": 59879,
+   "dl": 32452
   },
   {
    "from": 462,
-   "file": "p462-465.txt",
-   "size": 245027,
-   "dl": 136056
+   "file": "p462-466.txt",
+   "size": 253508,
+   "dl": 139264
   },
   {
    "from": 461,
-   "file": "p461-465.txt",
-   "size": 1361141,
-   "dl": 753324
+   "file": "p461-466.txt",
+   "size": 1369843,
+   "dl": 757254
   },
   {
    "from": 459,
-   "file": "p459-465.txt",
-   "size": 1417932,
-   "dl": 778829
+   "file": "p459-466.txt",
+   "size": 1426424,
+   "dl": 783383
   },
   {
    "from": 457,
-   "file": "p457-465.txt",
-   "size": 5989531,
-   "dl": 4177208
-  },
-  {
-   "from": 455,
-   "file": "p455-465.txt",
-   "size": 6182706,
-   "dl": 4275825
+   "file": "p457-466.txt",
+   "size": 5997764,
+   "dl": 4181014
   }
  ]
 }
