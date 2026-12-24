@@ -1,50 +1,50 @@
 {
  "ch": "test",
- "ver": "0.14.13.3i",
- "code": 468,
- "size": 60868480,
- "sha256": "eb15cac3e27df2ff1a7ef17eb5edf028acc32037b9ec6d296b63d1ba22fbc99e",
+ "ver": "0.14.13.3j",
+ "code": 470,
+ "size": 60908167,
+ "sha256": "45e4231c9256e610053fdb313e508d75d21cdadf31d36858b37642d97d99b7a1",
  "minLoader": 1,
- "sig": "8oVyluQeM4UrpXqEYrK5C7xc7QzzLXQxu8bAj01OX3fy2HC4Zb6VO1xnC0pISUIFu6k/mQqWL3/aK3YqOdhifw==",
- "note": "塔楼、城墙数值重新校准，四至八阶塔楼的三段进阶解锁后即可全部研发，维修量改为按维修者的攻击计算",
- "at": "2026-12-24 16:36 UTC",
- "dl": 30837108,
+ "sig": "A2rdQdKBHQVlchlc/o3J2ePCKUebE8lMkLuJTuX/B0RzKr6EJat8NTdwp23tin5w5vWy116JJsMrJ1x9P1c8Gg==",
+ "note": "修复部分手机进入游戏时闪退，选卡界面和开拓地面板更新",
+ "at": "2026-12-24 23:42 UTC",
+ "dl": 30855072,
  "patches": [
   {
+   "from": 468,
+   "file": "p468-470.txt",
+   "size": 41479,
+   "dl": 22911
+  },
+  {
    "from": 467,
-   "file": "p467-468.txt",
-   "size": 39857,
-   "dl": 22491
+   "file": "p467-470.txt",
+   "size": 79701,
+   "dl": 44344
   },
   {
    "from": 466,
-   "file": "p466-468.txt",
-   "size": 44823,
-   "dl": 24388
+   "file": "p466-470.txt",
+   "size": 85112,
+   "dl": 46048
   },
   {
    "from": 465,
-   "file": "p465-468.txt",
-   "size": 53027,
-   "dl": 28316
+   "file": "p465-470.txt",
+   "size": 93235,
+   "dl": 49689
   },
   {
    "from": 464,
-   "file": "p464-468.txt",
-   "size": 75682,
-   "dl": 39070
+   "file": "p464-470.txt",
+   "size": 115811,
+   "dl": 60360
   },
   {
    "from": 462,
-   "file": "p462-468.txt",
-   "size": 269226,
-   "dl": 145880
-  },
-  {
-   "from": 461,
-   "file": "p461-468.txt",
-   "size": 1385840,
-   "dl": 763935
+   "file": "p462-470.txt",
+   "size": 309277,
+   "dl": 167039
   }
  ]
 }
