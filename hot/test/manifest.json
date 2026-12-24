@@ -1,50 +1,50 @@
 {
  "ch": "test",
- "ver": "0.14.13.3c",
- "code": 461,
- "size": 60303964,
- "sha256": "7811a56427e524023e01058c87ae85265a89a3f9fc9356e10c5aaa3ff019d1c1",
+ "ver": "0.14.13.3d",
+ "code": 462,
+ "size": 60685114,
+ "sha256": "2071fcfd0ab8de059deeaa0e7431afc2e5124c11429cebedc16426393b9006d1",
  "minLoader": 1,
- "sig": "YIIl6Mf/HeOOS3zN8uVHL1uvdj+opTdL674rYsvs91J/2RPEwukA8jVvfgC42dKgpHhpk0S0F+2AHeerVA3KKw==",
- "note": "穿透重新设计，宴会可以带多位精英，资源袋加量，精英花费降低，火箭炮台等三座塔下调，附带伤害的类型加成修正",
- "at": "2026-12-24 00:50 UTC",
- "dl": 30465918,
+ "sig": "0AzY3BU8UiYIQsRHdAjvF6XyYG8g3P4ycFr00B79YqNiCTqVoKGEEuzD/brWPRTfFYvPGoyambFWKD1QYW1OQA==",
+ "note": "食物配给重做：选档位、勾食物后每年自动搭配，食物种类和高档食物影响孩子学特性；默认使用新版界面，科技页改版；说明文字统一改写；地图不再掉落通用设计图纸；若干平衡和修复",
+ "at": "2026-12-24 04:02 UTC",
+ "dl": 30742738,
  "patches": [
   {
+   "from": 461,
+   "file": "p461-462.txt",
+   "size": 1118150,
+   "dl": 617573
+  },
+  {
    "from": 459,
-   "file": "p459-461.txt",
-   "size": 133636,
-   "dl": 61925
+   "file": "p459-462.txt",
+   "size": 1245316,
+   "dl": 680903
   },
   {
    "from": 457,
-   "file": "p457-461.txt",
-   "size": 4710179,
-   "dl": 3463169
+   "file": "p457-462.txt",
+   "size": 5817868,
+   "dl": 4079604
   },
   {
    "from": 455,
-   "file": "p455-461.txt",
-   "size": 4940490,
-   "dl": 3599542
+   "file": "p455-462.txt",
+   "size": 5986869,
+   "dl": 4170099
   },
   {
    "from": 453,
-   "file": "p453-461.txt",
-   "size": 8798436,
-   "dl": 6051563
+   "file": "p453-462.txt",
+   "size": 9828626,
+   "dl": 6606964
   },
   {
    "from": 451,
-   "file": "p451-461.txt",
-   "size": 9758680,
-   "dl": 6534517
-  },
-  {
-   "from": 449,
-   "file": "p449-461.txt",
-   "size": 10119081,
-   "dl": 6709916
+   "file": "p451-462.txt",
+   "size": 10774662,
+   "dl": 7082785
   }
  ]
 }
