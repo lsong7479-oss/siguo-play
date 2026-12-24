@@ -1,50 +1,50 @@
 {
  "ch": "test",
- "ver": "0.14.13.3e",
- "code": 464,
- "size": 60844009,
- "sha256": "749108a83644ce0a0ef243ec4d7a8912c99581835ec51ca26114654f11dc9a78",
+ "ver": "0.14.13.3f",
+ "code": 465,
+ "size": 60851621,
+ "sha256": "f48f1ce010639b3db5a656ce171addc5f3b9f49e52f590e6713205b171334553",
  "minLoader": 1,
- "sig": "AW+nIjZuFiVv5mc/j23LxP/yUaq8hFWKl/gOT3pnv3TtBiPmMxk/gNL2mO1qhlEn0VvcaOKqJln4FZImEwn3iw==",
- "note": "新英雄暴者总督·塞塔姆、王庭之锤·拔野、西域都护·封明；商店与首领装备对齐，五张穿透卡改写，建筑进阶图纸需求调整，若干平衡与修复。",
- "at": "2026-12-24 06:43 UTC",
- "dl": 30829789,
+ "sig": "hV6HcFe4ikTN0brQOE2zUliTr7pTGi+z5xT+QJ4z8499VqaaOBooem0YxpoG1oHc1HSt2eUnzu2aW+Tq17MwkQ==",
+ "note": "修复封明指挥、家族页签图标；穿透卡改为按百分比提高穿透；元素森林水之相切换不再卡顿，火不再烧到水面；奖池概率、翻页改为弹窗；进度条统一样式。",
+ "at": "2026-12-24 08:26 UTC",
+ "dl": 30832111,
  "patches": [
   {
+   "from": 464,
+   "file": "p464-465.txt",
+   "size": 51507,
+   "dl": 28619
+  },
+  {
    "from": 462,
-   "file": "p462-464.txt",
-   "size": 229830,
-   "dl": 129661
+   "file": "p462-465.txt",
+   "size": 245027,
+   "dl": 136056
   },
   {
    "from": 461,
-   "file": "p461-464.txt",
-   "size": 1346478,
-   "dl": 745838
+   "file": "p461-465.txt",
+   "size": 1361141,
+   "dl": 753324
   },
   {
    "from": 459,
-   "file": "p459-464.txt",
-   "size": 1404154,
-   "dl": 772095
+   "file": "p459-465.txt",
+   "size": 1417932,
+   "dl": 778829
   },
   {
    "from": 457,
-   "file": "p457-464.txt",
-   "size": 5975124,
-   "dl": 4169983
+   "file": "p457-465.txt",
+   "size": 5989531,
+   "dl": 4177208
   },
   {
    "from": 455,
-   "file": "p455-464.txt",
-   "size": 6169495,
-   "dl": 4271215
-  },
-  {
-   "from": 453,
-   "file": "p453-464.txt",
-   "size": 9995082,
-   "dl": 6700482
+   "file": "p455-465.txt",
+   "size": 6182706,
+   "dl": 4275825
   }
  ]
 }
