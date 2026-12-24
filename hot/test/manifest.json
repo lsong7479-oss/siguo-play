@@ -1,50 +1,50 @@
 {
  "ch": "test",
- "ver": "0.14.13.3h",
- "code": 467,
- "size": 60863635,
- "sha256": "efe2fa7b2c2f5997469bcaf3b6bbccb2990ab9f2e9ede332eb3b56b0bb62400f",
+ "ver": "0.14.13.3i",
+ "code": 468,
+ "size": 60868480,
+ "sha256": "eb15cac3e27df2ff1a7ef17eb5edf028acc32037b9ec6d296b63d1ba22fbc99e",
  "minLoader": 1,
- "sig": "1zXaEoJn3kgwHw0IU7MkNLEMpN+RjH0EQFMQvClfOnQpEwZEMGnLvMFNHaPdNLOAWHqM0b4+VORiTxcQCNZTcg==",
- "note": "悬赏中场上亡灵接近清空则本波出怪加速，每波仍有最短时长，奖励不变",
- "at": "2026-12-24 15:46 UTC",
- "dl": 30835575,
+ "sig": "8oVyluQeM4UrpXqEYrK5C7xc7QzzLXQxu8bAj01OX3fy2HC4Zb6VO1xnC0pISUIFu6k/mQqWL3/aK3YqOdhifw==",
+ "note": "塔楼、城墙数值重新校准，四至八阶塔楼的三段进阶解锁后即可全部研发，维修量改为按维修者的攻击计算",
+ "at": "2026-12-24 16:36 UTC",
+ "dl": 30837108,
  "patches": [
   {
+   "from": 467,
+   "file": "p467-468.txt",
+   "size": 39857,
+   "dl": 22491
+  },
+  {
    "from": 466,
-   "file": "p466-467.txt",
-   "size": 5322,
-   "dl": 2251
+   "file": "p466-468.txt",
+   "size": 44823,
+   "dl": 24388
   },
   {
    "from": 465,
-   "file": "p465-467.txt",
-   "size": 14365,
-   "dl": 6837
+   "file": "p465-468.txt",
+   "size": 53027,
+   "dl": 28316
   },
   {
    "from": 464,
-   "file": "p464-467.txt",
-   "size": 63825,
-   "dl": 33882
+   "file": "p464-468.txt",
+   "size": 75682,
+   "dl": 39070
   },
   {
    "from": 462,
-   "file": "p462-467.txt",
-   "size": 257526,
-   "dl": 140481
+   "file": "p462-468.txt",
+   "size": 269226,
+   "dl": 145880
   },
   {
    "from": 461,
-   "file": "p461-467.txt",
-   "size": 1373913,
-   "dl": 758652
-  },
-  {
-   "from": 459,
-   "file": "p459-467.txt",
-   "size": 1430564,
-   "dl": 784943
+   "file": "p461-468.txt",
+   "size": 1385840,
+   "dl": 763935
   }
  ]
 }
