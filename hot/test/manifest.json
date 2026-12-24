@@ -1,50 +1,50 @@
 {
  "ch": "test",
- "ver": "0.14.13.3d",
- "code": 462,
- "size": 60685114,
- "sha256": "2071fcfd0ab8de059deeaa0e7431afc2e5124c11429cebedc16426393b9006d1",
+ "ver": "0.14.13.3e",
+ "code": 464,
+ "size": 60844009,
+ "sha256": "749108a83644ce0a0ef243ec4d7a8912c99581835ec51ca26114654f11dc9a78",
  "minLoader": 1,
- "sig": "0AzY3BU8UiYIQsRHdAjvF6XyYG8g3P4ycFr00B79YqNiCTqVoKGEEuzD/brWPRTfFYvPGoyambFWKD1QYW1OQA==",
- "note": "食物配给重做：选档位、勾食物后每年自动搭配，食物种类和高档食物影响孩子学特性；默认使用新版界面，科技页改版；说明文字统一改写；地图不再掉落通用设计图纸；若干平衡和修复",
- "at": "2026-12-24 04:02 UTC",
- "dl": 30742738,
+ "sig": "AW+nIjZuFiVv5mc/j23LxP/yUaq8hFWKl/gOT3pnv3TtBiPmMxk/gNL2mO1qhlEn0VvcaOKqJln4FZImEwn3iw==",
+ "note": "新英雄暴者总督·塞塔姆、王庭之锤·拔野、西域都护·封明；商店与首领装备对齐，五张穿透卡改写，建筑进阶图纸需求调整，若干平衡与修复。",
+ "at": "2026-12-24 06:43 UTC",
+ "dl": 30829789,
  "patches": [
   {
+   "from": 462,
+   "file": "p462-464.txt",
+   "size": 229830,
+   "dl": 129661
+  },
+  {
    "from": 461,
-   "file": "p461-462.txt",
-   "size": 1118150,
-   "dl": 617573
+   "file": "p461-464.txt",
+   "size": 1346478,
+   "dl": 745838
   },
   {
    "from": 459,
-   "file": "p459-462.txt",
-   "size": 1245316,
-   "dl": 680903
+   "file": "p459-464.txt",
+   "size": 1404154,
+   "dl": 772095
   },
   {
    "from": 457,
-   "file": "p457-462.txt",
-   "size": 5817868,
-   "dl": 4079604
+   "file": "p457-464.txt",
+   "size": 5975124,
+   "dl": 4169983
   },
   {
    "from": 455,
-   "file": "p455-462.txt",
-   "size": 5986869,
-   "dl": 4170099
+   "file": "p455-464.txt",
+   "size": 6169495,
+   "dl": 4271215
   },
   {
    "from": 453,
-   "file": "p453-462.txt",
-   "size": 9828626,
-   "dl": 6606964
-  },
-  {
-   "from": 451,
-   "file": "p451-462.txt",
-   "size": 10774662,
-   "dl": 7082785
+   "file": "p453-464.txt",
+   "size": 9995082,
+   "dl": 6700482
   }
  ]
 }

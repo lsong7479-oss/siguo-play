@@ -841,7 +841,7 @@ body.u4ai #combat,body.u4ai #joy,body.u4ai.joyF #joy.live{opacity:.5}body.u4ai.j
 .tn.got .tnf{box-shadow:0 0 0 2px var(--rivet),inset 0 0 0 2px var(--brass)}.tn.got .lv{color:var(--brass-hi)}.tn.full .tnf{background:#3a2c12}.tn.full .lv{color:#1a1208;background:var(--brass-hi)}
 .ttree2 .tn.lock .tci{opacity:.4}.ttree2 .tn.lock .tnm{opacity:.6}.ttree2 .tn.off .tnf{filter:grayscale(.9) brightness(.7)}
 .tnm{font-weight:400;font-size:.76rem;line-height:1.2;text-align:center;color:var(--bone);max-width:100%;overflow-wrap:anywhere}
-.ttree2 .tn .row2{gap:3px;flex-wrap:nowrap;justify-content:center;width:100%}.ttree2 .tn .row2 .px.sm{flex:0 1 44px;min-width:0;min-height:26px;margin:0;padding:2px 0;font-size:.7rem;white-space:nowrap}
+.ttree2 .tn .row2{gap:3px;flex-wrap:nowrap;justify-content:center;width:100%}.ttree2 .tn .row2 .px.sm{position:relative;flex:0 1 auto;min-width:40px;min-height:20px;height:20px;box-sizing:border-box;margin:0;padding:0 5px;font-size:.68rem;line-height:1;white-space:nowrap}.ttree2 .tn .row2 [data-act=tbuy]:not(:last-child){flex:0 1 38px;min-width:0;padding:0}.ttree2 .tn .row2 [data-act=tbuy]+[data-act=ttog]{flex:0 1 28px;min-width:0;padding:0;font-size:.62rem}   
 .tkids{display:grid;gap:8px}
 .tarrow{align-self:center;color:var(--ash);font-family:var(--f-num);font-size:.9rem}
 .tn{flex:0 0 auto;width:calc(204px * var(--fk,1));display:grid;gap:3px;padding:8px;background:var(--plate-solid);box-shadow:0 0 0 2px var(--rivet),inset 0 0 0 1px var(--iron);font-size:.76rem}
@@ -1549,6 +1549,7 @@ button.ftx-sc{cursor:pointer}button.ftx-sc:hover,button.ftx-sc:focus-visible{bac
 <script type="text/x-img" id="i:por:assassin">img/8484f4cf66.webp</script>
 <script type="text/x-img" id="i:por:assassin2">img/4e1b22efea.webp</script>
 <script type="text/x-img" id="i:por:battleshipGrace">img/dccf16d72e.webp</script>
+<script type="text/x-img" id="i:por:baye">img/a36c3b77dd.webp</script>
 <script type="text/x-img" id="i:por:bigFish">img/533b65bcbd.webp</script>
 <script type="text/x-img" id="i:por:blindMonk">img/a4b5233af5.webp</script>
 <script type="text/x-img" id="i:por:camelKnight">img/8ec896c689.webp</script>
@@ -1581,6 +1582,7 @@ button.ftx-sc{cursor:pointer}button.ftx-sc:hover,button.ftx-sc:focus-visible{bac
 <script type="text/x-img" id="i:por:fane">img/61feed84e2.webp</script>
 <script type="text/x-img" id="i:por:farina">img/2d1dc08091.webp</script>
 <script type="text/x-img" id="i:por:faris2">img/ec50da53aa.webp</script>
+<script type="text/x-img" id="i:por:fengming">img/134635c91a.webp</script>
 <script type="text/x-img" id="i:por:flameSword">img/0c963b25a0.webp</script>
 <script type="text/x-img" id="i:por:graveRaider">img/ad0dff3906.webp</script>
 <script type="text/x-img" id="i:por:graveRaider2">img/56eeaa0527.webp</script>
@@ -1651,6 +1653,7 @@ button.ftx-sc{cursor:pointer}button.ftx-sc:hover,button.ftx-sc:focus-visible{bac
 <script type="text/x-img" id="i:por:saintKnightW">img/ae2bce3c4e.webp</script>
 <script type="text/x-img" id="i:por:scourgeLord">img/73fe76674e.webp</script>
 <script type="text/x-img" id="i:por:scribe">img/2902729015.webp</script>
+<script type="text/x-img" id="i:por:setam">img/6b271ffd07.webp</script>
 <script type="text/x-img" id="i:por:shipwright">img/64941b90f0.webp</script>
 <script type="text/x-img" id="i:por:sk_aisArmor">img/d17ed7b720.webp</script>
 <script type="text/x-img" id="i:por:sk_ashnaNight">img/9ebdb9f1ee.webp</script>
@@ -1752,6 +1755,7 @@ button.ftx-sc{cursor:pointer}button.ftx-sc:hover,button.ftx-sc:focus-visible{bac
 <script type="text/x-img" id="i:av:hs:ashnaNight">img/07b47d524c.webp</script>
 <script type="text/x-img" id="i:av:hs:assassin">img/cad854e325.webp</script>
 <script type="text/x-img" id="i:av:hs:assassin2">img/3d0c27f90c.webp</script>
+<script type="text/x-img" id="i:av:hs:baye">img/478ee9f402.webp</script>
 <script type="text/x-img" id="i:av:hs:bigFishChibi">img/faa0451ae5.webp</script>
 <script type="text/x-img" id="i:av:hs:blindMonk">img/18e748579a.webp</script>
 <script type="text/x-img" id="i:av:hs:camelKnight">img/df917395b9.webp</script>
@@ -1794,6 +1798,7 @@ button.ftx-sc{cursor:pointer}button.ftx-sc:hover,button.ftx-sc:focus-visible{bac
 <script type="text/x-img" id="i:av:hs:fane">img/b5966a8c7c.webp</script>
 <script type="text/x-img" id="i:av:hs:farina">img/f07b9d1d8b.webp</script>
 <script type="text/x-img" id="i:av:hs:faris2">img/ab9ed8a91f.webp</script>
+<script type="text/x-img" id="i:av:hs:fengming">img/7a70d9cfe3.webp</script>
 <script type="text/x-img" id="i:av:hs:flameSword">img/421ea9dde6.webp</script>
 <script type="text/x-img" id="i:av:hs:graveRaider">img/e6cd5cebee.webp</script>
 <script type="text/x-img" id="i:av:hs:graveRaider2">img/c1e815bd72.webp</script>
@@ -1886,6 +1891,7 @@ button.ftx-sc{cursor:pointer}button.ftx-sc:hover,button.ftx-sc:focus-visible{bac
 <script type="text/x-img" id="i:av:hs:scribeSearch">img/448902744b.webp</script>
 <script type="text/x-img" id="i:av:hs:scribeWatch">img/231fa29230.webp</script>
 <script type="text/x-img" id="i:av:hs:scribeWorkshop">img/73c5e7487b.webp</script>
+<script type="text/x-img" id="i:av:hs:setam">img/0a1a641e28.webp</script>
 <script type="text/x-img" id="i:av:hs:shipwright">img/5a077125da.webp</script>
 <script type="text/x-img" id="i:av:hs:sledRider">img/977e2f4a8d.webp</script>
 <script type="text/x-img" id="i:av:hs:sniper">img/5be7989a33.webp</script>
@@ -2139,10 +2145,11 @@ button.ftx-sc{cursor:pointer}button.ftx-sc:hover,button.ftx-sc:focus-visible{bac
 <script type="text/x-img" id="i:wm:icons">img/a19998dc6b.png</script>
 <script type="text/x-img" id="i:ware">img/c1cd7e4e16.png</script>
 <script>
-(function(){var l='zh';try{l=localStorage.getItem('wlwc_lang')||'zh'}catch(e){}function s(u,cb){var e=document.createElement('script');e.src=u;e.onload=function(){cb&&cb()};e.onerror=function(){var d=document.createElement('div');d.style.cssText='position:fixed;left:0;right:0;top:40%;text-align:center;color:#fff;font:16px sans-serif;z-index:99999';d.textContent='游戏文件没下载完整，请刷新页面重试';document.body.appendChild(d)};document.body.appendChild(e)}if(l!=='zh')s("en.6c475cac8e.js",function(){s("g.9e639ec749.js")});else s("g.9e639ec749.js")})();
+(function(){var l='zh';try{l=localStorage.getItem('wlwc_lang')||'zh'}catch(e){}function s(u,cb){var e=document.createElement('script');e.src=u;e.onload=function(){cb&&cb()};e.onerror=function(){var d=document.createElement('div');d.style.cssText='position:fixed;left:0;right:0;top:40%;text-align:center;color:#fff;font:16px sans-serif;z-index:99999';d.textContent='游戏文件没下载完整，请刷新页面重试';document.body.appendChild(d)};document.body.appendChild(e)}if(l!=='zh')s("en.b8a6468240.js",function(){s("g.bc16a2b477.js")});else s("g.bc16a2b477.js")})();
 </script>
 <script type="text/x-img" id="i:av:us:abBalloon">img/c287cabb3d.webp</script>
 <script type="text/x-img" id="i:av:us:bfMini">img/f44cace8ac.webp</script>
+<script type="text/x-img" id="i:av:us:btCart">img/13f1e9873e.webp</script>
 <script type="text/x-img" id="i:av:us:hwFighter">img/433dffdced.webp</script>
 <script type="text/x-img" id="i:av:us:abFighter">img/a511b6060a.webp</script>
 <script type="text/x-img" id="i:av:us:abFlak">img/3597f6f84a.webp</script>
@@ -3270,7 +3277,9 @@ button.ftx-sc{cursor:pointer}button.ftx-sc:hover,button.ftx-sc:focus-visible{bac
 <script type="text/x-img" id="i:av:e:irHeavyGun">img/8b6dab92bc.webp</script>
 <script type="text/x-img" id="i:av:e:irLadder">img/8843ae6caa.webp</script>
 <script type="text/x-img" id="i:av:e:irRam">img/bfa8dbc061.webp</script>
+<script type="text/x-img" id="i:av:e:irSapper">img/3ce287a766.webp</script>
 <script type="text/x-img" id="i:av:e:irShieldXbow">img/c614fb8042.webp</script>
+<script type="text/x-img" id="i:av:e:irSiegeGun">img/fe1ebc86ea.webp</script>
 <script type="text/x-img" id="i:av:e:irSiegeTower">img/c3a5871492.webp</script>
 <script type="text/x-img" id="i:av:e:irSpearShield">img/5886392fe1.webp</script>
 <script type="text/x-img" id="i:av:e:irVanguard">img/3d9f4400ef.webp</script>
@@ -4461,6 +4470,9 @@ button.ftx-sc{cursor:pointer}button.ftx-sc:hover,button.ftx-sc:focus-visible{bac
 <script type="text/x-img" id="i:av:hw:royalShield">img/229ee7ad2b.webp</script>
 <script type="text/x-img" id="i:av:hw:rusty">img/4365f0413e.webp</script>
 <script type="text/x-img" id="i:av:hw:shortsword">img/f935282423.webp</script>
+<script type="text/x-img" id="i:av:hw:slkMace">img/4f4a9e3e56.webp</script>
+<script type="text/x-img" id="i:av:hw:slkModao">img/12989f2fde.webp</script>
+<script type="text/x-img" id="i:av:hw:slkSabre">img/a3c54643fa.webp</script>
 <script type="text/x-img" id="i:av:hw:spear">img/09f05ebbd9.webp</script>
 <script type="text/x-img" id="i:av:hw:staff">img/f7f2818db0.webp</script>
 <script type="text/x-img" id="i:av:hw:tome">img/b869320e64.webp</script>
@@ -4951,6 +4963,11 @@ button.ftx-sc{cursor:pointer}button.ftx-sc:hover,button.ftx-sc:focus-visible{bac
 <script type="text/x-img" id="i:av:mm:fac_wall_m7">img/99937c130b.webp</script>
 <script type="text/x-img" id="i:av:mm:fac_wall_m8">img/faf25dbdcc.webp</script>
 <script type="text/x-img" id="i:av:mm:fac_wall_m9">img/b5ae9d0d67.webp</script>
+<script type="text/x-img" id="i:av:mm:gs_ghost_0">img/6daf74360f.webp</script>
+<script type="text/x-img" id="i:av:mm:gs_ghost_1">img/d3e64d3542.webp</script>
+<script type="text/x-img" id="i:av:mm:gs_ghost_2">img/f75c89ba87.webp</script>
+<script type="text/x-img" id="i:av:mm:gs_pirate">img/3e9504f7b0.webp</script>
+<script type="text/x-img" id="i:av:mm:gs_supply">img/2292201f54.webp</script>
 <script type="text/x-img" id="i:av:mm:if_bridge_h">img/ac7c966b46.webp</script>
 <script type="text/x-img" id="i:av:mm:if_bridge_up">img/3f4ac76d35.webp</script>
 <script type="text/x-img" id="i:av:mm:if_bridge_v">img/2a797c5c24.webp</script>
@@ -7732,6 +7749,7 @@ button.ftx-sc{cursor:pointer}button.ftx-sc:hover,button.ftx-sc:focus-visible{bac
 <script type="text/x-img" id="i:av:bdg:godKingdom">img/6d67b8ad1b.webp</script>
 <script type="text/x-img" id="i:av:bdg:greatWall">img/2305a7bc01.webp</script>
 <script type="text/x-img" id="i:av:bdg:greyMarsh">img/e944e720d7.webp</script>
+<script type="text/x-img" id="i:av:bdg:hbsAbyss">img/1f4cbbbfa1.webp</script>
 <script type="text/x-img" id="i:av:bdg:iceSpike">img/75316ef659.webp</script>
 <script type="text/x-img" id="i:av:bdg:ironFort">img/81c4b434ca.webp</script>
 <script type="text/x-img" id="i:av:bdg:jungle">img/9d94f9b019.webp</script>
@@ -7748,6 +7766,7 @@ button.ftx-sc{cursor:pointer}button.ftx-sc:hover,button.ftx-sc:focus-visible{bac
 <script type="text/x-img" id="i:av:bdg:sfAltar">img/e8cb06724a.webp</script>
 <script type="text/x-img" id="i:av:bdg:shadowDesert">img/2e352adb30.webp</script>
 <script type="text/x-img" id="i:av:bdg:shadowHigh">img/e10cc40649.webp</script>
+<script type="text/x-img" id="i:av:bdg:silkRoad">img/cedd142dca.webp</script>
 <script type="text/x-img" id="i:av:bdg:skyCity">img/00747d3a57.webp</script>
 <script type="text/x-img" id="i:av:bdg:snowShrine">img/d28e1940f3.webp</script>
 <script type="text/x-img" id="i:av:bdg:steamWorks">img/59278c115c.webp</script>
@@ -7762,6 +7781,7 @@ button.ftx-sc{cursor:pointer}button.ftx-sc:hover,button.ftx-sc:focus-visible{bac
 <script type="text/x-img" id="i:av:bdg:vampCastle">img/f2d9b9f2f2.webp</script>
 <script type="text/x-img" id="i:av:bdg:wild">img/09722bdfb7.webp</script>
 <script type="text/x-img" id="i:av:bdg:wuHall">img/330f3b1751.webp</script>
+<script type="text/x-img" id="i:av:bdg:yjLab">img/8e612a30f1.webp</script>
 <script type="text/x-img" id="i:av:bdg:ynCity">img/78cd577204.webp</script>
 <script type="text/x-img" id="i:av:bdg:zhuqueCity">img/dbbd91dae9.webp</script>
 <script type="text/x-img" id="i:av:sk:absDefense">img/04fb3338a1.webp</script>
@@ -7839,6 +7859,10 @@ button.ftx-sc{cursor:pointer}button.ftx-sc:hover,button.ftx-sc:focus-visible{bac
 <script type="text/x-img" id="i:av:sk:ashRewind">img/181514fe67.webp</script>
 <script type="text/x-img" id="i:av:sk:backstep">img/01d00598a8.webp</script>
 <script type="text/x-img" id="i:av:sk:bargain">img/2a92acffaa.webp</script>
+<script type="text/x-img" id="i:av:sk:bayBomb">img/2e7b9ff9aa.webp</script>
+<script type="text/x-img" id="i:av:sk:bayHam">img/c3f6cb3b8a.webp</script>
+<script type="text/x-img" id="i:av:sk:bayVol">img/a769d6f9c2.webp</script>
+<script type="text/x-img" id="i:av:sk:bayWest">img/68c4e8e489.webp</script>
 <script type="text/x-img" id="i:av:sk:beanSoldiers">img/8dacfb9826.webp</script>
 <script type="text/x-img" id="i:av:sk:bfDeep">img/033b86bcc2.webp</script>
 <script type="text/x-img" id="i:av:sk:bfPatch">img/c12468e5ab.webp</script>
@@ -8105,6 +8129,11 @@ button.ftx-sc{cursor:pointer}button.ftx-sc:hover,button.ftx-sc:focus-visible{bac
 <script type="text/x-img" id="i:av:sk:firering">img/ac7bf341e6.webp</script>
 <script type="text/x-img" id="i:av:sk:fiveGods">img/706e6cd33e.webp</script>
 <script type="text/x-img" id="i:av:sk:flameBreath">img/521ec5769f.webp</script>
+<script type="text/x-img" id="i:av:sk:fmBone">img/8dfc6da17b.webp</script>
+<script type="text/x-img" id="i:av:sk:fmCmd">img/2dc7acfce5.webp</script>
+<script type="text/x-img" id="i:av:sk:fmGate">img/eaeaa27e66.webp</script>
+<script type="text/x-img" id="i:av:sk:fmKeep">img/036fab2e2e.webp</script>
+<script type="text/x-img" id="i:av:sk:fmWar">img/4166e94c47.webp</script>
 <script type="text/x-img" id="i:av:sk:fr2All">img/330b18e194.webp</script>
 <script type="text/x-img" id="i:av:sk:fr2Charge">img/5f680244d1.webp</script>
 <script type="text/x-img" id="i:av:sk:fr2King">img/add6f36bf4.webp</script>
@@ -8130,6 +8159,7 @@ button.ftx-sc{cursor:pointer}button.ftx-sc:hover,button.ftx-sc:focus-visible{bac
 <script type="text/x-img" id="i:av:sk:ft_frz">img/e508a70438.webp</script>
 <script type="text/x-img" id="i:av:sk:ft_gear">img/ba293edc81.webp</script>
 <script type="text/x-img" id="i:av:sk:ft_gpow">img/e79a2b3705.webp</script>
+<script type="text/x-img" id="i:av:sk:ft_hin">img/922d72e73b.webp</script>
 <script type="text/x-img" id="i:av:sk:ft_holy">img/b09bd97ae6.webp</script>
 <script type="text/x-img" id="i:av:sk:ft_life">img/3d8591a7f1.webp</script>
 <script type="text/x-img" id="i:av:sk:ft_loot">img/2f7f8d7218.webp</script>
@@ -8137,6 +8167,7 @@ button.ftx-sc{cursor:pointer}button.ftx-sc:hover,button.ftx-sc:focus-visible{bac
 <script type="text/x-img" id="i:av:sk:ft_mech">img/613974ac61.webp</script>
 <script type="text/x-img" id="i:av:sk:ft_mist">img/586de17ecc.webp</script>
 <script type="text/x-img" id="i:av:sk:ft_mount">img/14d586cfa1.webp</script>
+<script type="text/x-img" id="i:av:sk:ft_nlit">img/a4efef7467.webp</script>
 <script type="text/x-img" id="i:av:sk:ft_obs">img/e98d04e1e6.webp</script>
 <script type="text/x-img" id="i:av:sk:ft_psn">img/f79e379419.webp</script>
 <script type="text/x-img" id="i:av:sk:ft_regen">img/5c99cea471.webp</script>
@@ -8147,6 +8178,7 @@ button.ftx-sc{cursor:pointer}button.ftx-sc:hover,button.ftx-sc:focus-visible{bac
 <script type="text/x-img" id="i:av:sk:ft_thorn">img/b6f95c6870.webp</script>
 <script type="text/x-img" id="i:av:sk:ft_thrift">img/c13cdfc72b.webp</script>
 <script type="text/x-img" id="i:av:sk:ft_trade">img/cb3d1aae21.webp</script>
+<script type="text/x-img" id="i:av:sk:ft_twas">img/814d70b67e.webp</script>
 <script type="text/x-img" id="i:av:sk:ft_undy">img/2efa902bb6.webp</script>
 <script type="text/x-img" id="i:av:sk:ft_wall">img/2e6b2e887e.webp</script>
 <script type="text/x-img" id="i:av:sk:ft_ward">img/ed2d7882d9.webp</script>
@@ -8478,6 +8510,10 @@ button.ftx-sc{cursor:pointer}button.ftx-sc:hover,button.ftx-sc:focus-visible{bac
 <script type="text/x-img" id="i:av:sk:scrRevise">img/0823095b23.webp</script>
 <script type="text/x-img" id="i:av:sk:scrRoll">img/52fd9d3aa2.webp</script>
 <script type="text/x-img" id="i:av:sk:scrap">img/bed82a35d6.webp</script>
+<script type="text/x-img" id="i:av:sk:setBone">img/9c9a7d568d.webp</script>
+<script type="text/x-img" id="i:av:sk:setJudge">img/b955118bb0.webp</script>
+<script type="text/x-img" id="i:av:sk:setRule">img/be9793cd84.webp</script>
+<script type="text/x-img" id="i:av:sk:setTax">img/e7eedfcd40.webp</script>
 <script type="text/x-img" id="i:av:sk:severance">img/a94d76908a.webp</script>
 <script type="text/x-img" id="i:av:sk:shrinkEarth">img/920a0d10f8.webp</script>
 <script type="text/x-img" id="i:av:sk:slCrush">img/6a6dbef719.webp</script>
